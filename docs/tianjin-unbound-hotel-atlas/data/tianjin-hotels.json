@@ -1,15 +1,18 @@
 {
   "meta": {
     "name": "天津未绑定服务商门店数据",
-    "source": "绑定状态及经营数据 · 2026-10-20",
+    "source": "服务商绑定 · 2026-12-04；经营数据 · 2026-10-20",
     "asOf": "2026-10-20",
-    "generatedAt": "2026-10-20T23:59:00+08:00",
+    "generatedAt": "2026-12-04T13:04:17+08:00",
     "period": "2026-10-14 至 2026-10-20",
-    "count": 126,
-    "storeMatches": 126,
-    "scoreMatches": 126,
-    "scope": "天津市 126 家未绑定服务商门店",
-    "bindingAsOf": "2026-10-20"
+    "count": 121,
+    "storeMatches": 121,
+    "scoreMatches": 121,
+    "scope": "天津市 121 家已核实未绑定服务商门店",
+    "bindingAsOf": "2026-12-04",
+    "bindingSource": "3324a524-f9a8-4af5-98a7-e2c4f40f2c70_d244424f-ffb0-4161-a4c2-0c54fa94284a_服务商-2026-12-04 13-04-17.xlsx",
+    "bindingMatched": 121,
+    "bindingMissing": 0
   },
   "hotels": [
     {
@@ -36,7 +39,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 182
     },
     {
       "id": "poi-7012523695646181390",
@@ -62,7 +68,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 59
     },
     {
       "id": "poi-7219231268431464482",
@@ -89,7 +98,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 551
     },
     {
       "id": "poi-7002795464235960356",
@@ -117,7 +129,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 62
     },
     {
       "id": "poi-6601141169252468743",
@@ -144,7 +159,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 128
     },
     {
       "id": "poi-7315682465337739276",
@@ -172,7 +190,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 521
     },
     {
       "id": "poi-6871422071910451214",
@@ -200,7 +221,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 528
     },
     {
       "id": "poi-6924792443753728000",
@@ -227,7 +251,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 267
     },
     {
       "id": "poi-6601137259485857799",
@@ -255,7 +282,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 669
     },
     {
       "id": "poi-7428829464932386852",
@@ -283,7 +313,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 57
     },
     {
       "id": "poi-6760527857455220743",
@@ -311,7 +344,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 675
     },
     {
       "id": "poi-6601172604214577160",
@@ -339,7 +375,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 602
     },
     {
       "id": "poi-7628436996242802714",
@@ -368,7 +407,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 52
     },
     {
       "id": "poi-6684817408277891079",
@@ -395,7 +437,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 346
     },
     {
       "id": "poi-6622218143370577924",
@@ -423,7 +468,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 231
     },
     {
       "id": "poi-7382105696239618067",
@@ -450,7 +498,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 566
     },
     {
       "id": "poi-7088949461086390303",
@@ -478,7 +529,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 48
     },
     {
       "id": "poi-7118338141840214028",
@@ -507,7 +561,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 516
     },
     {
       "id": "poi-6814704502403352590",
@@ -535,7 +592,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 508
     },
     {
       "id": "poi-7344969367873914891",
@@ -563,7 +623,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 582
     },
     {
       "id": "poi-7013563128763910175",
@@ -591,7 +654,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 69
     },
     {
       "id": "poi-6687194211739011080",
@@ -619,7 +685,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 621
     },
     {
       "id": "poi-6612758568980449287",
@@ -647,7 +716,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 519
     },
     {
       "id": "poi-7066806915291940901",
@@ -675,7 +747,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 454
     },
     {
       "id": "poi-7151585570098808840",
@@ -702,7 +777,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 505
     },
     {
       "id": "poi-6702211947191896077",
@@ -730,7 +808,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 527
     },
     {
       "id": "poi-6745184287915575308",
@@ -758,7 +839,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 510
     },
     {
       "id": "poi-6601131530519578632",
@@ -786,7 +870,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 653
     },
     {
       "id": "poi-7081335014855542792",
@@ -813,7 +900,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 513
     },
     {
       "id": "poi-6962005731608397861",
@@ -841,7 +931,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 504
     },
     {
       "id": "poi-6601140755148851204",
@@ -869,7 +962,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 695
     },
     {
       "id": "poi-6601137735086376973",
@@ -897,7 +993,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 604
     },
     {
       "id": "poi-7301176193271728137",
@@ -924,7 +1023,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 239
     },
     {
       "id": "poi-7371773508466804772",
@@ -952,34 +1054,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
-    },
-    {
-      "id": "poi-7288933755341768765",
-      "poiId": "7288933755341768765",
-      "name": "丽怡酒店(天津静海团泊大学城店)",
-      "brand": "丽怡",
-      "district": "津西片区",
-      "city": "天津市",
-      "address": "杨成庄乡鹏海医院北门西50米",
-      "lng": 117.048569,
-      "lat": 38.944814,
-      "paymentNights": 8,
-      "redeemNights": 3,
-      "paymentGmv": 1753.7,
-      "redeemGmv": 677.0,
-      "paymentGrowth": 20.921250000000004,
-      "redeemGrowth": 1.7408906882591095,
-      "operationScore": 95.0,
-      "scoreDelta": 8.0,
-      "certification": "已认证",
-      "scoreGaps": [
-        "提质量",
-        "拿收益"
-      ],
-      "provider": "未绑定服务商",
-      "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 451
     },
     {
       "id": "poi-6745379904558237707",
@@ -1007,7 +1085,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 686
     },
     {
       "id": "poi-6702573180134885388",
@@ -1035,7 +1116,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 46
     },
     {
       "id": "poi-6601256643759966222",
@@ -1063,7 +1147,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 56
     },
     {
       "id": "poi-7278641233155590185",
@@ -1092,7 +1179,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 241
     },
     {
       "id": "poi-7234811941300996157",
@@ -1121,7 +1211,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 30
     },
     {
       "id": "poi-7232169595811924026",
@@ -1148,7 +1241,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 242
     },
     {
       "id": "poi-7298933210174457883",
@@ -1176,7 +1272,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 529
     },
     {
       "id": "poi-7055809805394380836",
@@ -1204,7 +1303,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 229
     },
     {
       "id": "poi-7045846491030390819",
@@ -1232,7 +1334,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 322
     },
     {
       "id": "poi-7048813080796465159",
@@ -1260,7 +1365,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 680
     },
     {
       "id": "poi-6819941238427502596",
@@ -1288,7 +1396,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 285
     },
     {
       "id": "poi-6601145666133559304",
@@ -1316,7 +1427,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 620
     },
     {
       "id": "poi-6763895812595468296",
@@ -1344,7 +1458,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 449
     },
     {
       "id": "poi-6601138014561241095",
@@ -1371,7 +1488,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 656
     },
     {
       "id": "poi-6694937194131376131",
@@ -1399,35 +1519,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
-    },
-    {
-      "id": "poi-7300763105309493284",
-      "poiId": "7300763105309493284",
-      "name": "麗枫酒店(天津海河万达店)",
-      "brand": "麗枫",
-      "district": "津西片区",
-      "city": "天津市",
-      "address": "海河东路971号",
-      "lng": 117.236426,
-      "lat": 39.105104,
-      "paymentNights": 6,
-      "redeemNights": 1,
-      "paymentGmv": 1874.3,
-      "redeemGmv": 299.05,
-      "paymentGrowth": 0.0,
-      "redeemGrowth": 0.0,
-      "operationScore": 82.0,
-      "scoreDelta": 0.0,
-      "certification": "已认证",
-      "scoreGaps": [
-        "稳房源",
-        "提质量",
-        "拿收益"
-      ],
-      "provider": "未绑定服务商",
-      "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 523
     },
     {
       "id": "poi-7131688853400012831",
@@ -1455,7 +1550,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 518
     },
     {
       "id": "poi-7222162953171109903",
@@ -1483,7 +1581,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 592
     },
     {
       "id": "poi-7231891677697280058",
@@ -1511,7 +1612,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 657
     },
     {
       "id": "poi-7438848647481821247",
@@ -1539,7 +1643,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 382
     },
     {
       "id": "poi-6601134591287756814",
@@ -1567,7 +1674,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 175
     },
     {
       "id": "poi-7556654794754557979",
@@ -1595,7 +1705,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 230
     },
     {
       "id": "poi-7091554083240151078",
@@ -1623,7 +1736,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 405
     },
     {
       "id": "poi-7028040302908672000",
@@ -1652,7 +1768,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 58
     },
     {
       "id": "poi-6601137242222118916",
@@ -1680,7 +1799,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 168
     },
     {
       "id": "poi-6738219457916733453",
@@ -1708,7 +1830,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 64
     },
     {
       "id": "poi-7231912388596664377",
@@ -1736,7 +1861,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 275
     },
     {
       "id": "poi-6884189081501190148",
@@ -1764,7 +1892,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 345
     },
     {
       "id": "poi-7373180892628158505",
@@ -1792,7 +1923,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 655
     },
     {
       "id": "poi-6601273342836082702",
@@ -1820,7 +1954,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 233
     },
     {
       "id": "poi-6952624256819660831",
@@ -1848,7 +1985,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 283
     },
     {
       "id": "poi-6601138246594332675",
@@ -1875,7 +2015,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 234
     },
     {
       "id": "poi-6601138733221677069",
@@ -1903,7 +2046,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 176
     },
     {
       "id": "poi-7081318591441668127",
@@ -1931,7 +2077,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 50
     },
     {
       "id": "poi-6870867024571009031",
@@ -1959,7 +2108,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 515
     },
     {
       "id": "poi-7055562225741727744",
@@ -1988,35 +2140,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
-    },
-    {
-      "id": "poi-6691413193794799627",
-      "poiId": "6691413193794799627",
-      "name": "维也纳酒店(天津于家堡金融中心店)",
-      "brand": "维也纳",
-      "district": "滨海片区",
-      "city": "天津市",
-      "address": "中心商务区贻正港口公寓1-402",
-      "lng": 117.723158,
-      "lat": 39.004774,
-      "paymentNights": 0,
-      "redeemNights": 0,
-      "paymentGmv": 0.0,
-      "redeemGmv": 0.0,
-      "paymentGrowth": -1.0,
-      "redeemGrowth": -1.0,
-      "operationScore": 87.0,
-      "scoreDelta": 0.0,
-      "certification": "已认证",
-      "scoreGaps": [
-        "稳房源",
-        "提质量",
-        "拿收益"
-      ],
-      "provider": "未绑定服务商",
-      "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 520
     },
     {
       "id": "poi-6960652153400592414",
@@ -2044,7 +2171,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 512
     },
     {
       "id": "poi-7254746060860426279",
@@ -2071,7 +2201,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 572
     },
     {
       "id": "poi-7289447316170213391",
@@ -2099,7 +2232,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 276
     },
     {
       "id": "poi-7210590186168649784",
@@ -2127,7 +2263,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 235
     },
     {
       "id": "poi-6601137938665310216",
@@ -2155,7 +2294,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 179
     },
     {
       "id": "poi-7066985349183965225",
@@ -2184,7 +2326,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 232
     },
     {
       "id": "poi-6979341143678912543",
@@ -2211,7 +2356,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 321
     },
     {
       "id": "poi-6876418317968574479",
@@ -2239,7 +2387,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 507
     },
     {
       "id": "poi-6601175799364061188",
@@ -2267,35 +2418,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
-    },
-    {
-      "id": "poi-7254426995033901111",
-      "poiId": "7254426995033901111",
-      "name": "麗枫酒店(天津小白楼地铁站店)",
-      "brand": "麗枫",
-      "district": "津南片区",
-      "city": "天津市",
-      "address": "解放北路168号(徐州道地铁站C口步行400米)",
-      "lng": 117.217482,
-      "lat": 39.119099,
-      "paymentNights": 2,
-      "redeemNights": 0,
-      "paymentGmv": 598.1,
-      "redeemGmv": 0.0,
-      "paymentGrowth": 0.0,
-      "redeemGrowth": 0.0,
-      "operationScore": 87.0,
-      "scoreDelta": 0.0,
-      "certification": "已认证",
-      "scoreGaps": [
-        "稳房源",
-        "提质量",
-        "拿收益"
-      ],
-      "provider": "未绑定服务商",
-      "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 673
     },
     {
       "id": "poi-7506790632631830547",
@@ -2323,7 +2449,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 90
     },
     {
       "id": "poi-7475952066058258444",
@@ -2352,7 +2481,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 95
     },
     {
       "id": "poi-6601141246784178190",
@@ -2380,7 +2512,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 172
     },
     {
       "id": "poi-6601142168541202436",
@@ -2408,7 +2543,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 658
     },
     {
       "id": "poi-6601144507176060941",
@@ -2436,7 +2574,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 654
     },
     {
       "id": "poi-7237774118546851855",
@@ -2463,7 +2604,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 334
     },
     {
       "id": "poi-6667085073147283469",
@@ -2491,7 +2635,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 47
     },
     {
       "id": "poi-6780254888182958084",
@@ -2519,7 +2666,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 49
     },
     {
       "id": "poi-7126787508746242061",
@@ -2549,7 +2699,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 65
     },
     {
       "id": "poi-7276268799819515956",
@@ -2577,7 +2730,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 68
     },
     {
       "id": "poi-6845044439950411791",
@@ -2605,7 +2761,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 70
     },
     {
       "id": "poi-6601155419589101582",
@@ -2633,7 +2792,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 133
     },
     {
       "id": "poi-6601185119950620686",
@@ -2662,7 +2824,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 169
     },
     {
       "id": "poi-6601138417994565645",
@@ -2690,7 +2855,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 170
     },
     {
       "id": "poi-6601141512925349896",
@@ -2717,7 +2885,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 171
     },
     {
       "id": "poi-6601142402113619976",
@@ -2745,7 +2916,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 174
     },
     {
       "id": "poi-6601146377416230919",
@@ -2774,7 +2948,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 178
     },
     {
       "id": "poi-6601141900550342669",
@@ -2802,7 +2979,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 228
     },
     {
       "id": "poi-7313827518157424677",
@@ -2829,7 +3009,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 236
     },
     {
       "id": "poi-6678148308814268419",
@@ -2857,7 +3040,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 240
     },
     {
       "id": "poi-7357212317975349263",
@@ -2885,7 +3071,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 243
     },
     {
       "id": "poi-6764504457100199943",
@@ -2914,7 +3103,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 269
     },
     {
       "id": "poi-7081621633785399326",
@@ -2943,7 +3135,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 284
     },
     {
       "id": "poi-6796276819977881613",
@@ -2971,7 +3166,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 319
     },
     {
       "id": "poi-6732804669405497351",
@@ -2999,7 +3197,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 320
     },
     {
       "id": "poi-7328337094420465673",
@@ -3029,7 +3230,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 381
     },
     {
       "id": "poi-6601138347408623630",
@@ -3057,7 +3261,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 421
     },
     {
       "id": "poi-6601139036411136007",
@@ -3085,7 +3292,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 448
     },
     {
       "id": "poi-7275258766595983414",
@@ -3115,7 +3325,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 450
     },
     {
       "id": "poi-6601155474995808270",
@@ -3143,7 +3356,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 453
     },
     {
       "id": "poi-6968492066716289061",
@@ -3172,7 +3388,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 469
     },
     {
       "id": "poi-6722060729827985411",
@@ -3200,7 +3419,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 470
     },
     {
       "id": "poi-6924421482093234189",
@@ -3228,7 +3450,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 477
     },
     {
       "id": "poi-6601127322340821000",
@@ -3256,7 +3481,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 517
     },
     {
       "id": "poi-7033990805014448159",
@@ -3285,7 +3513,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 524
     },
     {
       "id": "poi-6843936256708102151",
@@ -3313,7 +3544,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 530
     },
     {
       "id": "poi-7507914299096959012",
@@ -3341,7 +3575,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 553
     },
     {
       "id": "poi-6737264347510212620",
@@ -3369,36 +3606,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
-    },
-    {
-      "id": "poi-7368659319518971919",
-      "poiId": "7368659319518971919",
-      "name": "丽怡酒店(天津站古文化街店)",
-      "brand": "丽怡",
-      "district": "津东片区",
-      "city": "天津市",
-      "address": "东马路138号",
-      "lng": 117.188314,
-      "lat": 39.140962,
-      "paymentNights": 0,
-      "redeemNights": 0,
-      "paymentGmv": 0.0,
-      "redeemGmv": 0.0,
-      "paymentGrowth": 0.0,
-      "redeemGrowth": 0.0,
-      "operationScore": 55.0,
-      "scoreDelta": -17.0,
-      "certification": "未认证",
-      "scoreGaps": [
-        "稳房源",
-        "提质量",
-        "附加分",
-        "拿收益"
-      ],
-      "provider": "未绑定服务商",
-      "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 583
     },
     {
       "id": "poi-7290826708838516777",
@@ -3427,7 +3638,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 591
     },
     {
       "id": "poi-6888584502277326861",
@@ -3455,7 +3669,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 601
     },
     {
       "id": "poi-6601136810775021582",
@@ -3483,7 +3700,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 603
     },
     {
       "id": "poi-7278636439896606774",
@@ -3512,7 +3732,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 668
     },
     {
       "id": "poi-7278635139167422503",
@@ -3541,7 +3764,10 @@
       ],
       "provider": "未绑定服务商",
       "owner": "汇通百达网络科技（上海）有限公司",
-      "updatedAt": "2026-10-20T23:59:00+08:00"
+      "updatedAt": "2026-10-20T23:59:00+08:00",
+      "bindingAsOf": "2026-12-04",
+      "bindingStatus": "已核对",
+      "bindingSourceRow": 674
     }
   ]
 }

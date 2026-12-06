@@ -1,7 +1,9 @@
 {
   "meta": {
     "count": 387,
-    "located": 382
+    "located": 382,
+    "bindingAsOf": "2026-12-04",
+    "bindingSource": "3324a524-f9a8-4af5-98a7-e2c4f40f2c70_d244424f-ffb0-4161-a4c2-0c54fa94284a_服务商-2026-12-04 13-04-17.xlsx"
   },
   "hotels": [
     {
@@ -19,12 +21,15 @@
       "lng": 122.060501,
       "lat": 37.520474,
       "geocodeSimilarity": 0.6875,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 446
     },
     {
       "name": "锦江之星(青岛栈桥中山路酒店)",
       "city": "青岛市",
-      "provider": "杭州四库传媒有限公司",
+      "provider": "未绑定服务商",
       "poiId": "6601134199611066382",
       "sourceRowIndex": 1,
       "sourceName": "锦江之星(青岛栈桥中山路酒店)",
@@ -36,7 +41,10 @@
       "lng": 120.319447,
       "lat": 36.074335,
       "geocodeSimilarity": 0.8,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 139
     },
     {
       "name": "锦江都城酒店(青岛新都心凯德广场店)",
@@ -53,7 +61,10 @@
       "lng": 120.398039,
       "lat": 36.116848,
       "geocodeSimilarity": 0.9333,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 104
     },
     {
       "name": "维也纳国际酒店(高密花园街店)",
@@ -70,12 +81,15 @@
       "lng": 119.801531,
       "lat": 36.367598,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 288
     },
     {
       "name": "希岸Deluxe酒店(青岛啤酒街中山公园店)",
       "city": "青岛市",
-      "provider": "杭州四库传媒有限公司",
+      "provider": "未绑定服务商",
       "poiId": "7065165849375541262",
       "sourceRowIndex": 4,
       "sourceName": "希岸Deluxe酒店(青岛啤酒街中山公园店)",
@@ -87,7 +101,10 @@
       "lng": 120.35483,
       "lat": 36.072076,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 474
     },
     {
       "name": "希岸Deluxe酒店(青岛台东步行街啤酒博物馆店)",
@@ -104,7 +121,10 @@
       "lng": 120.339298,
       "lat": 36.074113,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 475
     },
     {
       "name": "非繁城品酒店(即墨宝龙广场店)",
@@ -121,7 +141,10 @@
       "lng": 120.473269,
       "lat": 36.39836,
       "geocodeSimilarity": 0.8667,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 92
     },
     {
       "name": "维也纳国际酒店(临朐万达广场店)",
@@ -138,7 +161,10 @@
       "lng": 118.572378,
       "lat": 36.517315,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 331
     },
     {
       "name": "维也纳3好酒店(山东潍坊临朐店)",
@@ -155,7 +181,10 @@
       "lng": 118.549041,
       "lat": 36.517177,
       "geocodeSimilarity": 0.9231,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 341
     },
     {
       "name": "维也纳国际酒店(青岛北站店)",
@@ -172,7 +201,10 @@
       "lng": 120.436779,
       "lat": 36.1842,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 291
     },
     {
       "name": "喆·啡酒店(青岛黑龙江中路东方城店)",
@@ -189,7 +221,10 @@
       "lng": 120.420455,
       "lat": 36.235235,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 547
     },
     {
       "name": "丽枫酒店(高密市政府店)",
@@ -206,7 +241,10 @@
       "lng": 119.807582,
       "lat": 36.358311,
       "geocodeSimilarity": 0.9091,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 575
     },
     {
       "name": "亦岚酒店(滕州龙泉广场店)",
@@ -223,7 +261,10 @@
       "lng": 117.181207,
       "lat": 35.080046,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 567
     },
     {
       "name": "丽枫酒店·(费县政务中心理工大学店)",
@@ -240,12 +281,15 @@
       "lng": 118.031009,
       "lat": 35.260133,
       "geocodeSimilarity": 0.9333,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 80
     },
     {
       "name": "7天优品酒店(青岛五四广场芝泉路地铁站店)",
       "city": "青岛市",
-      "provider": "杭州四库传媒有限公司",
+      "provider": "未绑定服务商",
       "poiId": "7234789495265036303",
       "sourceRowIndex": 14,
       "sourceName": "7天优品酒店(青岛五四广场芝泉路地铁站店)",
@@ -257,7 +301,10 @@
       "lng": 120.37112,
       "lat": 36.067758,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 670
     },
     {
       "name": "喆啡酒店(青岛栈桥火车站店)",
@@ -274,7 +321,10 @@
       "lng": 120.320417,
       "lat": 36.063278,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 485
     },
     {
       "name": "白玉兰酒店(枣庄吾悦广场店)",
@@ -291,7 +341,10 @@
       "lng": 117.572414,
       "lat": 34.859504,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 371
     },
     {
       "name": "维也纳酒店(临沂大学汽车站店)",
@@ -308,7 +361,10 @@
       "lng": 118.301483,
       "lat": 35.099313,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 256
     },
     {
       "name": "喆啡酒店(青岛台东步行街营口路店)",
@@ -325,7 +381,10 @@
       "lng": 120.349584,
       "lat": 36.090541,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 487
     },
     {
       "name": "维也纳国际酒店(青州店)",
@@ -342,7 +401,10 @@
       "lng": 118.484978,
       "lat": 36.706626,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 289
     },
     {
       "name": "锦江之星(莱西高铁站月湖公园店)",
@@ -359,12 +421,15 @@
       "lng": 120.524315,
       "lat": 36.849585,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 146
     },
     {
       "name": "锦江之星(潍坊泰华城火车站店)",
       "city": "潍坊市",
-      "provider": "杭州四库传媒有限公司",
+      "provider": "未绑定服务商",
       "poiId": "6601143201375979524",
       "sourceRowIndex": 21,
       "sourceName": "锦江之星(潍坊泰华城火车站店)",
@@ -376,7 +441,10 @@
       "lng": 119.105044,
       "lat": 36.712445,
       "geocodeSimilarity": 0.963,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 156
     },
     {
       "name": "青岛白玉兰酒店(火车站栈桥店)",
@@ -393,7 +461,10 @@
       "lng": 120.303458,
       "lat": 36.054933,
       "geocodeSimilarity": 0.8462,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 102
     },
     {
       "name": "麗枫酒店(沂水万德广场店)",
@@ -410,7 +481,10 @@
       "lng": 118.624057,
       "lat": 35.783763,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 31
     },
     {
       "name": "麗枫酒店(烟台站吾悦广场店)",
@@ -427,7 +501,10 @@
       "lng": 121.365925,
       "lat": 37.555575,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 18
     },
     {
       "name": "凯里亚德酒店(滕州新兴北路店)",
@@ -444,7 +521,10 @@
       "lng": 117.155454,
       "lat": 35.102223,
       "geocodeSimilarity": 0.8667,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 555
     },
     {
       "name": "希岸轻雅酒店(青岛莱西市政府店)",
@@ -461,7 +541,10 @@
       "lng": 120.520676,
       "lat": 36.880081,
       "geocodeSimilarity": 0.7273,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 462
     },
     {
       "name": "喆啡酒店(青岛胶东国际机场胶东地铁站店)",
@@ -478,7 +561,10 @@
       "lng": 120.106468,
       "lat": 36.304586,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 483
     },
     {
       "name": "麗枫酒店(淄博北京路琉璃馆牧羊村店)",
@@ -495,7 +581,10 @@
       "lng": 117.992791,
       "lat": 36.819814,
       "geocodeSimilarity": 0.8387,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 27
     },
     {
       "name": "白玉兰酒店(即墨北站万达服装城店)",
@@ -512,7 +601,10 @@
       "lng": 120.398193,
       "lat": 36.385802,
       "geocodeSimilarity": 0.8,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 384
     },
     {
       "name": "白玉兰酒店(日照五莲解放路店)",
@@ -529,7 +621,10 @@
       "lng": 119.206207,
       "lat": 35.75032,
       "geocodeSimilarity": 0.9167,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 376
     },
     {
       "name": "维也纳酒店(潍坊安丘世贸中心店)",
@@ -546,7 +641,10 @@
       "lng": 119.224179,
       "lat": 36.457446,
       "geocodeSimilarity": 0.9231,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 204
     },
     {
       "name": "白玉兰商务酒店(青岛世界博览城店)",
@@ -563,7 +661,10 @@
       "lng": 120.010552,
       "lat": 35.859941,
       "geocodeSimilarity": 0.9286,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 390
     },
     {
       "name": "希岸Deluxe酒店(青岛胶东国际机场胶东地铁站店)",
@@ -580,7 +681,10 @@
       "lng": 120.103614,
       "lat": 36.311454,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 473
     },
     {
       "name": "维也纳国际酒店(青岛西海岸隐珠地铁站店)",
@@ -597,7 +701,10 @@
       "lng": 120.035443,
       "lat": 35.889544,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 290
     },
     {
       "name": "麗枫酒店(临沂泰盛广场万象汇店)",
@@ -614,7 +721,10 @@
       "lng": 118.344829,
       "lat": 35.060922,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 81
     },
     {
       "name": "丽枫酒店(淄博北站柳泉路店)",
@@ -631,7 +741,10 @@
       "lng": 118.072047,
       "lat": 36.922805,
       "geocodeSimilarity": 0.9167,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 580
     },
     {
       "name": "白玉兰酒店(临沂兰山区育才路店)",
@@ -648,7 +761,10 @@
       "lng": 118.310234,
       "lat": 35.090099,
       "geocodeSimilarity": 0.8966,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 389
     },
     {
       "name": "麗枫酒店(临沂平邑浚河路店)",
@@ -665,12 +781,15 @@
       "lng": 117.646408,
       "lat": 35.5058,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 84
     },
     {
       "name": "锦江之星(威海韩乐坊不夜城威海站店)",
       "city": "威海市",
-      "provider": "潍坊私访记文化传媒有限公司",
+      "provider": "青岛蔚蓝梅地亚网络科技有限公司",
       "poiId": "6601143548148451335",
       "sourceRowIndex": 39,
       "sourceName": "锦江之星(威海韩乐坊不夜城威海站店)",
@@ -682,7 +801,10 @@
       "lng": 122.153928,
       "lat": 37.415228,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 165
     },
     {
       "name": "7天酒店(青岛北站沧安路地铁站店)",
@@ -699,7 +821,10 @@
       "lng": 120.381073,
       "lat": 36.191612,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 633
     },
     {
       "name": "维也纳酒店(5.0寿光万达广场店)",
@@ -716,7 +841,10 @@
       "lng": 118.767697,
       "lat": 36.869599,
       "geocodeSimilarity": 0.9231,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 266
     },
     {
       "name": "锦江之星(淄博沂源店)",
@@ -733,7 +861,10 @@
       "lng": 118.18753,
       "lat": 36.193802,
       "geocodeSimilarity": 0.9,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 159
     },
     {
       "name": "维也纳国际酒店(日照西站苏宁广场店)",
@@ -750,7 +881,10 @@
       "lng": 119.451284,
       "lat": 35.412089,
       "geocodeSimilarity": 0.8421,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 309
     },
     {
       "name": "喆·啡酒店(日照万平口万象汇店)",
@@ -767,12 +901,15 @@
       "lng": 119.523511,
       "lat": 35.430365,
       "geocodeSimilarity": 0.7692,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 550
     },
     {
       "name": "锦江之星(威海刘公岛景区百货大楼酒店)",
       "city": "威海市",
-      "provider": "杭州四库传媒有限公司",
+      "provider": "未绑定服务商",
       "poiId": "6601140471500638222",
       "sourceRowIndex": 45,
       "sourceName": "锦江之星(威海刘公岛景区百货大楼酒店)",
@@ -784,7 +921,10 @@
       "lng": 122.120554,
       "lat": 37.502855,
       "geocodeSimilarity": 0.9697,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 167
     },
     {
       "name": "麗枫酒店(青岛金沙滩店)",
@@ -801,7 +941,10 @@
       "lng": 120.232788,
       "lat": 35.962841,
       "geocodeSimilarity": 0.8696,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 6
     },
     {
       "name": "维也纳国际酒店(临沂大学奥体中心店)",
@@ -818,7 +961,10 @@
       "lng": 118.337338,
       "lat": 35.121237,
       "geocodeSimilarity": 0.8571,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 329
     },
     {
       "name": "维也纳酒店(临沂蒙阴店)",
@@ -835,7 +981,10 @@
       "lng": 117.958998,
       "lat": 35.716878,
       "geocodeSimilarity": 0.7619,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 253
     },
     {
       "name": "希岸酒店(青岛黑龙江中路东方城店)",
@@ -852,7 +1001,10 @@
       "lng": 120.429821,
       "lat": 36.239096,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 428
     },
     {
       "name": "维也纳国际酒店(山东青岛火车站东广场栈桥店)",
@@ -869,7 +1021,10 @@
       "lng": 120.314754,
       "lat": 36.064978,
       "geocodeSimilarity": 0.9474,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 312
     },
     {
       "name": "临沂泰盛广场王羲之故居丽柏酒店",
@@ -886,7 +1041,10 @@
       "lng": 118.340352,
       "lat": 35.059022,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 595
     },
     {
       "name": "锦江之星(青岛西海岸新区井冈山路酒店)",
@@ -903,7 +1061,10 @@
       "lng": 120.186022,
       "lat": 35.957957,
       "geocodeSimilarity": 0.6486,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 136
     },
     {
       "name": "维也纳酒店(枣庄青檀路店)",
@@ -920,7 +1081,10 @@
       "lng": 117.554017,
       "lat": 34.847607,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 215
     },
     {
       "name": "麗枫酒店(枣庄光明广场店)",
@@ -937,7 +1101,10 @@
       "lng": 117.555778,
       "lat": 34.838735,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 34
     },
     {
       "name": "白玉兰商务酒店(招远黄金珠宝首饰城店)",
@@ -954,7 +1121,10 @@
       "lng": 120.432929,
       "lat": 37.368819,
       "geocodeSimilarity": 0.9375,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 403
     },
     {
       "name": "麗枫酒店(潍坊高新区金马店)",
@@ -971,7 +1141,10 @@
       "lng": 119.17518,
       "lat": 36.738533,
       "geocodeSimilarity": 0.9167,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 20
     },
     {
       "name": "维也纳3好酒店(山东诸城东关大街超然台店)",
@@ -988,7 +1161,10 @@
       "lng": 119.415796,
       "lat": 36.001251,
       "geocodeSimilarity": 0.9444,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 340
     },
     {
       "name": "维也纳3好酒店(淄博金晶大道万象汇八大局店)",
@@ -1005,7 +1181,10 @@
       "lng": 118.062994,
       "lat": 36.808734,
       "geocodeSimilarity": 0.8718,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 338
     },
     {
       "name": "维也纳智好酒店(青岛莱西店)",
@@ -1022,7 +1201,10 @@
       "lng": 120.535932,
       "lat": 36.883778,
       "geocodeSimilarity": 0.8889,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 277
     },
     {
       "name": "维也纳酒店(威海文登文山路店)",
@@ -1039,7 +1221,10 @@
       "lng": 122.052062,
       "lat": 37.1943,
       "geocodeSimilarity": 0.8696,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 226
     },
     {
       "name": "希岸酒店(青岛北站科技大学店)",
@@ -1056,7 +1241,10 @@
       "lng": 120.38531,
       "lat": 36.14159,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 430
     },
     {
       "name": "麗枫酒店(临沂沂南君悦购物中心店)",
@@ -1073,7 +1261,10 @@
       "lng": 118.456185,
       "lat": 35.551143,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 83
     },
     {
       "name": "潮漫酒店(青岛西海岸城市阳台海水浴场隐珠地铁站店)",
@@ -1090,7 +1281,10 @@
       "lng": 120.038954,
       "lat": 35.885747,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 411
     },
     {
       "name": "维也纳酒店(5.0青岛平度青岛路店)",
@@ -1107,7 +1301,10 @@
       "lng": 119.954026,
       "lat": 36.778689,
       "geocodeSimilarity": 0.8462,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 260
     },
     {
       "name": "维也纳国际酒店(诸城密州路市政府店)",
@@ -1124,7 +1321,10 @@
       "lng": 119.425414,
       "lat": 36.009622,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 295
     },
     {
       "name": "白玉兰酒店(枣庄东街口万达广场店)",
@@ -1141,12 +1341,15 @@
       "lng": 117.522482,
       "lat": 34.840782,
       "geocodeSimilarity": 0.9375,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 372
     },
     {
       "name": "白玉兰酒店(临沂罗庄区政府双月园路店)",
       "city": "临沂市",
-      "provider": "杭州四库传媒有限公司",
+      "provider": "未绑定服务商",
       "poiId": "7391791030544435234",
       "sourceRowIndex": 67,
       "sourceName": "白玉兰酒店(临沂罗庄区政府双月园路店)",
@@ -1158,7 +1361,10 @@
       "lng": 118.270919,
       "lat": 35.005182,
       "geocodeSimilarity": 0.9032,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 386
     },
     {
       "name": "希岸酒店(滕州学院路店)",
@@ -1175,7 +1381,10 @@
       "lng": 117.153201,
       "lat": 35.098531,
       "geocodeSimilarity": 0.9091,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 435
     },
     {
       "name": "白玉兰商务酒店(淄博桓台信誉楼店)",
@@ -1192,7 +1401,10 @@
       "lng": 118.096197,
       "lat": 36.941359,
       "geocodeSimilarity": 0.8462,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 395
     },
     {
       "name": "麗枫酒店(日照万平口风景区店)",
@@ -1209,7 +1421,10 @@
       "lng": 119.544897,
       "lat": 35.415465,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 38
     },
     {
       "name": "青岛维也纳酒店(5.0青岛大学奥帆中心北店)",
@@ -1226,7 +1441,10 @@
       "lng": 120.411717,
       "lat": 36.084147,
       "geocodeSimilarity": 0.8333,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 101
     },
     {
       "name": "麗枫酒店(临沂河东吾悦广场琅琊古城店)",
@@ -1243,7 +1461,10 @@
       "lng": 118.399117,
       "lat": 35.086825,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 82
     },
     {
       "name": "维也纳国际酒店(临沂费县探沂店)",
@@ -1260,7 +1481,10 @@
       "lng": 118.147215,
       "lat": 35.196983,
       "geocodeSimilarity": 0.9231,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 327
     },
     {
       "name": "麗枫酒店(潍坊诸城恐龙公园店)",
@@ -1277,7 +1501,10 @@
       "lng": 119.405245,
       "lat": 36.009328,
       "geocodeSimilarity": 0.8667,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 21
     },
     {
       "name": "麗枫酒店(青岛高新会展中心店)",
@@ -1294,7 +1521,10 @@
       "lng": 120.267928,
       "lat": 36.257959,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 5
     },
     {
       "name": "IU酒店(烟台开发区金沙滩海水浴场店)",
@@ -1311,7 +1541,10 @@
       "lng": 121.262077,
       "lat": 37.55925,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 610
     },
     {
       "name": "维也纳3好酒店(山东日照万平口灯塔景区店)",
@@ -1328,12 +1561,15 @@
       "lng": 119.536812,
       "lat": 35.39378,
       "geocodeSimilarity": 0.7778,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 342
     },
     {
       "name": "维也纳酒店(寿光人民广场店)",
       "city": "潍坊市",
-      "provider": "杭州四库传媒有限公司",
+      "provider": "未绑定服务商",
       "poiId": "6826250171895105544",
       "sourceRowIndex": 78,
       "sourceName": "维也纳酒店(寿光人民广场店)",
@@ -1345,7 +1581,10 @@
       "lng": 118.742623,
       "lat": 36.873139,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 223
     },
     {
       "name": "凯里亚德酒店(寿光市政府店)",
@@ -1362,12 +1601,15 @@
       "lng": 118.787684,
       "lat": 36.851478,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 558
     },
     {
       "name": "麗枫酒店(威海幸福门威高广场店)",
       "city": "威海市",
-      "provider": "杭州四库传媒有限公司",
+      "provider": "未绑定服务商",
       "poiId": "6601140836816128003",
       "sourceRowIndex": 80,
       "sourceName": "麗枫酒店(威海幸福门威高广场店)",
@@ -1377,7 +1619,10 @@
       "address": "",
       "lng": null,
       "lat": null,
-      "geocodeStatus": "no_data"
+      "geocodeStatus": "no_data",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 44
     },
     {
       "name": "希岸酒店(枣庄市政府光明大厦店)",
@@ -1394,7 +1639,10 @@
       "lng": 117.35573,
       "lat": 34.813064,
       "geocodeSimilarity": 0.88,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 440
     },
     {
       "name": "麗枫酒店·枣庄永安店",
@@ -1411,12 +1659,15 @@
       "lng": 117.525715,
       "lat": 34.830266,
       "geocodeSimilarity": 0.8421,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 2
     },
     {
       "name": "白玉兰(商务)酒店(青岛奥帆中心小麦岛公园店)",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "杭州四库传媒有限公司",
       "poiId": "7232891566909327397",
       "sourceRowIndex": 83,
       "sourceName": "白玉兰(商务)酒店(青岛奥帆中心小麦岛公园店)",
@@ -1428,7 +1679,10 @@
       "lng": 120.418541,
       "lat": 36.066261,
       "geocodeSimilarity": 0.9444,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 406
     },
     {
       "name": "栖霞市维也纳酒店(牟氏庄园店)",
@@ -1445,7 +1699,10 @@
       "lng": 120.839214,
       "lat": 37.31636,
       "geocodeSimilarity": 0.7407,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 424
     },
     {
       "name": "麗枫酒店(莒南乐尚大厦店)",
@@ -1462,7 +1719,10 @@
       "lng": 118.835761,
       "lat": 35.176652,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 13
     },
     {
       "name": "7天优品(淄博博山红叶柿岩珑山路店)",
@@ -1479,12 +1739,15 @@
       "lng": 117.871472,
       "lat": 36.512871,
       "geocodeSimilarity": 0.8387,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 693
     },
     {
       "name": "白玉兰酒店(青岛技师学院店)",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "潍坊私访记文化传媒有限公司",
       "poiId": "7282921135744747581",
       "sourceRowIndex": 87,
       "sourceName": "白玉兰酒店(青岛技师学院店)",
@@ -1496,7 +1759,10 @@
       "lng": 120.344678,
       "lat": 36.374112,
       "geocodeSimilarity": 0.96,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 354
     },
     {
       "name": "丽枫酒店(淄博人民西路店)",
@@ -1513,7 +1779,10 @@
       "lng": 118.020017,
       "lat": 36.81512,
       "geocodeSimilarity": 0.7692,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 28
     },
     {
       "name": "喆啡酒店(青岛石油大学吾悦广场店)",
@@ -1530,7 +1799,10 @@
       "lng": 120.158779,
       "lat": 35.956176,
       "geocodeSimilarity": 0.8462,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 484
     },
     {
       "name": "维也纳国际酒店(海天路店)",
@@ -1547,7 +1819,10 @@
       "lng": 121.169581,
       "lat": 36.767558,
       "geocodeSimilarity": 0.8462,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 304
     },
     {
       "name": "希岸酒店(威海高铁站韩乐坊九龙城店)",
@@ -1564,7 +1839,10 @@
       "lng": 122.179236,
       "lat": 37.423614,
       "geocodeSimilarity": 0.7742,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 445
     },
     {
       "name": "凯里亚德酒店(枣庄万达广场店)",
@@ -1581,7 +1859,10 @@
       "lng": 117.256013,
       "lat": 34.795366,
       "geocodeSimilarity": 0.9286,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 556
     },
     {
       "name": "麗枫酒店(威海火炬八街国际海水浴场店)",
@@ -1598,7 +1879,10 @@
       "lng": 122.066682,
       "lat": 37.527563,
       "geocodeSimilarity": 0.7647,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 43
     },
     {
       "name": "希岸酒店(淄博山东理工大学东校店)",
@@ -1615,7 +1899,10 @@
       "lng": 118.041148,
       "lat": 36.807385,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 437
     },
     {
       "name": "维也纳3好酒店(临沂大学国际博览中心商城店)",
@@ -1632,7 +1919,10 @@
       "lng": 118.2513,
       "lat": 35.093399,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 351
     },
     {
       "name": "希岸酒店(潍坊泰华城火车站店)",
@@ -1649,7 +1939,10 @@
       "lng": 119.100388,
       "lat": 36.703984,
       "geocodeSimilarity": 0.8696,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 434
     },
     {
       "name": "维也纳酒店(枣庄高铁站店)",
@@ -1666,7 +1959,10 @@
       "lng": 117.316264,
       "lat": 34.804249,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 214
     },
     {
       "name": "希岸酒店(淄博周村古商城区政府店)",
@@ -1683,7 +1979,10 @@
       "lng": 117.867005,
       "lat": 36.81011,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 438
     },
     {
       "name": "麗枫酒店(蓝谷路店)",
@@ -1700,12 +1999,15 @@
       "lng": 120.679545,
       "lat": 36.360903,
       "geocodeSimilarity": 0.4762,
-      "geocodeStatus": "review"
+      "geocodeStatus": "review",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 12
     },
     {
       "name": "潮漫酒店(威海站韩乐坊不夜城店)",
       "city": "威海市",
-      "provider": "潍坊私访记文化传媒有限公司",
+      "provider": "未绑定服务商",
       "poiId": "7636633542708955171",
       "sourceRowIndex": 100,
       "sourceName": "潮漫酒店(威海韩乐坊高铁站店)",
@@ -1717,7 +2019,10 @@
       "lng": 122.149619,
       "lat": 37.423455,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 414
     },
     {
       "name": "希岸·轻雅酒店(日照东夷小镇第三海水浴场店)",
@@ -1734,7 +2039,10 @@
       "lng": 119.564813,
       "lat": 35.440556,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 468
     },
     {
       "name": "白玉兰酒店(威海刘公岛景区幸福门店)",
@@ -1751,7 +2059,10 @@
       "lng": 122.128716,
       "lat": 37.484435,
       "geocodeSimilarity": 0.9412,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 380
     },
     {
       "name": "白玉兰(商务)酒店(潍坊青州古城衡王府路店)",
@@ -1768,7 +2079,10 @@
       "lng": 118.475634,
       "lat": 36.694026,
       "geocodeSimilarity": 0.7143,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 407
     },
     {
       "name": "麗枫酒店(滕州市政府吾悦广场店)",
@@ -1785,7 +2099,10 @@
       "lng": 117.142876,
       "lat": 35.110305,
       "geocodeSimilarity": 0.9231,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 23
     },
     {
       "name": "喆啡酒店(青岛北站李村夜市店)",
@@ -1802,7 +2119,10 @@
       "lng": 120.443962,
       "lat": 36.170443,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 490
     },
     {
       "name": "喆·啡酒店(潍坊火车站泰华城店)",
@@ -1819,7 +2139,10 @@
       "lng": 119.098605,
       "lat": 36.724512,
       "geocodeSimilarity": 0.6897,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 549
     },
     {
       "name": "希岸酒店(临沂商城会展中心汽车站店)",
@@ -1836,7 +2159,10 @@
       "lng": 118.302356,
       "lat": 35.090457,
       "geocodeSimilarity": 0.9412,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 461
     },
     {
       "name": "日照岚山多岛海云居酒店",
@@ -1853,7 +2179,10 @@
       "lng": 119.319559,
       "lat": 35.102054,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 425
     },
     {
       "name": "非繁云居酒店(淄博沂源康源路店)",
@@ -1870,7 +2199,10 @@
       "lng": 118.180786,
       "lat": 36.211766,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 97
     },
     {
       "name": "维也纳酒店(5.0临沂南坊琅琊古城奥体中心店)",
@@ -1887,7 +2219,10 @@
       "lng": 118.337338,
       "lat": 35.121237,
       "geocodeSimilarity": 0.75,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 273
     },
     {
       "name": "白玉兰酒店(临沂市政府万达广场店)",
@@ -1904,7 +2239,10 @@
       "lng": 118.346444,
       "lat": 35.108286,
       "geocodeSimilarity": 0.9375,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 388
     },
     {
       "name": "维也纳3好酒店(山东青岛胶东国际机场空港小镇店)",
@@ -1921,7 +2259,10 @@
       "lng": 120.170797,
       "lat": 36.339631,
       "geocodeSimilarity": 0.7368,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 339
     },
     {
       "name": "麗枫酒店(淄博周村正阳路五洲国际盛世家居广场店)",
@@ -1938,7 +2279,10 @@
       "lng": 117.866419,
       "lat": 36.785738,
       "geocodeSimilarity": 0.6977,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 26
     },
     {
       "name": "麗枫酒店(淄博临淄大院区政府店)",
@@ -1955,7 +2299,10 @@
       "lng": 118.327407,
       "lat": 36.820745,
       "geocodeSimilarity": 0.9286,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 29
     },
     {
       "name": "凯里亚德酒店(威海幸福门威高广场店)",
@@ -1972,7 +2319,10 @@
       "lng": 122.119824,
       "lat": 37.505021,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 560
     },
     {
       "name": "维也纳国际酒店(沂水开先国际店)",
@@ -1989,7 +2339,10 @@
       "lng": 118.610308,
       "lat": 35.796404,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 307
     },
     {
       "name": "IU酒店(淄博万象汇王府井步行街店)",
@@ -2006,12 +2359,15 @@
       "lng": 118.05501,
       "lat": 36.80511,
       "geocodeSimilarity": 0.6897,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 618
     },
     {
       "name": "非繁城品酒店(沂水沂蒙山路店)",
       "city": "临沂市",
-      "provider": "杭州四库传媒有限公司",
+      "provider": "未绑定服务商",
       "poiId": "7050096820748060686",
       "sourceRowIndex": 118,
       "sourceName": "非繁城品酒店(沂水沂蒙山路店)",
@@ -2023,7 +2379,10 @@
       "lng": 118.623935,
       "lat": 35.786292,
       "geocodeSimilarity": 0.8667,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 89
     },
     {
       "name": "维也纳酒店(青岛红岛会展中心高铁站店)",
@@ -2040,7 +2399,10 @@
       "lng": 120.274333,
       "lat": 36.258345,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 194
     },
     {
       "name": "维也纳酒店(费县蓝色港湾店)",
@@ -2055,7 +2417,10 @@
       "address": "",
       "lng": null,
       "lat": null,
-      "geocodeStatus": "no_data"
+      "geocodeStatus": "no_data",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 197
     },
     {
       "name": "白玉兰酒店(日照莒县古城店)",
@@ -2072,12 +2437,15 @@
       "lng": 118.827819,
       "lat": 35.60527,
       "geocodeSimilarity": 0.7692,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 373
     },
     {
       "name": "白玉兰酒店(蒙阴云蒙路店)",
       "city": "临沂市",
-      "provider": "杭州四库传媒有限公司",
+      "provider": "未绑定服务商",
       "poiId": "7038490299923957768",
       "sourceRowIndex": 122,
       "sourceName": "白玉兰酒店(蒙阴云蒙路店)",
@@ -2089,7 +2457,10 @@
       "lng": 117.937748,
       "lat": 35.723585,
       "geocodeSimilarity": 0.9167,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 359
     },
     {
       "name": "维也纳酒店(威海高铁站华夏城海上公园店)",
@@ -2106,7 +2477,10 @@
       "lng": 122.153743,
       "lat": 37.409803,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 224
     },
     {
       "name": "维也纳酒店(滕州火车站店)",
@@ -2123,7 +2497,10 @@
       "lng": 117.157097,
       "lat": 35.093529,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 207
     },
     {
       "name": "白玉兰酒店(威海火炬八街国际海水浴场店)",
@@ -2140,7 +2517,10 @@
       "lng": 122.032281,
       "lat": 37.521113,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 378
     },
     {
       "name": "7天酒店(新7天·淄博临淄天齐路方正2009店)",
@@ -2157,7 +2537,10 @@
       "lng": 118.330387,
       "lat": 36.812506,
       "geocodeSimilarity": 0.75,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 650
     },
     {
       "name": "7天酒店(烟台蓬莱阁景区海水浴场登州路店)",
@@ -2174,7 +2557,10 @@
       "lng": 120.757637,
       "lat": 37.808523,
       "geocodeSimilarity": 0.7778,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 639
     },
     {
       "name": "喆啡酒店(日照万平口灯塔景区店)",
@@ -2191,7 +2577,10 @@
       "lng": 119.5366,
       "lat": 35.389473,
       "geocodeSimilarity": 0.7857,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 501
     },
     {
       "name": "维也纳国际酒店(烟台金沙滩海水浴场振华购物中心店)",
@@ -2208,7 +2597,10 @@
       "lng": 121.246069,
       "lat": 37.562371,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 300
     },
     {
       "name": "维也纳酒店(临沂郯城郯东路店)",
@@ -2225,7 +2617,10 @@
       "lng": 118.357032,
       "lat": 34.634346,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 252
     },
     {
       "name": "维也纳国际酒店(临淄区政府青银高速路口店)",
@@ -2242,7 +2637,10 @@
       "lng": 118.301032,
       "lat": 36.83645,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 326
     },
     {
       "name": "锦江之星(潍坊昌邑店)",
@@ -2259,7 +2657,10 @@
       "lng": 119.403543,
       "lat": 36.861447,
       "geocodeSimilarity": 0.9,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 157
     },
     {
       "name": "7天酒店(淄博沂源健康路店)",
@@ -2276,7 +2677,10 @@
       "lng": 118.168281,
       "lat": 36.181508,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 643
     },
     {
       "name": "麗枫酒店(枣庄高铁站店)",
@@ -2293,7 +2697,10 @@
       "lng": 117.27691,
       "lat": 34.782955,
       "geocodeSimilarity": 0.8333,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 33
     },
     {
       "name": "7天酒店(淄博北站工业职业学院店)",
@@ -2310,7 +2717,10 @@
       "lng": 118.084852,
       "lat": 36.884143,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 645
     },
     {
       "name": "维也纳国际酒店(山东青岛流亭机场高铁北站店)",
@@ -2327,7 +2737,10 @@
       "lng": 120.398831,
       "lat": 36.252418,
       "geocodeSimilarity": 0.9474,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 313
     },
     {
       "name": "白玉兰酒店(青岛东方伊甸园金茂览秀城店)",
@@ -2344,7 +2757,10 @@
       "lng": 120.315006,
       "lat": 36.270892,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 357
     },
     {
       "name": "维也纳酒店(临沂琅琊古城河东吾悦广场店)",
@@ -2361,7 +2777,10 @@
       "lng": 118.38121,
       "lat": 35.066893,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 254
     },
     {
       "name": "丽怡酒店(日照万象汇万平口景区店)",
@@ -2378,7 +2797,10 @@
       "lng": 119.543841,
       "lat": 35.421526,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 588
     },
     {
       "name": "维也纳酒店(潍坊坊子店)",
@@ -2395,12 +2817,15 @@
       "lng": 119.193195,
       "lat": 36.634606,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 205
     },
     {
       "name": "白玉兰酒店(青岛北站君峰路地铁站店)",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "青岛三合酒店管理有限公司",
       "poiId": "7598050158580140068",
       "sourceRowIndex": 141,
       "sourceName": "白玉兰酒店(青岛北站君峰路地铁站店)",
@@ -2412,7 +2837,10 @@
       "lng": 120.417455,
       "lat": 36.163583,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 355
     },
     {
       "name": "维也纳酒店(山亭汉诺路店)",
@@ -2429,7 +2857,10 @@
       "lng": 117.457132,
       "lat": 35.094659,
       "geocodeSimilarity": 0.9167,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 221
     },
     {
       "name": "希岸酒店(蓬莱阁景区店)",
@@ -2446,7 +2877,10 @@
       "lng": 120.724936,
       "lat": 37.793609,
       "geocodeSimilarity": 0.8235,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 432
     },
     {
       "name": "锦江之星酒店(枣庄薛城福星花园店)",
@@ -2463,7 +2897,10 @@
       "lng": 117.261361,
       "lat": 34.813648,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 117
     },
     {
       "name": "麗枫酒店(淄博沂源螳螂河东路店)",
@@ -2480,7 +2917,10 @@
       "lng": 118.153121,
       "lat": 36.194196,
       "geocodeSimilarity": 0.9231,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 25
     },
     {
       "name": "麗枫酒店(临沂市政府五洲湖武汉路店)",
@@ -2497,7 +2937,10 @@
       "lng": 118.326666,
       "lat": 35.124756,
       "geocodeSimilarity": 0.6154,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 85
     },
     {
       "name": "希岸酒店(淄博临淄区政府火车站店)",
@@ -2514,7 +2957,10 @@
       "lng": 118.306375,
       "lat": 36.809789,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 439
     },
     {
       "name": "IU酒店(临沂火车站万象汇店)",
@@ -2531,7 +2977,10 @@
       "lng": 118.342707,
       "lat": 35.032502,
       "geocodeSimilarity": 0.8696,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 624
     },
     {
       "name": "锦江之星(临沂国际机场吾悦广场店)",
@@ -2548,7 +2997,10 @@
       "lng": 118.397357,
       "lat": 35.06478,
       "geocodeSimilarity": 0.9375,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 185
     },
     {
       "name": "锦江之星品尚酒店(烟台开发区五指山路店)",
@@ -2565,7 +3017,10 @@
       "lng": 121.277328,
       "lat": 37.542626,
       "geocodeSimilarity": 0.9412,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 126
     },
     {
       "name": "维也纳酒店(青州高铁站店)",
@@ -2582,7 +3037,10 @@
       "lng": 118.510329,
       "lat": 36.755386,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 189
     },
     {
       "name": "锦江都城酒店(威海刘公岛幸福门店)",
@@ -2599,7 +3057,10 @@
       "lng": 122.122514,
       "lat": 37.499491,
       "geocodeSimilarity": 0.5714,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 107
     },
     {
       "name": "维也纳酒店(临沂河东经开区启阳国际机场店)",
@@ -2616,7 +3077,10 @@
       "lng": 118.485695,
       "lat": 35.002596,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 255
     },
     {
       "name": "7天酒店(青岛火车站中山路店)",
@@ -2633,7 +3097,10 @@
       "lng": 120.323366,
       "lat": 36.080447,
       "geocodeSimilarity": 0.9286,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 630
     },
     {
       "name": "喆啡酒店(青岛CBD新都心凯德广场地铁站店)",
@@ -2650,7 +3117,10 @@
       "lng": 120.392207,
       "lat": 36.108139,
       "geocodeSimilarity": 0.8235,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 494
     },
     {
       "name": "iu酒店·(淄博高新区高铁北站金科学府店)",
@@ -2667,7 +3137,10 @@
       "lng": 118.069104,
       "lat": 36.87729,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 598
     },
     {
       "name": "7天连锁酒店(烟台开发区海水浴场店)",
@@ -2684,7 +3157,10 @@
       "lng": 121.233999,
       "lat": 37.554565,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 665
     },
     {
       "name": "潮漫酒店(费县政务中心理工大学店)",
@@ -2701,7 +3177,10 @@
       "lng": 118.030659,
       "lat": 35.260039,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 417
     },
     {
       "name": "7天优品(青州开发区万隆购物中心店)",
@@ -2718,7 +3197,10 @@
       "lng": 118.504656,
       "lat": 36.728928,
       "geocodeSimilarity": 0.8387,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 687
     },
     {
       "name": "麗枫酒店(青岛红岛高新区览秀城东方伊甸园店)",
@@ -2735,12 +3217,15 @@
       "lng": 120.301567,
       "lat": 36.277132,
       "geocodeSimilarity": 0.8571,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 7
     },
     {
       "name": "锦江都城(威海高铁站韩乐坊酒店)",
       "city": "威海市",
-      "provider": "杭州四库传媒有限公司",
+      "provider": "未绑定服务商",
       "poiId": "6641451352658577415",
       "sourceRowIndex": 161,
       "sourceName": "锦江都城(威海高铁站韩乐坊酒店)",
@@ -2752,7 +3237,10 @@
       "lng": 122.144036,
       "lat": 37.429042,
       "geocodeSimilarity": 0.8966,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 109
     },
     {
       "name": "喆啡酒店(青岛中央商务区利群四方购物广场店)",
@@ -2769,7 +3257,10 @@
       "lng": 120.363532,
       "lat": 36.105115,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 493
     },
     {
       "name": "锦江之星(威海高铁北站欧乐坊商业街酒店)",
@@ -2786,7 +3277,10 @@
       "lng": 122.069176,
       "lat": 37.502291,
       "geocodeSimilarity": 0.9189,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 164
     },
     {
       "name": "锦江之星酒店(临沂商城中心大学城店)",
@@ -2803,7 +3297,10 @@
       "lng": 118.306225,
       "lat": 35.10217,
       "geocodeSimilarity": 0.7879,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 122
     },
     {
       "name": "潮漫酒店(滕州吾悦广场店)",
@@ -2820,7 +3317,10 @@
       "lng": 117.142789,
       "lat": 35.110196,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 413
     },
     {
       "name": "维也纳国际酒店(经典版蓬莱阁景区海水浴场店)",
@@ -2837,7 +3337,10 @@
       "lng": 120.769483,
       "lat": 37.805211,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 297
     },
     {
       "name": "IU酒店(淄博海岱楼西班牙风情街店)",
@@ -2854,7 +3357,10 @@
       "lng": 118.024105,
       "lat": 36.82274,
       "geocodeSimilarity": 0.7429,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 614
     },
     {
       "name": "7天酒店(青岛辽阳西路新业广场地铁站店)",
@@ -2871,7 +3377,10 @@
       "lng": 120.397856,
       "lat": 36.09891,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 628
     },
     {
       "name": "锦江之星品尚酒店(淄博博山客运站店)",
@@ -2888,7 +3397,10 @@
       "lng": 117.860786,
       "lat": 36.514864,
       "geocodeSimilarity": 0.7879,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 127
     },
     {
       "name": "维也纳酒店(5.0烟台蓬莱阁店)",
@@ -2905,7 +3417,10 @@
       "lng": 120.757637,
       "lat": 37.808523,
       "geocodeSimilarity": 0.7333,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 262
     },
     {
       "name": "维也纳酒店(龙口通海路店)",
@@ -2922,7 +3437,10 @@
       "lng": 120.516935,
       "lat": 37.639454,
       "geocodeSimilarity": 0.9167,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 188
     },
     {
       "name": "白玉兰商务酒店(滕州平行南路店)",
@@ -2939,7 +3457,10 @@
       "lng": 117.152482,
       "lat": 35.060625,
       "geocodeSimilarity": 0.8,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 393
     },
     {
       "name": "锦江之星(青州古城博物馆店)",
@@ -2956,7 +3477,10 @@
       "lng": 118.471159,
       "lat": 36.698191,
       "geocodeSimilarity": 0.7826,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 135
     },
     {
       "name": "维也纳酒店(5.0青岛东方影都星光岛店)",
@@ -2973,7 +3497,10 @@
       "lng": 120.112374,
       "lat": 35.897531,
       "geocodeSimilarity": 0.9375,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 261
     },
     {
       "name": "维也纳酒店(日照万平口东夷小镇店)",
@@ -2990,7 +3517,10 @@
       "lng": 119.573193,
       "lat": 35.440406,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 218
     },
     {
       "name": "维也纳3好酒店(临沂罗庄区政府双月湖店)",
@@ -3007,7 +3537,10 @@
       "lng": 118.279008,
       "lat": 34.992911,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 350
     },
     {
       "name": "7天酒店(日照黄海一路店)",
@@ -3024,7 +3557,10 @@
       "lng": 119.542199,
       "lat": 35.393778,
       "geocodeSimilarity": 0.9167,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 647
     },
     {
       "name": "IU酒店(淄博柳泉路店)",
@@ -3041,7 +3577,10 @@
       "lng": 118.055768,
       "lat": 36.825609,
       "geocodeSimilarity": 0.9091,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 615
     },
     {
       "name": "维也纳酒店(青岛西站世界博览城店)",
@@ -3058,7 +3597,10 @@
       "lng": 119.960206,
       "lat": 35.903954,
       "geocodeSimilarity": 0.6667,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 192
     },
     {
       "name": "白玉兰酒店(日照万象汇荣成路店)",
@@ -3075,7 +3617,10 @@
       "lng": 119.542322,
       "lat": 35.421961,
       "geocodeSimilarity": 0.7333,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 377
     },
     {
       "name": "维也纳3好酒店(临沂莒南天桥路店)",
@@ -3092,12 +3637,15 @@
       "lng": 118.842841,
       "lat": 35.190133,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 349
     },
     {
       "name": "维也纳智好酒店(山东烟台泰山路店)",
       "city": "烟台市",
-      "provider": "杭州四库传媒有限公司",
+      "provider": "未绑定服务商",
       "poiId": "6601132528239642627",
       "sourceRowIndex": 182,
       "sourceName": "维也纳智好酒店(山东烟台泰山路店)",
@@ -3109,12 +3657,15 @@
       "lng": 121.268166,
       "lat": 37.551492,
       "geocodeSimilarity": 0.8387,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 281
     },
     {
       "name": "丽怡酒店(淄博柳泉路八大局高新区店)",
       "city": "淄博市",
-      "provider": "潍坊私访记文化传媒有限公司",
+      "provider": "未绑定服务商",
       "poiId": "7522362692641032219",
       "sourceRowIndex": 183,
       "sourceName": "丽怡酒店(淄博柳泉路八大局高新区店)",
@@ -3126,7 +3677,10 @@
       "lng": 118.059523,
       "lat": 36.842497,
       "geocodeSimilarity": 0.8966,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 587
     },
     {
       "name": "白玉兰酒店(琅琊古城店)",
@@ -3143,7 +3697,10 @@
       "lng": 118.387542,
       "lat": 35.090089,
       "geocodeSimilarity": 0.7143,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 360
     },
     {
       "name": "白玉兰酒店(临沂郯城人民路店)",
@@ -3160,7 +3717,10 @@
       "lng": 118.336056,
       "lat": 34.619336,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 385
     },
     {
       "name": "IU酒店(淄博火车站吾悦广场店)",
@@ -3177,7 +3737,10 @@
       "lng": 118.023039,
       "lat": 36.784067,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 612
     },
     {
       "name": "维也纳酒店(青岛金沙滩店)",
@@ -3194,7 +3757,10 @@
       "lng": 120.221149,
       "lat": 35.961469,
       "geocodeSimilarity": 0.7857,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 191
     },
     {
       "name": "锦江之星风尚酒店(枣庄青檀南路店)",
@@ -3211,7 +3777,10 @@
       "lng": 117.555824,
       "lat": 34.815169,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 111
     },
     {
       "name": "非繁云居酒店(临沂沂水大峡谷萤火虫水洞景区店)",
@@ -3228,7 +3797,10 @@
       "lng": 118.433492,
       "lat": 35.715485,
       "geocodeSimilarity": 0.6111,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 99
     },
     {
       "name": "白玉兰酒店(枣庄高铁站太行山路店)",
@@ -3245,7 +3817,10 @@
       "lng": 117.310907,
       "lat": 34.773642,
       "geocodeSimilarity": 0.7333,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 369
     },
     {
       "name": "维也纳酒店(青岛胶东国际机场海尔大道店)",
@@ -3262,7 +3837,10 @@
       "lng": 120.046087,
       "lat": 36.299975,
       "geocodeSimilarity": 0.75,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 193
     },
     {
       "name": "白玉兰商务酒店(日照万平口景区市政府店)",
@@ -3279,7 +3857,10 @@
       "lng": 119.542322,
       "lat": 35.421961,
       "geocodeSimilarity": 0.7647,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 402
     },
     {
       "name": "麗枫酒店(日照岚山多岛海景区店)",
@@ -3296,7 +3877,10 @@
       "lng": 119.335901,
       "lat": 35.093182,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 37
     },
     {
       "name": "希岸酒店(青岛胶东国际机场店)",
@@ -3313,7 +3897,10 @@
       "lng": 120.154852,
       "lat": 36.364863,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 429
     },
     {
       "name": "维也纳酒店(临沂国际会展中心沂河路店)",
@@ -3330,12 +3917,15 @@
       "lng": 118.422691,
       "lat": 35.020832,
       "geocodeSimilarity": 0.8,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 257
     },
     {
       "name": "维也纳国际酒店(临沂泰盛广场万象汇店)",
       "city": "临沂市",
-      "provider": "山东满住酒店管理有限公司",
+      "provider": "未绑定服务商",
       "poiId": "7261480234669574204",
       "sourceRowIndex": 196,
       "sourceName": "维也纳国际酒店(临沂泰盛广场万象汇店)",
@@ -3347,7 +3937,10 @@
       "lng": 118.33423,
       "lat": 35.060299,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 328
     },
     {
       "name": "白玉兰酒店(枣庄高铁站六盘山路店)",
@@ -3364,7 +3957,10 @@
       "lng": 117.315985,
       "lat": 34.795016,
       "geocodeSimilarity": 0.6667,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 398
     },
     {
       "name": "锦江之星品尚青岛栈桥河南路店",
@@ -3381,7 +3977,10 @@
       "lng": 120.316892,
       "lat": 36.069051,
       "geocodeSimilarity": 0.7333,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 125
     },
     {
       "name": "白玉兰酒店(日照海曲东路大润发店)",
@@ -3398,7 +3997,10 @@
       "lng": 119.485361,
       "lat": 35.423412,
       "geocodeSimilarity": 0.9375,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 375
     },
     {
       "name": "IU酒店(淄博中润大道银泰城店)",
@@ -3415,7 +4017,10 @@
       "lng": 118.037382,
       "lat": 36.838414,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 617
     },
     {
       "name": "白玉兰(商务)酒店(日照岚山港多岛海风景区店)",
@@ -3432,12 +4037,15 @@
       "lng": 119.365197,
       "lat": 35.102269,
       "geocodeSimilarity": 0.8125,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 408
     },
     {
       "name": "7天优品 ( 淄博桓台信誉楼店)",
       "city": "淄博市",
-      "provider": "杭州四库传媒有限公司",
+      "provider": "未绑定服务商",
       "poiId": "6601226741941798920",
       "sourceRowIndex": 202,
       "sourceName": "7天优品 ( 淄博桓台信誉楼店)",
@@ -3449,7 +4057,10 @@
       "lng": 118.097466,
       "lat": 36.945207,
       "geocodeSimilarity": 0.8333,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 697
     },
     {
       "name": "7天酒店(淄博火车站万象汇八大局店)",
@@ -3466,7 +4077,10 @@
       "lng": 118.059123,
       "lat": 36.797484,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 642
     },
     {
       "name": "锦江之星(青岛即墨潮海开发区店)",
@@ -3483,7 +4097,10 @@
       "lng": 120.491705,
       "lat": 36.407304,
       "geocodeSimilarity": 0.6,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 142
     },
     {
       "name": "丽柏酒店(青岛城阳区万象汇店)",
@@ -3500,7 +4117,10 @@
       "lng": 120.404792,
       "lat": 36.304881,
       "geocodeSimilarity": 0.9286,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 570
     },
     {
       "name": "7天酒店(青岛台东步行街海信桥地铁站店)",
@@ -3517,7 +4137,10 @@
       "lng": 120.361742,
       "lat": 36.075701,
       "geocodeSimilarity": 0.9412,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 631
     },
     {
       "name": "凯里亚德酒店(日照万平口景区店)",
@@ -3534,7 +4157,10 @@
       "lng": 119.552202,
       "lat": 35.402572,
       "geocodeSimilarity": 0.9333,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 557
     },
     {
       "name": "7天酒店(淄博东四路盛世新城店【新7天】)",
@@ -3551,7 +4177,10 @@
       "lng": 118.082718,
       "lat": 36.803944,
       "geocodeSimilarity": 0.9032,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 646
     },
     {
       "name": "锦江都城酒店(招远开发区黄金珠宝首饰城店)",
@@ -3568,7 +4197,10 @@
       "lng": 120.434316,
       "lat": 37.368872,
       "geocodeSimilarity": 0.9143,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 106
     },
     {
       "name": "7天优品(淄博淄川鸿泰店)",
@@ -3585,12 +4217,15 @@
       "lng": 117.967323,
       "lat": 36.653961,
       "geocodeSimilarity": 0.8148,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 690
     },
     {
       "name": "维也纳智好酒店(青岛火车站台东步行街店)",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "山东满住酒店管理有限公司",
       "poiId": "6825287626581362703",
       "sourceRowIndex": 211,
       "sourceName": "维也纳智好酒店(青岛火车站台东步行街店)",
@@ -3602,7 +4237,10 @@
       "lng": 120.333418,
       "lat": 36.082031,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 278
     },
     {
       "name": "白玉兰酒店(潍坊临朐店)",
@@ -3619,7 +4257,10 @@
       "lng": 118.520729,
       "lat": 36.509841,
       "geocodeSimilarity": 0.9091,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 365
     },
     {
       "name": "7天优品Premium(淄博临淄区稷山路店)",
@@ -3636,7 +4277,10 @@
       "lng": 118.337056,
       "lat": 36.807146,
       "geocodeSimilarity": 0.9268,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 684
     },
     {
       "name": "维也纳国际酒店(潍坊高新区旗舰店)",
@@ -3653,7 +4297,10 @@
       "lng": 119.172518,
       "lat": 36.739338,
       "geocodeSimilarity": 0.7429,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 303
     },
     {
       "name": "维也纳国际酒店(青岛东方伊甸园店)",
@@ -3670,7 +4317,10 @@
       "lng": 120.305075,
       "lat": 36.265131,
       "geocodeSimilarity": 0.7895,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 292
     },
     {
       "name": "麗枫酒店(青岛北站李村夜市店)",
@@ -3687,7 +4337,10 @@
       "lng": 120.443796,
       "lat": 36.170403,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 11
     },
     {
       "name": "麗枫酒店(青州古城店)",
@@ -3704,7 +4357,10 @@
       "lng": 118.502723,
       "lat": 36.690354,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 3
     },
     {
       "name": "麗枫酒店(日照苏宁广场东港区政府店)",
@@ -3721,7 +4377,10 @@
       "lng": 119.466072,
       "lat": 35.430464,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 35
     },
     {
       "name": "7天优品(青岛金沙滩香江路地铁站店)",
@@ -3738,7 +4397,10 @@
       "lng": 120.187179,
       "lat": 35.967254,
       "geocodeSimilarity": 0.9412,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 688
     },
     {
       "name": "喆啡酒店(青岛会展中心店)",
@@ -3755,12 +4417,15 @@
       "lng": 120.482005,
       "lat": 36.113248,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 491
     },
     {
       "name": "锦江之星酒店(临沂北城新区大剧院店)",
       "city": "临沂市",
-      "provider": "杭州四库传媒有限公司",
+      "provider": "未绑定服务商",
       "poiId": "7402857231391131657",
       "sourceRowIndex": 221,
       "sourceName": "锦江之星酒店(临沂北城新区大剧院店)",
@@ -3772,7 +4437,10 @@
       "lng": 118.353301,
       "lat": 35.094379,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 123
     },
     {
       "name": "锦江之星酒店(临沂国际会展中心沂河路店)",
@@ -3789,7 +4457,10 @@
       "lng": 118.425997,
       "lat": 35.01893,
       "geocodeSimilarity": 0.8485,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 121
     },
     {
       "name": "希岸·轻雅酒店(青岛城市阳台海水浴场世博城店)",
@@ -3806,7 +4477,10 @@
       "lng": 120.053559,
       "lat": 35.866741,
       "geocodeSimilarity": 0.8889,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 464
     },
     {
       "name": "维也纳酒店(5.0青岛胶东国际机场站前大道店)",
@@ -3823,12 +4497,15 @@
       "lng": 120.076896,
       "lat": 36.311639,
       "geocodeSimilarity": 0.9474,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 259
     },
     {
       "name": "希岸·轻雅酒店(青岛北站君峰路地铁站店)",
       "city": "青岛市",
-      "provider": "杭州四库传媒有限公司",
+      "provider": "潍坊私访记文化传媒有限公司",
       "poiId": "6729852937574664203",
       "sourceRowIndex": 225,
       "sourceName": "希岸·轻雅酒店(青岛北站君峰路地铁站店)",
@@ -3840,7 +4517,10 @@
       "lng": 120.414957,
       "lat": 36.163473,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 466
     },
     {
       "name": "麗枫酒店(日照万平口万达广场店)",
@@ -3857,7 +4537,10 @@
       "lng": 119.530039,
       "lat": 35.444486,
       "geocodeSimilarity": 0.6,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 39
     },
     {
       "name": "7天酒店(青岛黄岛区董家口泊里地铁站店)",
@@ -3874,12 +4557,15 @@
       "lng": 119.759077,
       "lat": 35.698935,
       "geocodeSimilarity": 0.9474,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 627
     },
     {
       "name": "7天酒店(淄博火车站南广场店)",
       "city": "淄博市",
-      "provider": "杭州四库传媒有限公司",
+      "provider": "未绑定服务商",
       "poiId": "7233752139812571191",
       "sourceRowIndex": 228,
       "sourceName": "7天酒店(淄博火车站南广场店)",
@@ -3891,7 +4577,10 @@
       "lng": 118.078055,
       "lat": 36.775384,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 641
     },
     {
       "name": "７天酒店(青岛即墨鹤山路店)",
@@ -3908,12 +4597,15 @@
       "lng": 120.495204,
       "lat": 36.399087,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 632
     },
     {
       "name": "白玉兰酒店(滕州火车站店)",
       "city": "枣庄市",
-      "provider": "杭州四库传媒有限公司",
+      "provider": "待核实（本次绑定表未覆盖）",
       "poiId": "6697342337808435211",
       "sourceRowIndex": 230,
       "sourceName": "白玉兰酒店(滕州火车站店)",
@@ -3925,7 +4617,10 @@
       "lng": 117.155787,
       "lat": 35.08104,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "杭州四库传媒有限公司"
     },
     {
       "name": "维也纳酒店(淄博易达广场店)",
@@ -3942,7 +4637,10 @@
       "lng": 117.836297,
       "lat": 36.498065,
       "geocodeSimilarity": 0.8571,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 209
     },
     {
       "name": "麗枫酒店(日照港灯塔景区北京路店)",
@@ -3959,7 +4657,10 @@
       "lng": 119.524077,
       "lat": 35.390815,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 36
     },
     {
       "name": "白玉兰商务酒店(淄博周村古商城步行街店)",
@@ -3976,12 +4677,15 @@
       "lng": 117.854398,
       "lat": 36.798042,
       "geocodeSimilarity": 0.9412,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 397
     },
     {
       "name": "希岸酒店(日照东港区万平口万达广场店)",
       "city": "日照市",
-      "provider": "杭州四库传媒有限公司",
+      "provider": "未绑定服务商",
       "poiId": "6849973114420463631",
       "sourceRowIndex": 234,
       "sourceName": "希岸酒店(日照东港区万平口万达广场店)",
@@ -3993,7 +4697,10 @@
       "lng": 119.545205,
       "lat": 35.399724,
       "geocodeSimilarity": 0.6061,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 443
     },
     {
       "name": "7天酒店(荣成石岛赤山风景区店)",
@@ -4010,7 +4717,10 @@
       "lng": 122.425547,
       "lat": 36.889716,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 636
     },
     {
       "name": "锦江之星(青岛即墨古城宝龙广场店)",
@@ -4027,7 +4737,10 @@
       "lng": 120.47189,
       "lat": 36.398389,
       "geocodeSimilarity": 0.9375,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 143
     },
     {
       "name": "维也纳酒店(青岛即墨区古城温泉店)",
@@ -4044,12 +4757,15 @@
       "lng": 120.497127,
       "lat": 36.359102,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 196
     },
     {
       "name": "希岸酒店(日照市政府东港区万象汇店)",
       "city": "日照市",
-      "provider": "杭州四库传媒有限公司",
+      "provider": "未绑定服务商",
       "poiId": "6601144029843294215",
       "sourceRowIndex": 238,
       "sourceName": "希岸酒店(日照市政府东港区万象汇店)",
@@ -4061,7 +4777,10 @@
       "lng": 119.532281,
       "lat": 35.415504,
       "geocodeSimilarity": 0.6875,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 441
     },
     {
       "name": "锦江之星(淄博周村古商城银座店)",
@@ -4078,12 +4797,15 @@
       "lng": 117.858611,
       "lat": 36.801597,
       "geocodeSimilarity": 0.9333,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 160
     },
     {
       "name": "非繁城品(日照万平口灯塔景区店)",
       "city": "日照市",
-      "provider": "杭州四库传媒有限公司",
+      "provider": "未绑定服务商",
       "poiId": "7110793810954848260",
       "sourceRowIndex": 240,
       "sourceName": "非繁城品(日照万平口灯塔景区店)",
@@ -4095,7 +4817,10 @@
       "lng": 119.52778,
       "lat": 35.393534,
       "geocodeSimilarity": 0.5,
-      "geocodeStatus": "review"
+      "geocodeStatus": "review",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 94
     },
     {
       "name": "白玉兰酒店(威海威高广场幸福门店)",
@@ -4112,7 +4837,10 @@
       "lng": 122.119869,
       "lat": 37.50501,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 379
     },
     {
       "name": "白玉兰酒店(枣庄峄城区解放南路店)",
@@ -4129,7 +4857,10 @@
       "lng": 117.573451,
       "lat": 34.760994,
       "geocodeSimilarity": 0.7333,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 370
     },
     {
       "name": "7天优品(枣庄台儿庄古城店)",
@@ -4146,7 +4877,10 @@
       "lng": 117.753721,
       "lat": 34.566089,
       "geocodeSimilarity": 0.9231,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 694
     },
     {
       "name": "维也纳国际酒店(山东青岛金沙滩自贸区店)",
@@ -4163,7 +4897,10 @@
       "lng": 120.177022,
       "lat": 35.98613,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 311
     },
     {
       "name": "7天酒店(日照五莲山风景区店)",
@@ -4180,7 +4917,10 @@
       "lng": 119.449858,
       "lat": 35.678164,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 648
     },
     {
       "name": "白玉兰商务酒店(日照茶叶科创示范园店)",
@@ -4197,7 +4937,10 @@
       "lng": 119.256225,
       "lat": 35.294375,
       "geocodeSimilarity": 0.9375,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 400
     },
     {
       "name": "喆啡·锐品酒店(临沂泰盛广场店)",
@@ -4214,7 +4957,10 @@
       "lng": 118.324369,
       "lat": 35.082599,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 546
     },
     {
       "name": "喆啡酒店(临沂火车站店)",
@@ -4231,7 +4977,10 @@
       "lng": 118.35113,
       "lat": 35.038546,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 542
     },
     {
       "name": "麗枫酒店(烟台海阳政务服务中心海阳高铁站店)",
@@ -4248,7 +4997,10 @@
       "lng": 121.187131,
       "lat": 36.730464,
       "geocodeSimilarity": 0.8889,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 19
     },
     {
       "name": "7天优品(淄博沂源店)",
@@ -4265,7 +5017,10 @@
       "lng": 118.150385,
       "lat": 36.191921,
       "geocodeSimilarity": 0.7778,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 691
     },
     {
       "name": "锦江之星(烟台万达广场环山路店)",
@@ -4282,7 +5037,10 @@
       "lng": 121.401379,
       "lat": 37.528696,
       "geocodeSimilarity": 0.6897,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 155
     },
     {
       "name": "锦江之星(临沂罗庄店)",
@@ -4299,7 +5057,10 @@
       "lng": 118.289582,
       "lat": 34.967778,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 183
     },
     {
       "name": "希岸酒店(威海北站火炬八街海水浴场店)",
@@ -4316,7 +5077,10 @@
       "lng": 122.028641,
       "lat": 37.501628,
       "geocodeSimilarity": 0.8824,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 447
     },
     {
       "name": "锦江之星威海站韩乐坊海上公园店",
@@ -4333,7 +5097,10 @@
       "lng": 122.155388,
       "lat": 37.436513,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 124
     },
     {
       "name": "白玉兰酒店(淄博沂源店)",
@@ -4350,7 +5117,10 @@
       "lng": 118.168707,
       "lat": 36.181563,
       "geocodeSimilarity": 0.8696,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 367
     },
     {
       "name": "IU酒店(青岛金沙滩薛家岛地铁站店)",
@@ -4367,7 +5137,10 @@
       "lng": 120.221669,
       "lat": 35.965237,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 608
     },
     {
       "name": "白玉兰酒店(海阳人民医院金海螺广场店)",
@@ -4384,7 +5157,10 @@
       "lng": 121.16525,
       "lat": 36.779563,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 368
     },
     {
       "name": "维也纳酒店(5.0临沂临沭顺河西街店)",
@@ -4401,7 +5177,10 @@
       "lng": 118.645417,
       "lat": 34.917917,
       "geocodeSimilarity": 0.8571,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 274
     },
     {
       "name": "维也纳酒店(青州古城店)",
@@ -4418,7 +5197,10 @@
       "lng": 118.501535,
       "lat": 36.684693,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 190
     },
     {
       "name": "希岸·轻雅酒店(即墨古城宝龙广场店)",
@@ -4435,7 +5217,10 @@
       "lng": 120.455113,
       "lat": 36.412386,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 472
     },
     {
       "name": "白玉兰商务酒店(淄博新区大学城店)",
@@ -4452,7 +5237,10 @@
       "lng": 117.924388,
       "lat": 36.835531,
       "geocodeSimilarity": 0.8571,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 396
     },
     {
       "name": "7天酒店(淄博市政府八大局店)",
@@ -4469,7 +5257,10 @@
       "lng": 118.056928,
       "lat": 36.820211,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 644
     },
     {
       "name": "维也纳酒店(5.0临沂市中心泰盛广场店)",
@@ -4486,7 +5277,10 @@
       "lng": 118.320498,
       "lat": 35.075305,
       "geocodeSimilarity": 0.9375,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 272
     },
     {
       "name": "维也纳3好酒店(烟台八角湾国际会展中心店)",
@@ -4503,7 +5297,10 @@
       "lng": 121.120748,
       "lat": 37.626233,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 337
     },
     {
       "name": "喆啡酒店(青岛啤酒街中山公园店)",
@@ -4520,7 +5317,10 @@
       "lng": 120.356613,
       "lat": 36.072366,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 486
     },
     {
       "name": "麗枫酒店(威海乳山振华购物中心店)",
@@ -4537,7 +5337,10 @@
       "lng": 121.534931,
       "lat": 36.914046,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 45
     },
     {
       "name": "喆啡酒店(嘉陵江西路地铁站店)",
@@ -4554,7 +5357,10 @@
       "lng": 120.180912,
       "lat": 35.975018,
       "geocodeSimilarity": 0.8387,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 532
     },
     {
       "name": "IU酒店(淄博淄川松龄东路店)",
@@ -4571,7 +5377,10 @@
       "lng": 117.977565,
       "lat": 36.649516,
       "geocodeSimilarity": 0.7333,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 613
     },
     {
       "name": "非繁云居酒店(青州古城店)",
@@ -4588,7 +5397,10 @@
       "lng": 118.49334,
       "lat": 36.694709,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 96
     },
     {
       "name": "日照万平口景区锦江都城酒店",
@@ -4605,7 +5417,10 @@
       "lng": 119.549126,
       "lat": 35.404236,
       "geocodeSimilarity": 0.6667,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 426
     },
     {
       "name": "维也纳酒店(威海火炬八街海水浴场山大店)",
@@ -4622,12 +5437,15 @@
       "lng": 122.058438,
       "lat": 37.518579,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 225
     },
     {
       "name": "白玉兰商务酒店(淄博银座广场西六路店)",
       "city": "淄博市",
-      "provider": "未绑定服务商",
+      "provider": "威海嗨游信息科技有限公司",
       "poiId": "7030364676290512900",
       "sourceRowIndex": 272,
       "sourceName": "白玉兰商务酒店(淄博银座广场西六路店)",
@@ -4639,12 +5457,15 @@
       "lng": 118.033291,
       "lat": 36.812129,
       "geocodeSimilarity": 0.9375,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 394
     },
     {
       "name": "IU酒店(淄博高新区裕民路店)",
       "city": "淄博市",
-      "provider": "杭州四库传媒有限公司",
+      "provider": "未绑定服务商",
       "poiId": "7281879252234930211",
       "sourceRowIndex": 273,
       "sourceName": "IU酒店(淄博高新区裕民路店)",
@@ -4656,7 +5477,10 @@
       "lng": 118.070365,
       "lat": 36.864913,
       "geocodeSimilarity": 0.8387,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 611
     },
     {
       "name": "希岸酒店(日照岚山区政府店)",
@@ -4673,7 +5497,10 @@
       "lng": 119.322404,
       "lat": 35.123062,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 442
     },
     {
       "name": "凯里亚德酒店(威海高铁站店)",
@@ -4690,12 +5517,15 @@
       "lng": 122.147089,
       "lat": 37.423679,
       "geocodeSimilarity": 0.8889,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 559
     },
     {
       "name": "喆啡酒店(滕州市政府吾悦广场店)",
       "city": "枣庄市",
-      "provider": "未绑定服务商",
+      "provider": "杭州四库传媒有限公司",
       "poiId": "7240678096792193061",
       "sourceRowIndex": 276,
       "sourceName": "喆啡酒店(滕州市政府吾悦广场店)",
@@ -4707,7 +5537,10 @@
       "lng": 117.147393,
       "lat": 35.110768,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 500
     },
     {
       "name": "麗枫酒店(烟台金沙滩海水浴场店)",
@@ -4724,7 +5557,10 @@
       "lng": 121.242016,
       "lat": 37.562623,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 16
     },
     {
       "name": "维也纳国际酒店(烟台福山区永达街店)",
@@ -4741,7 +5577,10 @@
       "lng": 121.247812,
       "lat": 37.523323,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 301
     },
     {
       "name": "白玉兰酒店(牟平实验中学店)",
@@ -4758,7 +5597,10 @@
       "lng": 121.589873,
       "lat": 37.39628,
       "geocodeSimilarity": 0.8889,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 362
     },
     {
       "name": "锦江之星品尚酒店(临沂市政府天津路店)",
@@ -4775,7 +5617,10 @@
       "lng": 118.369442,
       "lat": 35.108898,
       "geocodeSimilarity": 0.8,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 129
     },
     {
       "name": "希岸酒店(台儿庄古城店)",
@@ -4792,7 +5637,10 @@
       "lng": 117.752683,
       "lat": 34.560865,
       "geocodeSimilarity": 0.9091,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 459
     },
     {
       "name": "白玉兰商务酒店(烟台蓬莱阁景区登州路店)",
@@ -4809,7 +5657,10 @@
       "lng": 120.767803,
       "lat": 37.79436,
       "geocodeSimilarity": 0.7647,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 392
     },
     {
       "name": "希岸·轻雅酒店(潍坊青州古城宋城店)",
@@ -4826,7 +5677,10 @@
       "lng": 118.479482,
       "lat": 36.689562,
       "geocodeSimilarity": 0.8462,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 467
     },
     {
       "name": "希岸·轻雅酒店(青岛北站水清沟地铁站店)",
@@ -4843,7 +5697,10 @@
       "lng": 120.373017,
       "lat": 36.133671,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 465
     },
     {
       "name": "麗枫酒店(胶州市政府机场店)",
@@ -4860,7 +5717,10 @@
       "lng": 120.032008,
       "lat": 36.277112,
       "geocodeSimilarity": 0.9091,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 14
     },
     {
       "name": "白玉兰酒店(日照港万平口灯塔景区店)",
@@ -4877,7 +5737,10 @@
       "lng": 119.534299,
       "lat": 35.384953,
       "geocodeSimilarity": 0.8649,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 374
     },
     {
       "name": "喆啡酒店(青岛北站李村步行街地铁站店)",
@@ -4894,12 +5757,15 @@
       "lng": 120.420395,
       "lat": 36.161332,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 489
     },
     {
       "name": "丽枫酒店(青岛即墨北站服装城店)",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "杭州四库传媒有限公司",
       "poiId": "7370948118008858660",
       "sourceRowIndex": 288,
       "sourceName": "丽枫酒店(青岛即墨北站服装城店)",
@@ -4911,7 +5777,10 @@
       "lng": 120.401926,
       "lat": 36.397322,
       "geocodeSimilarity": 0.9286,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 10
     },
     {
       "name": "喆啡酒店(青岛北站水清沟地铁站店)",
@@ -4928,7 +5797,10 @@
       "lng": 120.370778,
       "lat": 36.12856,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 488
     },
     {
       "name": "希岸酒店(乳山市金帝购物广场南山路店)",
@@ -4945,7 +5817,10 @@
       "lng": 121.514363,
       "lat": 36.914072,
       "geocodeSimilarity": 0.9143,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 460
     },
     {
       "name": "白玉兰(商务)酒店(威海高铁站青岛中路店)",
@@ -4962,7 +5837,10 @@
       "lng": 122.152087,
       "lat": 37.421498,
       "geocodeSimilarity": 0.7097,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 409
     },
     {
       "name": "白玉兰酒店(青岛五四广场奥帆中心店)",
@@ -4979,7 +5857,10 @@
       "lng": 120.399667,
       "lat": 36.076209,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 356
     },
     {
       "name": "7天酒店(日照五莲县宝山路店)",
@@ -4996,7 +5877,10 @@
       "lng": 119.500283,
       "lat": 35.646267,
       "geocodeSimilarity": 0.8889,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 649
     },
     {
       "name": "维也纳酒店(烟台高铁南站店)",
@@ -5013,7 +5897,10 @@
       "lng": 121.395963,
       "lat": 37.441911,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 202
     },
     {
       "name": "白玉兰商务酒店(日照万平口景区海滨五路店)",
@@ -5030,7 +5917,10 @@
       "lng": 119.533361,
       "lat": 35.400778,
       "geocodeSimilarity": 0.75,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 401
     },
     {
       "name": "白玉兰酒店(恒泰街店)",
@@ -5047,7 +5937,10 @@
       "lng": 122.056934,
       "lat": 37.519982,
       "geocodeSimilarity": 0.56,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 404
     },
     {
       "name": "7天优品Premium(青岛火车站海底隧道店)",
@@ -5064,7 +5957,10 @@
       "lng": 120.297867,
       "lat": 36.060738,
       "geocodeSimilarity": 0.9545,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 683
     },
     {
       "name": "锦江之星酒店(烟台蓬莱区蓬莱阁店)",
@@ -5081,7 +5977,10 @@
       "lng": 120.77269,
       "lat": 37.812482,
       "geocodeSimilarity": 0.9375,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 115
     },
     {
       "name": "麗枫酒店(青岛黄岛区政府世界博览城店)",
@@ -5098,7 +5997,10 @@
       "lng": 120.010564,
       "lat": 35.842062,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 4
     },
     {
       "name": "麗枫酒店(烟台莱阳市中心店)",
@@ -5115,7 +6017,10 @@
       "lng": 120.714623,
       "lat": 36.959193,
       "geocodeSimilarity": 0.9091,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 17
     },
     {
       "name": "麗枫酒店(淄博火车站张店区吾悦广场店)",
@@ -5132,7 +6037,10 @@
       "lng": 118.025055,
       "lat": 36.782493,
       "geocodeSimilarity": 0.9032,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 24
     },
     {
       "name": "麗枫酒店(台儿庄古城店)",
@@ -5149,7 +6057,10 @@
       "lng": 117.750757,
       "lat": 34.558324,
       "geocodeSimilarity": 0.9091,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 77
     },
     {
       "name": "锦江都城(青岛山东科技大学黄岛海尔工业园酒店)",
@@ -5166,7 +6077,10 @@
       "lng": 120.133785,
       "lat": 36.012976,
       "geocodeSimilarity": 0.5909,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 108
     },
     {
       "name": "锦江之星品尚(青岛黄岛泊里董家口酒店)",
@@ -5183,7 +6097,10 @@
       "lng": 119.78,
       "lat": 35.699908,
       "geocodeSimilarity": 0.9143,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 130
     },
     {
       "name": "锦江之星品尚(烟台牟平汽车站北关大街店)",
@@ -5200,7 +6117,10 @@
       "lng": 121.587652,
       "lat": 37.391662,
       "geocodeSimilarity": 0.9474,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 132
     },
     {
       "name": "维也纳酒店(莱州朗湖国际广场店)",
@@ -5217,12 +6137,15 @@
       "lng": 119.937661,
       "lat": 37.183381,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 198
     },
     {
       "name": "维也纳酒店(潍坊火车站泰华城店)",
       "city": "潍坊市",
-      "provider": "杭州四库传媒有限公司",
+      "provider": "未绑定服务商",
       "poiId": "6601140706620753927",
       "sourceRowIndex": 307,
       "sourceName": "维也纳酒店(潍坊火车站泰华城店)",
@@ -5234,7 +6157,10 @@
       "lng": 119.103977,
       "lat": 36.701886,
       "geocodeSimilarity": 0.8276,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 203
     },
     {
       "name": "维也纳酒店(山东烟台万达广场所城里店)",
@@ -5251,7 +6177,10 @@
       "lng": 121.398709,
       "lat": 37.539001,
       "geocodeSimilarity": 0.9375,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 222
     },
     {
       "name": "维也纳酒店(威海乳山胜利街店)",
@@ -5268,7 +6197,10 @@
       "lng": 121.541296,
       "lat": 36.918369,
       "geocodeSimilarity": 0.9167,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 227
     },
     {
       "name": "维也纳酒店(5.0淄博中润大道店)",
@@ -5285,7 +6217,10 @@
       "lng": 118.043513,
       "lat": 36.83816,
       "geocodeSimilarity": 0.9231,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 264
     },
     {
       "name": "维也纳酒店(5.0海阳高铁站万米海滩浴场店)",
@@ -5302,12 +6237,15 @@
       "lng": 121.219279,
       "lat": 36.700802,
       "geocodeSimilarity": 0.8485,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 265
     },
     {
       "name": "维也纳智好酒店(威海欧乐坊高铁北站店)",
       "city": "威海市",
-      "provider": "杭州四库传媒有限公司",
+      "provider": "青岛蔚蓝梅地亚网络科技有限公司",
       "poiId": "6601247902855612429",
       "sourceRowIndex": 312,
       "sourceName": "维也纳智好酒店(威海欧乐坊高铁北站店)",
@@ -5319,12 +6257,15 @@
       "lng": 122.084796,
       "lat": 37.502006,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 282
     },
     {
       "name": "维也纳智好(威海威高广场幸福门店)",
       "city": "威海市",
-      "provider": "杭州四库传媒有限公司",
+      "provider": "未绑定服务商",
       "poiId": "7279413678598785078",
       "sourceRowIndex": 313,
       "sourceName": "维也纳智好(威海威高广场幸福门店)",
@@ -5336,7 +6277,10 @@
       "lng": 122.125214,
       "lat": 37.498379,
       "geocodeSimilarity": 0.9375,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 287
     },
     {
       "name": "维也纳国际酒店(长岛海滨路店)",
@@ -5353,12 +6297,15 @@
       "lng": 120.732715,
       "lat": 37.918845,
       "geocodeSimilarity": 0.7143,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 294
     },
     {
       "name": "维也纳国际酒店(荣成店)",
       "city": "威海市",
-      "provider": "杭州四库传媒有限公司",
+      "provider": "未绑定服务商",
       "poiId": "6601137413152573453",
       "sourceRowIndex": 315,
       "sourceName": "维也纳国际酒店(荣成店)",
@@ -5370,7 +6317,10 @@
       "lng": 122.419214,
       "lat": 37.124578,
       "geocodeSimilarity": 0.8696,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 296
     },
     {
       "name": "维也纳国际酒店(日照莒县古城店)",
@@ -5387,7 +6337,10 @@
       "lng": 118.88951,
       "lat": 35.567867,
       "geocodeSimilarity": 0.9231,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 310
     },
     {
       "name": "白玉兰酒店(青岛董家口泊里地铁站店)",
@@ -5404,7 +6357,10 @@
       "lng": 119.765856,
       "lat": 35.69939,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 353
     },
     {
       "name": "白玉兰酒店(烟台蓬莱欧乐堡海水浴场店)",
@@ -5421,7 +6377,10 @@
       "lng": 120.806354,
       "lat": 37.802189,
       "geocodeSimilarity": 0.6667,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 363
     },
     {
       "name": "潮漫酒店(青岛草原高尔夫流亭地铁站店)",
@@ -5438,12 +6397,15 @@
       "lng": 120.414399,
       "lat": 36.273924,
       "geocodeSimilarity": 0.7059,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 412
     },
     {
       "name": "潮漫酒店(威海乳山人民广场青山路店)",
       "city": "威海市",
-      "provider": "未绑定服务商",
+      "provider": "潍坊私访记文化传媒有限公司",
       "poiId": "6892229294085376015",
       "sourceRowIndex": 320,
       "sourceName": "潮漫酒店(威海乳山人民广场青山路店)",
@@ -5455,7 +6417,10 @@
       "lng": 121.522844,
       "lat": 36.907838,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 415
     },
     {
       "name": "派酒店(青岛台东步行街店)",
@@ -5472,7 +6437,10 @@
       "lng": 120.364659,
       "lat": 36.078583,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 418
     },
     {
       "name": "希岸酒店(蓬莱阁海水浴场蓬长客港店)",
@@ -5489,7 +6457,10 @@
       "lng": 120.767908,
       "lat": 37.816022,
       "geocodeSimilarity": 0.875,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 431
     },
     {
       "name": "希岸酒店(淄博陶瓷琉璃馆万达广场店)",
@@ -5506,12 +6477,15 @@
       "lng": 118.019654,
       "lat": 36.838066,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 436
     },
     {
       "name": "喆啡酒店(青岛五四广场店)",
       "city": "青岛市",
-      "provider": "青岛三合酒店管理有限公司",
+      "provider": "未绑定服务商",
       "poiId": "7232894086988957756",
       "sourceRowIndex": 324,
       "sourceName": "喆啡酒店(青岛五四广场店)",
@@ -5523,7 +6497,10 @@
       "lng": 120.404173,
       "lat": 36.079728,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 492
     },
     {
       "name": "喆·啡酒店(青岛红岛高铁站会展中心店)",
@@ -5540,7 +6517,10 @@
       "lng": 120.158719,
       "lat": 36.245958,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 548
     },
     {
       "name": "IU酒店(淄博临淄金山店)",
@@ -5557,7 +6537,10 @@
       "lng": 118.237483,
       "lat": 36.733247,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 616
     },
     {
       "name": "7天酒店(黄岛区大场镇政府店)",
@@ -5574,7 +6557,10 @@
       "lng": 119.63966,
       "lat": 35.672041,
       "geocodeSimilarity": 0.9286,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 626
     },
     {
       "name": "7天酒店(青岛中心医院地铁站店)",
@@ -5591,7 +6577,10 @@
       "lng": 120.372805,
       "lat": 36.138118,
       "geocodeSimilarity": 0.875,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 634
     },
     {
       "poiId": "6601126353540483086",
@@ -5600,7 +6589,7 @@
       "sourceRowIndex": 329,
       "district": "青岛北片区",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "维也纳",
       "matchStatus": "legacy-name",
       "amapName": "维也纳酒店(青岛城阳万象汇店)",
@@ -5608,7 +6597,10 @@
       "lng": 120.418557,
       "lat": 36.311673,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "6601139959267084295",
@@ -5617,7 +6609,7 @@
       "sourceRowIndex": 330,
       "district": "青岛北片区",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "麗枫",
       "matchStatus": "legacy-name",
       "amapName": "麗枫酒店(北站四流南路店)",
@@ -5625,7 +6617,10 @@
       "lng": 120.374305,
       "lat": 36.133712,
       "geocodeSimilarity": 0.9167,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "6601142322979670030",
@@ -5634,7 +6629,7 @@
       "sourceRowIndex": 331,
       "district": "青岛北片区",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "锦江之星",
       "matchStatus": "legacy-name",
       "amapName": "锦江之星旅馆(重庆南路新都心店)",
@@ -5642,7 +6637,10 @@
       "lng": 120.380092,
       "lat": 36.113819,
       "geocodeSimilarity": 0.8571,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "6601142441628141581",
@@ -5651,7 +6649,7 @@
       "sourceRowIndex": 332,
       "district": "青岛前海片区",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "麗枫",
       "matchStatus": "legacy-name",
       "amapName": "麗枫酒店(青岛五四广场店)",
@@ -5659,7 +6657,10 @@
       "lng": 120.385855,
       "lat": 36.083141,
       "geocodeSimilarity": 0.7857,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "6601142988573771784",
@@ -5668,7 +6669,7 @@
       "sourceRowIndex": 333,
       "district": "青岛前海片区",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "锦江之星品尚",
       "matchStatus": "legacy-name",
       "amapName": "锦江之星品尚(青岛国际会展中心苗岭路店)",
@@ -5676,7 +6677,10 @@
       "lng": 120.455811,
       "lat": 36.097314,
       "geocodeSimilarity": 0.7317,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "6601148935039879172",
@@ -5685,7 +6689,7 @@
       "sourceRowIndex": 334,
       "district": "日照片区",
       "city": "日照市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "麗枫",
       "matchStatus": "legacy-name",
       "amapName": "麗枫酒店(日照海曲东路大润发店)",
@@ -5693,7 +6697,10 @@
       "lng": 119.485531,
       "lat": 35.420634,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "6601153049010391047",
@@ -5702,13 +6709,16 @@
       "sourceRowIndex": 335,
       "district": "沂枣片区",
       "city": "枣庄市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "待补充",
       "matchStatus": "identity-pending",
       "address": "",
       "lng": null,
       "lat": null,
-      "geocodeStatus": "identity-pending"
+      "geocodeStatus": "identity-pending",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "6601177608082163716",
@@ -5717,7 +6727,7 @@
       "sourceRowIndex": 336,
       "district": "青岛前海片区",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "锦江都城青岛五四广场小麦岛",
       "matchStatus": "legacy-name",
       "amapName": "锦江都城酒店(青岛五四广场小麦岛店)",
@@ -5725,7 +6735,10 @@
       "lng": 120.421081,
       "lat": 36.060877,
       "geocodeSimilarity": 0.9032,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "6601182619147175940",
@@ -5734,7 +6747,7 @@
       "sourceRowIndex": 337,
       "district": "青岛北片区",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "7天",
       "matchStatus": "legacy-name",
       "amapName": "7天连锁酒店(青岛海云庵兴隆路店)",
@@ -5742,7 +6755,10 @@
       "lng": 120.34929,
       "lat": 36.111655,
       "geocodeSimilarity": 0.9286,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "6601263334429853700",
@@ -5751,7 +6767,7 @@
       "sourceRowIndex": 338,
       "district": "青岛北片区",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "潮漫",
       "matchStatus": "legacy-name",
       "amapName": "潮漫酒店(青岛红岛高新区方特店)",
@@ -5759,7 +6775,10 @@
       "lng": 120.292316,
       "lat": 36.252797,
       "geocodeSimilarity": 0.5517,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "6638504156162230280",
@@ -5768,7 +6787,7 @@
       "sourceRowIndex": 339,
       "district": "潍坊片区",
       "city": "潍坊市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "维也纳",
       "matchStatus": "legacy-name",
       "amapName": "维也纳酒店(寿光国际会展中心店)",
@@ -5776,7 +6795,10 @@
       "lng": 118.827323,
       "lat": 36.852069,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "6675486223278114824",
@@ -5785,7 +6807,7 @@
       "sourceRowIndex": 340,
       "district": "青岛西片区",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "喆啡",
       "matchStatus": "legacy-name",
       "amapName": "喆啡酒店(青岛东方影都朝阳山地铁站店)",
@@ -5793,7 +6815,10 @@
       "lng": 120.102997,
       "lat": 35.910075,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "6726338046930716679",
@@ -5802,7 +6827,7 @@
       "sourceRowIndex": 341,
       "district": "潍坊片区",
       "city": "潍坊市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "白玉兰",
       "matchStatus": "legacy-name",
       "amapName": "白玉兰酒店(昌乐中国宝石城店)",
@@ -5810,7 +6835,10 @@
       "lng": 118.840961,
       "lat": 36.722005,
       "geocodeSimilarity": 0.9286,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "6761312198666127364",
@@ -5819,7 +6847,7 @@
       "sourceRowIndex": 342,
       "district": "沂枣片区",
       "city": "枣庄市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "喆啡",
       "matchStatus": "legacy-name",
       "amapName": "喆啡酒店(枣庄光明西路万达店)",
@@ -5827,7 +6855,10 @@
       "lng": 117.270613,
       "lat": 34.809071,
       "geocodeSimilarity": 0.8966,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "6768948891061618699",
@@ -5836,7 +6867,7 @@
       "sourceRowIndex": 343,
       "district": "青岛前海片区",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "维也纳国际",
       "matchStatus": "legacy-name",
       "amapName": "维也纳国际酒店(青岛山东路五四广场万象城店)",
@@ -5844,7 +6875,10 @@
       "lng": 120.376055,
       "lat": 36.075525,
       "geocodeSimilarity": 0.9524,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "6772417065471969288",
@@ -5853,7 +6887,7 @@
       "sourceRowIndex": 344,
       "district": "青岛西片区",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "维也纳智好",
       "matchStatus": "legacy-name",
       "amapName": "维也纳智好酒店(青岛金沙滩吾悦广场店)",
@@ -5861,7 +6895,10 @@
       "lng": 120.163524,
       "lat": 35.928109,
       "geocodeSimilarity": 0.8947,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "6829079597443827724",
@@ -5870,7 +6907,7 @@
       "sourceRowIndex": 345,
       "district": "临沂片区",
       "city": "临沂市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "维也纳国际",
       "matchStatus": "legacy-name",
       "amapName": "维也纳国际酒店(临沂兰陵沂蒙老街国家农业公园店)",
@@ -5878,7 +6915,10 @@
       "lng": 118.040438,
       "lat": 34.844442,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "6911805086289102856",
@@ -5887,7 +6927,7 @@
       "sourceRowIndex": 346,
       "district": "日照片区",
       "city": "日照市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "7天",
       "matchStatus": "legacy-name",
       "amapName": "7天酒店(日照岚山汽车站店)",
@@ -5895,7 +6935,10 @@
       "lng": 119.287519,
       "lat": 35.132932,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "6927018987754620936",
@@ -5904,7 +6947,7 @@
       "sourceRowIndex": 347,
       "district": "青岛北片区",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "希岸轻雅",
       "matchStatus": "legacy-name",
       "amapName": "希岸轻雅酒店(青岛中央商务区台东商业街海泊河地铁站店)",
@@ -5912,7 +6955,10 @@
       "lng": 120.357064,
       "lat": 36.090449,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "6950774265645893640",
@@ -5921,7 +6967,7 @@
       "sourceRowIndex": 348,
       "district": "青岛北片区",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "希岸",
       "matchStatus": "legacy-name",
       "amapName": "希岸酒店(青岛中央商务区山东路店)",
@@ -5929,7 +6975,10 @@
       "lng": 120.368627,
       "lat": 36.093278,
       "geocodeSimilarity": 0.9286,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "6983521522124064805",
@@ -5938,7 +6987,7 @@
       "sourceRowIndex": 349,
       "district": "青岛北片区",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "维也纳智好",
       "matchStatus": "legacy-name",
       "amapName": "维也纳智好酒店(青岛城阳区正阳中路地铁站店)",
@@ -5946,7 +6995,10 @@
       "lng": 120.38927,
       "lat": 36.305372,
       "geocodeSimilarity": 0.9524,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7047705934583302151",
@@ -5963,7 +7015,10 @@
       "lng": 119.541812,
       "lat": 35.425217,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 333
     },
     {
       "poiId": "7094565556354811911",
@@ -5972,7 +7027,7 @@
       "sourceRowIndex": 351,
       "district": "青岛前海片区",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "7天",
       "matchStatus": "legacy-name",
       "amapName": "7天酒店(青岛山东路镇宁立交桥公交站店)",
@@ -5980,7 +7035,10 @@
       "lng": 120.37181,
       "lat": 36.082389,
       "geocodeSimilarity": 0.5128,
-      "geocodeStatus": "review"
+      "geocodeStatus": "review",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7097156075656316958",
@@ -5989,7 +7047,7 @@
       "sourceRowIndex": 352,
       "district": "日照片区",
       "city": "日照市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "锦江都城",
       "matchStatus": "legacy-name",
       "amapName": "锦江都城酒店(日照站海曲东路店)",
@@ -5997,7 +7055,10 @@
       "lng": 119.493777,
       "lat": 35.416135,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7108566216364525598",
@@ -6006,7 +7067,7 @@
       "sourceRowIndex": 353,
       "district": "日照片区",
       "city": "日照市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "希岸",
       "matchStatus": "legacy-name",
       "amapName": "希岸酒店(日照万平口灯塔景区店)",
@@ -6014,7 +7075,10 @@
       "lng": 119.521846,
       "lat": 35.401092,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7118582202354698253",
@@ -6023,7 +7087,7 @@
       "sourceRowIndex": 354,
       "district": "潍坊片区",
       "city": "潍坊市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "维也纳",
       "matchStatus": "legacy-name",
       "amapName": "维也纳酒店(诸城龙都街恐龙公园店)",
@@ -6031,7 +7095,10 @@
       "lng": 119.389862,
       "lat": 35.978099,
       "geocodeSimilarity": 0.9375,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7119454444705548303",
@@ -6040,7 +7107,7 @@
       "sourceRowIndex": 355,
       "district": "日照片区",
       "city": "日照市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "希岸",
       "matchStatus": "legacy-name",
       "amapName": "希岸酒店(日照第三海水浴场店)",
@@ -6048,7 +7115,10 @@
       "lng": 119.579689,
       "lat": 35.452429,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7160166865757865987",
@@ -6057,7 +7127,7 @@
       "sourceRowIndex": 356,
       "district": "临沂片区",
       "city": "临沂市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "白玉兰",
       "matchStatus": "legacy-name",
       "amapName": "白玉兰酒店(临沭世纪广场店)",
@@ -6065,7 +7135,10 @@
       "lng": 118.640805,
       "lat": 34.941074,
       "geocodeSimilarity": 0.9231,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7231915544830543930",
@@ -6074,7 +7147,7 @@
       "sourceRowIndex": 357,
       "district": "青岛西片区",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "白玉兰商务",
       "matchStatus": "legacy-name",
       "amapName": "白玉兰酒店(青岛金沙滩啤酒城店)",
@@ -6082,7 +7155,10 @@
       "lng": 120.220673,
       "lat": 35.96136,
       "geocodeSimilarity": 0.9333,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7234803914019702843",
@@ -6091,7 +7167,7 @@
       "sourceRowIndex": 358,
       "district": "潍坊片区",
       "city": "潍坊市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "麗枫",
       "matchStatus": "legacy-name",
       "amapName": "麗枫酒店(潍坊站南广场店)",
@@ -6099,7 +7175,10 @@
       "lng": 119.094357,
       "lat": 36.696072,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7235866771624822843",
@@ -6108,7 +7187,7 @@
       "sourceRowIndex": 359,
       "district": "威烟片区",
       "city": "威海市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "康铂",
       "matchStatus": "legacy-name",
       "amapName": "康铂酒店(威海影视城高铁北站店)",
@@ -6116,7 +7195,10 @@
       "lng": 122.005443,
       "lat": 37.472386,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7235878705166288936",
@@ -6125,7 +7207,7 @@
       "sourceRowIndex": 360,
       "district": "青岛前海片区",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "7天优品Premium",
       "matchStatus": "legacy-name",
       "amapName": "7天优品酒店(青岛胶东国际机场店)",
@@ -6133,7 +7215,10 @@
       "lng": 120.16817,
       "lat": 36.351474,
       "geocodeSimilarity": 0.6842,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7236577490956486715",
@@ -6142,7 +7227,7 @@
       "sourceRowIndex": 361,
       "district": "淄博片区",
       "city": "淄博市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "麗枫",
       "matchStatus": "legacy-name",
       "amapName": "7天酒店(淄博火车站万象汇八大局店)",
@@ -6150,7 +7235,10 @@
       "lng": 118.059123,
       "lat": 36.797484,
       "geocodeSimilarity": 0.8,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7246707767283550263",
@@ -6159,7 +7247,7 @@
       "sourceRowIndex": 362,
       "district": "潍坊片区",
       "city": "潍坊市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "维也纳3好",
       "matchStatus": "legacy-name",
       "amapName": "维也纳3好酒店(潍坊滨海新区店)",
@@ -6167,7 +7255,10 @@
       "lng": 118.986947,
       "lat": 37.116559,
       "geocodeSimilarity": 0.9333,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7258125865815377939",
@@ -6176,7 +7267,7 @@
       "sourceRowIndex": 363,
       "district": "日照片区",
       "city": "日照市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "希岸Deluxe日照市政府万平口店",
       "matchStatus": "legacy-name",
       "amapName": "希岸Deluxe酒店(日照站奎山体育中心店)",
@@ -6184,7 +7275,10 @@
       "lng": 119.498846,
       "lat": 35.401546,
       "geocodeSimilarity": 0.6667,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7263417326605715514",
@@ -6193,7 +7287,7 @@
       "sourceRowIndex": 364,
       "district": "潍坊片区",
       "city": "潍坊市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "派",
       "matchStatus": "legacy-name",
       "amapName": "派酒店(青州中百大厦宋城古城店)-门前停车场",
@@ -6201,7 +7295,10 @@
       "lng": 118.486425,
       "lat": 36.697525,
       "geocodeSimilarity": 0.6897,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7263703112135739455",
@@ -6210,7 +7307,7 @@
       "sourceRowIndex": 365,
       "district": "烟台片区",
       "city": "烟台市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "莱州喆啡锐品百都",
       "matchStatus": "legacy-name",
       "amapName": "莱州喆啡锐品百都酒店",
@@ -6218,7 +7315,10 @@
       "lng": 119.9389,
       "lat": 37.178698,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7278635729855449129",
@@ -6227,7 +7327,7 @@
       "sourceRowIndex": 366,
       "district": "青岛前海片区",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "7天",
       "matchStatus": "legacy-name",
       "amapName": "7天连锁酒店(青岛国际会展中心株洲路店)",
@@ -6235,7 +7335,10 @@
       "lng": 120.44948,
       "lat": 36.131328,
       "geocodeSimilarity": 0.9412,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7279667800371644472",
@@ -6244,7 +7347,7 @@
       "sourceRowIndex": 367,
       "district": "沂枣片区",
       "city": "枣庄市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "麗枫",
       "matchStatus": "legacy-name",
       "amapName": "麗枫酒店(滕州善国路店)",
@@ -6252,7 +7355,10 @@
       "lng": 117.169568,
       "lat": 35.06871,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7294106056899987493",
@@ -6261,7 +7367,7 @@
       "sourceRowIndex": 368,
       "district": "日照片区",
       "city": "日照市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "潮漫",
       "matchStatus": "legacy-name",
       "amapName": "潮漫酒店(日照站奎山体育中心店)",
@@ -6269,7 +7375,10 @@
       "lng": 119.498796,
       "lat": 35.401536,
       "geocodeSimilarity": 0.6154,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7346450068976699432",
@@ -6278,7 +7387,7 @@
       "sourceRowIndex": 369,
       "district": "淄博片区",
       "city": "淄博市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "白玉兰商务",
       "matchStatus": "legacy-name",
       "amapName": "白玉兰酒店(临淄鱼盐里商业中心店)",
@@ -6286,7 +7395,10 @@
       "lng": 118.292036,
       "lat": 36.836093,
       "geocodeSimilarity": 0.9375,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7375762783244716071",
@@ -6295,7 +7407,7 @@
       "sourceRowIndex": 370,
       "district": "烟台片区",
       "city": "烟台市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "麗枫",
       "matchStatus": "legacy-name",
       "amapName": "麗枫酒店(蓬莱阁海水浴场蓬长客港店)",
@@ -6303,7 +7415,10 @@
       "lng": 120.767908,
       "lat": 37.816022,
       "geocodeSimilarity": 0.9412,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7408004139642259508",
@@ -6312,7 +7427,7 @@
       "sourceRowIndex": 371,
       "district": "淄博片区",
       "city": "淄博市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "IU",
       "matchStatus": "legacy-name",
       "amapName": "IU酒店(淄博临淄区政府茂业广场店)",
@@ -6320,7 +7435,10 @@
       "lng": 118.300883,
       "lat": 36.824179,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7478554418535729191",
@@ -6337,7 +7455,10 @@
       "lng": 120.303479,
       "lat": 36.056441,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 9
     },
     {
       "poiId": "7489317213380282377",
@@ -6346,7 +7467,7 @@
       "sourceRowIndex": 373,
       "district": "淄博片区",
       "city": "淄博市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "白玉兰商务",
       "matchStatus": "legacy-name",
       "amapName": "白玉兰酒店(淄博八大局淄博站店)",
@@ -6354,7 +7475,10 @@
       "lng": 118.05531,
       "lat": 36.789946,
       "geocodeSimilarity": 0.8485,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7502319841181698085",
@@ -6363,7 +7487,7 @@
       "sourceRowIndex": 374,
       "district": "青岛前海片区",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "喆啡",
       "matchStatus": "legacy-name",
       "amapName": "喆啡酒店(青岛五四广场万象城店)",
@@ -6371,7 +7495,10 @@
       "lng": 120.3773,
       "lat": 36.079738,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7505983552429754420",
@@ -6388,7 +7515,10 @@
       "lng": 119.53167,
       "lat": 35.410869,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 217
     },
     {
       "poiId": "7510043672210065462",
@@ -6397,7 +7527,7 @@
       "sourceRowIndex": 376,
       "district": "青岛前海片区",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "希岸",
       "matchStatus": "legacy-name",
       "amapName": "青岛石广酒店(五四广场宁夏路地铁站店)",
@@ -6405,7 +7535,10 @@
       "lng": 120.381268,
       "lat": 36.076747,
       "geocodeSimilarity": 0.7027,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7510795795122260019",
@@ -6414,7 +7547,7 @@
       "sourceRowIndex": 377,
       "district": "青岛西片区",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "喆啡",
       "matchStatus": "legacy-name",
       "amapName": "喆啡酒店(青岛金沙滩安子地铁站店)",
@@ -6422,7 +7555,10 @@
       "lng": 120.234255,
       "lat": 35.968432,
       "geocodeSimilarity": 0.9091,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7515613727555586057",
@@ -6431,7 +7567,7 @@
       "sourceRowIndex": 378,
       "district": "青岛前海片区",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "潮漫",
       "matchStatus": "legacy-name",
       "amapName": "潮漫酒店(青岛栈桥火车站店)",
@@ -6439,7 +7575,10 @@
       "lng": 120.318425,
       "lat": 36.06455,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7518676336244688930",
@@ -6448,7 +7587,7 @@
       "sourceRowIndex": 379,
       "district": "青岛前海片区",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "潮漫",
       "matchStatus": "legacy-name",
       "amapName": "潮漫酒店(青岛北站永年路地铁站店)",
@@ -6456,7 +7595,10 @@
       "lng": 120.394365,
       "lat": 36.18341,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7524950831624357942",
@@ -6465,7 +7607,7 @@
       "sourceRowIndex": 380,
       "district": "青岛前海片区",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "希岸",
       "matchStatus": "legacy-name",
       "amapName": "希岸酒店(青岛五四广场地铁站万象城店)",
@@ -6473,7 +7615,10 @@
       "lng": 120.37798,
       "lat": 36.072768,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7526261477632641076",
@@ -6482,7 +7627,7 @@
       "sourceRowIndex": 381,
       "district": "潍坊片区",
       "city": "潍坊市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "丽柏",
       "matchStatus": "legacy-name",
       "amapName": "丽柏酒店(潍坊安丘泰华城新汽车站店)",
@@ -6490,7 +7635,10 @@
       "lng": 119.220725,
       "lat": 36.414449,
       "geocodeSimilarity": 0.6207,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7534536896018384915",
@@ -6499,7 +7647,7 @@
       "sourceRowIndex": 382,
       "district": "青岛北片区",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "潮漫",
       "matchStatus": "legacy-name",
       "amapName": "潮漫酒店(青岛方特梦幻王国店)",
@@ -6507,7 +7655,10 @@
       "lng": 120.267784,
       "lat": 36.257901,
       "geocodeSimilarity": 0.5,
-      "geocodeStatus": "review"
+      "geocodeStatus": "review",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7550928499763054619",
@@ -6516,7 +7667,7 @@
       "sourceRowIndex": 383,
       "district": "青岛前海片区",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "白玉兰商务",
       "matchStatus": "legacy-name",
       "amapName": "白玉兰商务酒店(青岛五四广场海信广场店)",
@@ -6524,7 +7675,10 @@
       "lng": 120.397204,
       "lat": 36.062461,
       "geocodeSimilarity": 0.7179,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7554145396998539305",
@@ -6533,7 +7687,7 @@
       "sourceRowIndex": 384,
       "district": "日照片区",
       "city": "日照市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "维也纳国际",
       "matchStatus": "legacy-name",
       "amapName": "维也纳国际酒店(日照五莲店)",
@@ -6541,7 +7695,10 @@
       "lng": 119.217771,
       "lat": 35.775298,
       "geocodeSimilarity": 1.0,
-      "geocodeStatus": "matched"
+      "geocodeStatus": "matched",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7618032740348200979",
@@ -6550,13 +7707,16 @@
       "sourceRowIndex": 385,
       "district": "青岛北片区",
       "city": "青岛市",
-      "provider": "未绑定服务商",
+      "provider": "待核实（本次绑定表未覆盖）",
       "brand": "待补充",
       "matchStatus": "identity-pending",
       "address": "",
       "lng": null,
       "lat": null,
-      "geocodeStatus": "identity-pending"
+      "geocodeStatus": "identity-pending",
+      "bindingStatus": "待核实",
+      "bindingAsOf": null,
+      "previousProvider": "未绑定服务商"
     },
     {
       "poiId": "7626259229695576104",
@@ -6571,7 +7731,10 @@
       "address": "",
       "lng": null,
       "lat": null,
-      "geocodeStatus": "identity-pending"
+      "geocodeStatus": "identity-pending",
+      "bindingStatus": "已核对",
+      "bindingAsOf": "2026-12-04",
+      "bindingSourceRow": 330
     }
   ]
 }

@@ -1,14 +1,18 @@
 var HOTEL_DATASET = {
   "name": "津河省区天津门店真实数据",
-  "source": "生意经真实经营数据 · 2026-10-20",
+  "source": "服务商绑定 · 2026-12-04；经营数据 · 2026-10-20",
   "sourceUrl": "https://yishenweizhong.github.io/life-data-workbench/workbench_jinhe.html#stores",
   "asOf": "2026-10-20",
-  "generatedAt": "2026-10-20T23:59:00+08:00",
+  "generatedAt": "2026-12-04T13:04:17+08:00",
   "period": "2026-10-14 至 2026-10-20",
   "count": 169,
   "storeMatches": 169,
   "scoreMatches": 169,
-  "scope": "天津市 169 家已完成 POI 坐标匹配的真实门店"
+  "scope": "天津市 169 家原地图门店",
+  "bindingAsOf": "2026-12-04",
+  "bindingSource": "3324a524-f9a8-4af5-98a7-e2c4f40f2c70_d244424f-ffb0-4161-a4c2-0c54fa94284a_服务商-2026-12-04 13-04-17.xlsx",
+  "bindingMatched": 169,
+  "bindingMissing": 0
 };
 
 var HOTEL_SEED = [
@@ -36,7 +40,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 315
   },
   {
     "id": "poi-7582047719217170486",
@@ -62,7 +69,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 509
   },
   {
     "id": "poi-7140795379049580552",
@@ -88,7 +98,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 506
   },
   {
     "id": "poi-7537947469422790708",
@@ -114,7 +127,10 @@ var HOTEL_SEED = [
     ],
     "provider": "天津壹欧喜佑文化传媒有限责任公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 526
   },
   {
     "id": "poi-7477819440306849833",
@@ -142,7 +158,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 573
   },
   {
     "id": "poi-7432536549700405263",
@@ -168,7 +187,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 562
   },
   {
     "id": "poi-6917000177886693390",
@@ -193,9 +215,12 @@ var HOTEL_SEED = [
       "提质量",
       "拿收益"
     ],
-    "provider": "北京昱海黑科技有限公司",
+    "provider": "天津叶子四季酒店管理有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 318
   },
   {
     "id": "poi-6601143967197169667",
@@ -221,7 +246,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 182
   },
   {
     "id": "poi-7012523695646181390",
@@ -247,7 +275,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 59
   },
   {
     "id": "poi-7168042609697064960",
@@ -273,7 +304,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 481
   },
   {
     "id": "poi-6824286894663206920",
@@ -301,7 +335,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 525
   },
   {
     "id": "poi-6601134174424270855",
@@ -327,7 +364,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 672
   },
   {
     "id": "poi-7219231268431464482",
@@ -354,7 +394,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 551
   },
   {
     "id": "poi-7554740034436352042",
@@ -381,7 +424,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 606
   },
   {
     "id": "poi-7002795464235960356",
@@ -409,7 +455,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 62
   },
   {
     "id": "poi-6601141169252468743",
@@ -436,7 +485,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 128
   },
   {
     "id": "poi-6823655529584379912",
@@ -462,7 +514,10 @@ var HOTEL_SEED = [
     ],
     "provider": "天津壹欧喜佑文化传媒有限责任公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 317
   },
   {
     "id": "poi-7315682465337739276",
@@ -490,7 +545,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 521
   },
   {
     "id": "poi-6871422071910451214",
@@ -518,7 +576,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 528
   },
   {
     "id": "poi-6924792443753728000",
@@ -545,7 +606,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 267
   },
   {
     "id": "poi-6601137259485857799",
@@ -573,7 +637,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 669
   },
   {
     "id": "poi-6704924329206876168",
@@ -599,7 +666,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 565
   },
   {
     "id": "poi-7487536797837166592",
@@ -625,7 +695,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 676
   },
   {
     "id": "poi-7428829464932386852",
@@ -653,7 +726,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 57
   },
   {
     "id": "poi-6760527857455220743",
@@ -681,7 +757,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 675
   },
   {
     "id": "poi-6848943961499879439",
@@ -708,7 +787,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 563
   },
   {
     "id": "poi-7524979893952579599",
@@ -735,7 +817,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 480
   },
   {
     "id": "poi-6601141215712790541",
@@ -761,7 +846,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 593
   },
   {
     "id": "poi-6601172604214577160",
@@ -789,7 +877,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 602
   },
   {
     "id": "poi-7628436996242802714",
@@ -818,7 +909,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 52
   },
   {
     "id": "poi-7606579912758593588",
@@ -844,7 +938,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 63
   },
   {
     "id": "poi-6684817408277891079",
@@ -871,7 +968,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 346
   },
   {
     "id": "poi-6622218143370577924",
@@ -899,7 +999,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 231
   },
   {
     "id": "poi-7382105696239618067",
@@ -926,7 +1029,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 566
   },
   {
     "id": "poi-7088949461086390303",
@@ -954,7 +1060,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 48
   },
   {
     "id": "poi-7118338141840214028",
@@ -983,7 +1092,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 516
   },
   {
     "id": "poi-6814704502403352590",
@@ -1011,7 +1123,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 508
   },
   {
     "id": "poi-6601149668816603150",
@@ -1040,7 +1155,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 60
   },
   {
     "id": "poi-7344969367873914891",
@@ -1068,7 +1186,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 582
   },
   {
     "id": "poi-7013563128763910175",
@@ -1096,7 +1217,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 69
   },
   {
     "id": "poi-6678104788686686221",
@@ -1124,7 +1248,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 514
   },
   {
     "id": "poi-7001683011994159141",
@@ -1150,7 +1277,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 323
   },
   {
     "id": "poi-6687194211739011080",
@@ -1178,7 +1308,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 621
   },
   {
     "id": "poi-7132466961895819298",
@@ -1207,7 +1340,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 71
   },
   {
     "id": "poi-6601139129520506893",
@@ -1234,7 +1370,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 511
   },
   {
     "id": "poi-6612758568980449287",
@@ -1262,7 +1401,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 519
   },
   {
     "id": "poi-7066806915291940901",
@@ -1290,7 +1432,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 454
   },
   {
     "id": "poi-7151585570098808840",
@@ -1317,7 +1462,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 505
   },
   {
     "id": "poi-6702211947191896077",
@@ -1345,7 +1493,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 527
   },
   {
     "id": "poi-6745184287915575308",
@@ -1373,7 +1524,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 510
   },
   {
     "id": "poi-6601131530519578632",
@@ -1401,7 +1555,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 653
   },
   {
     "id": "poi-7081335014855542792",
@@ -1428,7 +1585,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 513
   },
   {
     "id": "poi-6962005731608397861",
@@ -1456,7 +1616,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 504
   },
   {
     "id": "poi-6601140755148851204",
@@ -1484,7 +1647,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 695
   },
   {
     "id": "poi-7081317759820236811",
@@ -1512,7 +1678,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 238
   },
   {
     "id": "poi-6601137735086376973",
@@ -1540,7 +1709,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 604
   },
   {
     "id": "poi-7301176193271728137",
@@ -1567,7 +1739,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 239
   },
   {
     "id": "poi-7371773508466804772",
@@ -1595,7 +1770,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 451
   },
   {
     "id": "poi-7288933755341768765",
@@ -1620,9 +1798,12 @@ var HOTEL_SEED = [
       "提质量",
       "拿收益"
     ],
-    "provider": "未绑定服务商",
+    "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 589
   },
   {
     "id": "poi-6745379904558237707",
@@ -1650,7 +1831,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 686
   },
   {
     "id": "poi-6702573180134885388",
@@ -1678,7 +1862,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 46
   },
   {
     "id": "poi-6601256643759966222",
@@ -1706,7 +1893,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 56
   },
   {
     "id": "poi-7600620871023069219",
@@ -1734,7 +1924,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 118
   },
   {
     "id": "poi-7278641233155590185",
@@ -1763,7 +1956,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 241
   },
   {
     "id": "poi-7234811941300996157",
@@ -1792,7 +1988,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 30
   },
   {
     "id": "poi-6601148547385559053",
@@ -1818,7 +2017,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 134
   },
   {
     "id": "poi-7232169595811924026",
@@ -1845,7 +2047,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 242
   },
   {
     "id": "poi-7298933210174457883",
@@ -1873,7 +2078,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 529
   },
   {
     "id": "poi-7055809805394380836",
@@ -1901,7 +2109,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 229
   },
   {
     "id": "poi-6601133369990318088",
@@ -1929,7 +2140,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 53
   },
   {
     "id": "poi-7045846491030390819",
@@ -1957,7 +2171,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 322
   },
   {
     "id": "poi-7048813080796465159",
@@ -1985,7 +2202,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 680
   },
   {
     "id": "poi-6819941238427502596",
@@ -2013,7 +2233,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 285
   },
   {
     "id": "poi-6601145666133559304",
@@ -2041,7 +2264,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 620
   },
   {
     "id": "poi-6763895812595468296",
@@ -2069,7 +2295,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 449
   },
   {
     "id": "poi-6601138014561241095",
@@ -2096,7 +2325,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 656
   },
   {
     "id": "poi-6694937194131376131",
@@ -2124,7 +2356,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 523
   },
   {
     "id": "poi-7300763105309493284",
@@ -2150,9 +2385,12 @@ var HOTEL_SEED = [
       "提质量",
       "拿收益"
     ],
-    "provider": "未绑定服务商",
+    "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 55
   },
   {
     "id": "poi-7520175585272793151",
@@ -2179,7 +2417,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 607
   },
   {
     "id": "poi-7081635218968283168",
@@ -2205,9 +2446,12 @@ var HOTEL_SEED = [
       "提质量",
       "拿收益"
     ],
-    "provider": "北京昱海黑科技有限公司",
+    "provider": "天津叶子四季酒店管理有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 343
   },
   {
     "id": "poi-6601155333769414660",
@@ -2234,7 +2478,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 347
   },
   {
     "id": "poi-6664116911141406733",
@@ -2262,7 +2509,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 452
   },
   {
     "id": "poi-7131688853400012831",
@@ -2290,7 +2540,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 518
   },
   {
     "id": "poi-7222162953171109903",
@@ -2318,7 +2571,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 592
   },
   {
     "id": "poi-7231891677697280058",
@@ -2346,7 +2602,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 657
   },
   {
     "id": "poi-7438848647481821247",
@@ -2374,7 +2633,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 382
   },
   {
     "id": "poi-6601134591287756814",
@@ -2402,7 +2664,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 175
   },
   {
     "id": "poi-7556654794754557979",
@@ -2430,7 +2695,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 230
   },
   {
     "id": "poi-7091554083240151078",
@@ -2458,7 +2726,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 405
   },
   {
     "id": "poi-7103176063479449611",
@@ -2486,7 +2757,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 51
   },
   {
     "id": "poi-7028040302908672000",
@@ -2515,7 +2789,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 58
   },
   {
     "id": "poi-6601137242222118916",
@@ -2543,7 +2820,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 168
   },
   {
     "id": "poi-6738219457916733453",
@@ -2571,7 +2851,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 64
   },
   {
     "id": "poi-7231912388596664377",
@@ -2599,7 +2882,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 275
   },
   {
     "id": "poi-6884189081501190148",
@@ -2627,7 +2913,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 345
   },
   {
     "id": "poi-7373180892628158505",
@@ -2655,7 +2944,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 655
   },
   {
     "id": "poi-7355306990149339171",
@@ -2681,7 +2973,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 522
   },
   {
     "id": "poi-6601273342836082702",
@@ -2709,7 +3004,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 233
   },
   {
     "id": "poi-6952624256819660831",
@@ -2737,7 +3035,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 283
   },
   {
     "id": "poi-6601138246594332675",
@@ -2764,7 +3065,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 234
   },
   {
     "id": "poi-6960661316453271588",
@@ -2792,7 +3096,10 @@ var HOTEL_SEED = [
     ],
     "provider": "天津壹欧喜佑文化传媒有限责任公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 67
   },
   {
     "id": "poi-6729055458948024323",
@@ -2820,7 +3127,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 619
   },
   {
     "id": "poi-6601138733221677069",
@@ -2848,7 +3158,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 176
   },
   {
     "id": "poi-7081318591441668127",
@@ -2876,7 +3189,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 50
   },
   {
     "id": "poi-6870867024571009031",
@@ -2904,7 +3220,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 515
   },
   {
     "id": "poi-6886081243822491661",
@@ -2933,7 +3252,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 471
   },
   {
     "id": "poi-7055562225741727744",
@@ -2962,7 +3284,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 520
   },
   {
     "id": "poi-6691413193794799627",
@@ -2988,9 +3313,12 @@ var HOTEL_SEED = [
       "提质量",
       "拿收益"
     ],
-    "provider": "未绑定服务商",
+    "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 244
   },
   {
     "id": "poi-6960652153400592414",
@@ -3018,7 +3346,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 512
   },
   {
     "id": "poi-7254746060860426279",
@@ -3045,7 +3376,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 572
   },
   {
     "id": "poi-7289447316170213391",
@@ -3073,7 +3407,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 276
   },
   {
     "id": "poi-7210590186168649784",
@@ -3101,7 +3438,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 235
   },
   {
     "id": "poi-6601182611198969869",
@@ -3129,7 +3469,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 177
   },
   {
     "id": "poi-6601137938665310216",
@@ -3157,7 +3500,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 179
   },
   {
     "id": "poi-7066985349183965225",
@@ -3186,7 +3532,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 232
   },
   {
     "id": "poi-6979341143678912543",
@@ -3213,7 +3562,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 321
   },
   {
     "id": "poi-6876418317968574479",
@@ -3241,7 +3593,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 507
   },
   {
     "id": "poi-6601141776730294279",
@@ -3268,7 +3623,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 173
   },
   {
     "id": "poi-6601175799364061188",
@@ -3296,7 +3654,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 673
   },
   {
     "id": "poi-6856745426805147648",
@@ -3324,7 +3685,10 @@ var HOTEL_SEED = [
     ],
     "provider": "广西世爵新媒体有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 237
   },
   {
     "id": "poi-7254426995033901111",
@@ -3350,9 +3714,12 @@ var HOTEL_SEED = [
       "提质量",
       "拿收益"
     ],
-    "provider": "未绑定服务商",
+    "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 61
   },
   {
     "id": "poi-7506790632631830547",
@@ -3380,7 +3747,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 90
   },
   {
     "id": "poi-7475952066058258444",
@@ -3409,7 +3779,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 95
   },
   {
     "id": "poi-6601141246784178190",
@@ -3437,7 +3810,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 172
   },
   {
     "id": "poi-6601142168541202436",
@@ -3465,7 +3841,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 658
   },
   {
     "id": "poi-6601144507176060941",
@@ -3493,7 +3872,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 654
   },
   {
     "id": "poi-7237774118546851855",
@@ -3520,7 +3902,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 334
   },
   {
     "id": "poi-6601139281920526343",
@@ -3548,7 +3933,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 54
   },
   {
     "id": "poi-6667085073147283469",
@@ -3576,7 +3964,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 47
   },
   {
     "id": "poi-6780254888182958084",
@@ -3604,7 +3995,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 49
   },
   {
     "id": "poi-7126787508746242061",
@@ -3634,7 +4028,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 65
   },
   {
     "id": "poi-7276268799819515956",
@@ -3662,7 +4059,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 68
   },
   {
     "id": "poi-6845044439950411791",
@@ -3690,7 +4090,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 70
   },
   {
     "id": "poi-7371764058694879247",
@@ -3717,7 +4120,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 91
   },
   {
     "id": "poi-7054677357143001128",
@@ -3745,7 +4151,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 110
   },
   {
     "id": "poi-6601155419589101582",
@@ -3773,7 +4182,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 133
   },
   {
     "id": "poi-6601185119950620686",
@@ -3802,7 +4214,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 169
   },
   {
     "id": "poi-6601138417994565645",
@@ -3830,7 +4245,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 170
   },
   {
     "id": "poi-6601141512925349896",
@@ -3857,7 +4275,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 171
   },
   {
     "id": "poi-6601142402113619976",
@@ -3885,7 +4306,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 174
   },
   {
     "id": "poi-6601146377416230919",
@@ -3914,7 +4338,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 178
   },
   {
     "id": "poi-6601141900550342669",
@@ -3942,7 +4369,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 228
   },
   {
     "id": "poi-7313827518157424677",
@@ -3969,7 +4399,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 236
   },
   {
     "id": "poi-6678148308814268419",
@@ -3997,7 +4430,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 240
   },
   {
     "id": "poi-7357212317975349263",
@@ -4025,7 +4461,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 243
   },
   {
     "id": "poi-6764504457100199943",
@@ -4054,7 +4493,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 269
   },
   {
     "id": "poi-7081621633785399326",
@@ -4083,7 +4525,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 284
   },
   {
     "id": "poi-6796276819977881613",
@@ -4111,7 +4556,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 319
   },
   {
     "id": "poi-6732804669405497351",
@@ -4139,7 +4587,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 320
   },
   {
     "id": "poi-7328337094420465673",
@@ -4169,7 +4620,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 381
   },
   {
     "id": "poi-6601138347408623630",
@@ -4197,7 +4651,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 421
   },
   {
     "id": "poi-6601139036411136007",
@@ -4225,7 +4682,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 448
   },
   {
     "id": "poi-7275258766595983414",
@@ -4255,7 +4715,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 450
   },
   {
     "id": "poi-6601155474995808270",
@@ -4283,7 +4746,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 453
   },
   {
     "id": "poi-6968492066716289061",
@@ -4312,7 +4778,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 469
   },
   {
     "id": "poi-6722060729827985411",
@@ -4340,7 +4809,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 470
   },
   {
     "id": "poi-6924421482093234189",
@@ -4368,7 +4840,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 477
   },
   {
     "id": "poi-6601127322340821000",
@@ -4396,7 +4871,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 517
   },
   {
     "id": "poi-7033990805014448159",
@@ -4425,7 +4903,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 524
   },
   {
     "id": "poi-6843936256708102151",
@@ -4453,7 +4934,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 530
   },
   {
     "id": "poi-7507914299096959012",
@@ -4481,7 +4965,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 553
   },
   {
     "id": "poi-6978083705865406505",
@@ -4508,7 +4995,10 @@ var HOTEL_SEED = [
     ],
     "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 568
   },
   {
     "id": "poi-6737264347510212620",
@@ -4536,7 +5026,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 583
   },
   {
     "id": "poi-7368659319518971919",
@@ -4563,9 +5056,12 @@ var HOTEL_SEED = [
       "附加分",
       "拿收益"
     ],
-    "provider": "未绑定服务商",
+    "provider": "北京昱海黑科技有限公司",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 590
   },
   {
     "id": "poi-7290826708838516777",
@@ -4594,7 +5090,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 591
   },
   {
     "id": "poi-6888584502277326861",
@@ -4622,7 +5121,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 601
   },
   {
     "id": "poi-6601136810775021582",
@@ -4650,7 +5152,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 603
   },
   {
     "id": "poi-7278636439896606774",
@@ -4679,7 +5184,10 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 668
   },
   {
     "id": "poi-7278635139167422503",
@@ -4708,6 +5216,9 @@ var HOTEL_SEED = [
     ],
     "provider": "未绑定服务商",
     "owner": "汇通百达网络科技（上海）有限公司",
-    "updatedAt": "2026-10-20T23:59:00+08:00"
+    "updatedAt": "2026-10-20T23:59:00+08:00",
+    "bindingAsOf": "2026-12-04",
+    "bindingStatus": "已核对",
+    "bindingSourceRow": 674
   }
 ];
