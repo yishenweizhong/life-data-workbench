@@ -4097,48 +4097,6 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
 }
 </style>
 <!-- scheme-a:style:end -->
-
-<style id="employee-live-style">
-#employee-live .kpi-value{font-variant-numeric:tabular-nums}
-#employee-live .employee-note{color:var(--muted);font-size:12px;line-height:1.8;margin:14px 0}
-#employee-live .employee-rankings{margin:20px 0}
-#employee-live .employee-scroll{max-width:100%;overflow:auto;overscroll-behavior-x:contain}
-#employee-live .employee-scroll table{width:100%;min-width:660px}
-#employee-live th,#employee-live td{white-space:nowrap;font-variant-numeric:tabular-nums}
-#employee-live th button{border:0;background:none;color:inherit;font:inherit;cursor:pointer;padding:0;text-align:left}
-#employee-live td:first-child{white-space:normal;min-width:190px;max-width:290px}
-#employee-live td small{display:block;white-space:normal;max-width:290px;font-size:11px;color:var(--muted);line-height:1.6;margin-top:4px;overflow-wrap:anywhere}
-#employee-live td:last-child{white-space:normal;min-width:190px;max-width:280px;font-size:12px;line-height:1.7}
-#employee-live .employee-detail-scroll{max-height:560px}
-#employee-live .employee-detail-scroll thead{position:sticky;top:0;z-index:1}
-#employee-live .employee-state{display:inline-block;padding:4px 8px;border-radius:6px;background:var(--paper);color:var(--muted);font-size:11px}
-#employee-live .employee-state.is-live{color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent)}
-#employee-live .employee-tabs{display:inline-flex;max-width:100%;gap:4px;padding:4px;border-radius:12px;background:var(--paper);margin-bottom:16px}
-#employee-live .employee-tabs button{border:0;border-radius:9px;background:transparent;padding:8px 16px;font:inherit;font-size:12px;color:var(--muted);cursor:pointer}
-#employee-live .employee-tabs .is-active{color:var(--ink);background:var(--glass-solid);box-shadow:0 1px 4px #0001}
-#employee-live .employee-count{font-size:12px;color:var(--muted)}
-#employee-live .employee-download{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:8px 14px;border-radius:12px;color:var(--accent);text-decoration:none;font-size:12px;border:1px solid var(--line)}
-#employee-live .employee-filters input{min-width:0}
-#employee-live #employee-reset{border:1px solid var(--line);background:var(--glass-solid);color:var(--ink);border-radius:10px;padding:8px 14px;min-height:38px;cursor:pointer}
-#employee-live .employee-swipe{display:none}
-#employee-live button:focus-visible,#employee-live a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-#employee-live .employee-empty{padding:36px;text-align:center}
-@media(min-width:701px){#employee-live .employee-filters .wb-filter-open{display:none}}
-@media(max-width:700px){
-#employee-live .section-head{align-items:flex-start;flex-wrap:wrap;gap:10px}
-#employee-live .section-head h2{font-size:22px}
-#employee-live .employee-rankings{grid-template-columns:1fr}
-#employee-live .employee-filters{display:grid;grid-template-columns:1fr auto;gap:10px}
-#employee-live .employee-filters input{grid-column:1/-1;width:100%;height:44px;font-size:16px}
-#employee-live .employee-filters .wb-filter-open{grid-column:1;grid-row:2;justify-self:start;min-height:44px}
-#employee-live #employee-reset{grid-column:2;grid-row:2;justify-self:end;min-height:44px}
-#employee-live .employee-tabs{width:100%}
-#employee-live .employee-tabs button{flex:1;padding:10px;min-height:44px}
-#employee-live .employee-swipe{display:block;color:var(--muted);font-size:11px}
-#employee-live .employee-detail-scroll{max-height:480px}
-#employee-live .employee-download{min-height:44px}
-}
-</style>
 </head>
 <body>
 <div class="app">
@@ -4154,7 +4112,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
     <button class="nav-item" data-target="operation-score"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10"/><path d="M12 12 19 5"/><path d="M16 5h3v3"/><path d="M7 16h10"/></svg></span><span>门店经营分</span></button>
     <button class="nav-item" data-target="inventory"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m21 8-9-5-9 5 9 5 9-5Z"/><path d="m3 8 9 5 9-5M3 12l9 5 9-5M3 16l9 5 9-5"/></svg></span><span>门店库存</span></button>
     <button class="nav-item" data-target="merchant-live"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.93 4.93a10 10 0 0 0 0 14.14M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M8.46 8.46a5 5 0 0 0 0 7.08M15.54 8.46a5 5 0 0 1 0 7.08"/><circle cx="12" cy="12" r="1"/></svg></span><span>商家自播</span></button>
-<button class="nav-item" data-target="employee-live"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.93 4.93a10 10 0 0 0 0 14.14M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M8.46 8.46a5 5 0 0 0 0 7.08M15.54 8.46a5 5 0 0 1 0 7.08"/><circle cx="12" cy="12" r="1"/></svg></span><span>职人直播</span></button>
+
   </aside>
   <main class="content">
     <header class="topbar">
@@ -4165,7 +4123,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
 
     <section class="section active" id="overview">
       <div class="glass-tabs">
-        <button class="glass-tab active">总体</button><button class="glass-tab" data-target="provinces">组织</button><button class="glass-tab" data-target="stores">门店</button><button class="glass-tab" data-target="providers">服务商</button><button class="glass-tab" data-target="voucher">通兑商品</button><button class="glass-tab" data-target="operation-score">经营分</button><button class="glass-tab" data-target="inventory">门店库存</button><button class="glass-tab" data-target="merchant-live">商家自播</button><button class="glass-tab" data-target="employee-live">职人直播</button>
+        <button class="glass-tab active">总体</button><button class="glass-tab" data-target="provinces">组织</button><button class="glass-tab" data-target="stores">门店</button><button class="glass-tab" data-target="providers">服务商</button><button class="glass-tab" data-target="voucher">通兑商品</button><button class="glass-tab" data-target="operation-score">经营分</button><button class="glass-tab" data-target="inventory">门店库存</button><button class="glass-tab" data-target="merchant-live">商家自播</button>
       </div>
       <div class="kpis">
         <article class="kpi"><span class="kpi-label">门店归属支付 GMV</span><b class="kpi-value">7.64万</b><div class="kpi-foot"><span class="positive">+55.6%</span><span>较上期 4.91万</span></div></article>
@@ -5285,127 +5243,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
 
 
 
-    
-<section class="section" id="employee-live">
-  <div class="section-head"><div><h2>职人直播</h2><p>津河省区 · 津北片区 · 2026-11-22 至 2026-11-28 · 数据来源：抖音来客职人明细</p></div>
-  <div class="section-actions"><a class="download-btn employee-download" download href="downloads/职人直播周数据_20261122-20261128.xlsx">下载职人周数据</a></div></div>
-  <div class="kpis"><article class="kpi"><span class="kpi-label">本周直播成交</span><b class="kpi-value">0.00</b><div class="kpi-foot">元 · 同周期UID去重</div></article><article class="kpi"><span class="kpi-label">直播场次</span><b class="kpi-value">0</b><div class="kpi-foot">场 · 周数据</div></article><article class="kpi"><span class="kpi-label">直播时长</span><b class="kpi-value">0.00</b><div class="kpi-foot">小时 · 秒数换算</div></article><article class="kpi"><span class="kpi-label">开播职人</span><b class="kpi-value">0</b><div class="kpi-foot">人 · 场次或时长大于0</div></article><article class="kpi"><span class="kpi-label">已开播门店</span><b class="kpi-value">0</b><div class="kpi-foot">家 / 22 家 · 已确认开播</div></article><article class="kpi"><span class="kpi-label">有职人记录</span><b class="kpi-value">7</b><div class="kpi-foot">家 · 按门店POI匹配</div></article><article class="kpi"><span class="kpi-label">有记录未开播</span><b class="kpi-value">7</b><div class="kpi-foot">家 · 场次与时长均为0</div></article><article class="kpi"><span class="kpi-label">未返回职人记录</span><b class="kpi-value">15</b><div class="kpi-foot">家 · 开播情况未知</div></article></div>
-  <p class="employee-note">已匹配 12 个可识别职人，另有 1 条UID待核实记录。账号全渠道核销包含直播、视频等来源，不等于直播核销。只有本周导出，暂不展示昨日、每日趋势或周环比。</p>
-  <div class="grid-2 equal employee-rankings"><article class="panel"><div class="panel-head"><div><h2>片区开播与成交</h2><p>按已确认成交排序 · 缺失门店另列</p></div></div><div class="employee-scroll"><table><thead><tr><th>片区</th><th>总门店</th><th>已开播</th><th>有记录未开播</th><th>未返回记录</th><th>直播成交（元）</th><th>场次</th></tr></thead><tbody><tr><td>津北片区</td><td>22</td><td>0</td><td>7</td><td>15</td><td>0.00</td><td>0</td></tr></tbody></table></div></article><article class="panel"><div class="panel-head"><div><h2>城市开播与成交</h2><p>按已确认成交排序 · 缺失门店另列</p></div></div><div class="employee-scroll"><table><thead><tr><th>城市</th><th>总门店</th><th>已开播</th><th>有记录未开播</th><th>未返回记录</th><th>直播成交（元）</th><th>场次</th></tr></thead><tbody><tr><td>城市待核实</td><td>2</td><td>0</td><td>1</td><td>1</td><td>0.00</td><td>0</td></tr><tr><td>天津市</td><td>20</td><td>0</td><td>6</td><td>14</td><td>0.00</td><td>0</td></tr></tbody></table></div></article></div>
-  <article class="panel employee-detail">
-    <div class="panel-head"><div><h2>每周明细</h2><p>搜索职人、门店、POI或UID；点击数值列排序</p></div></div>
-    <div class="employee-tabs" role="tablist" aria-label="职人明细类型">
-      <button type="button" role="tab" aria-selected="true" data-employee-view="stores" class="is-active">门店明细 · 22家</button>
-      <button type="button" role="tab" aria-selected="false" data-employee-view="accounts">职人明细</button>
-    </div>
-    <div class="filter-bar employee-filters">
-      <input id="employee-search" type="search" aria-label="搜索职人直播明细" placeholder="搜索职人、门店、POI或UID">
-      <select id="employee-city" aria-label="职人直播城市"><option value="">全部城市</option><option value="城市待核实">城市待核实</option><option value="天津市">天津市</option></select>
-      <select id="employee-state" aria-label="职人直播状态"><option value="">全部状态</option>
-        <option>有开播</option><option>有记录未开播</option><option>未返回职人记录</option>
-        <option>UID待核实</option><option>数据待核实</option></select>
-      <button id="employee-reset" type="button">重置</button>
-    </div>
-    <p class="employee-count" id="employee-count" aria-live="polite"></p>
-    <p class="employee-swipe">左右滑动查看成交、时长和具体说明</p>
-    <div class="employee-scroll employee-detail-scroll"><table id="employee-detail-table"><thead></thead><tbody></tbody></table></div>
-    <p class="employee-note">金额单位：元，时长单位：小时。职人关联数按门店计算，同UID跨店关联不能相加当作省区职人数。
-      “未返回职人记录”仅表示导出未提供该店记录，不能认定没有职人或没有开播。当前下载包含津河315店完整周明细及核对表。</p>
-  </article>
-  <script id="employee-data" type="application/json">{"stores": [{"poi": "6601127322340821000", "name": "喆啡酒店（天津武清高铁站佛罗伦萨小镇店）", "city": "城市待核实", "area": "津北片区", "state": "有记录未开播", "accounts": 2, "unknown": 0, "live_accounts": 0, "source_rows": [117, 303], "note": "有职人记录，直播场次与时长均为0", "直播成交金额（元）": 0.0, "直播场次数": 0.0, "直播时长（秒）": 0.0, "直播观看人次": 0.0, "直播成交订单数": 0.0, "职人成交金额（元）": 0.0, "职人核销金额（元）": 0.0}, {"poi": "6601137938665310216", "name": "锦江之星天津之眼中山路酒店", "city": "天津市", "area": "津北片区", "state": "有记录未开播", "accounts": 1, "unknown": 0, "live_accounts": 0, "source_rows": [81], "note": "有职人记录，直播场次与时长均为0", "直播成交金额（元）": 0.0, "直播场次数": 0.0, "直播时长（秒）": 0.0, "直播观看人次": 0.0, "直播成交订单数": 0.0, "职人成交金额（元）": 0.0, "职人核销金额（元）": 0.0}, {"poi": "6601139129520506893", "name": "喆啡酒店（天津火车站天津之眼店）", "city": "天津市", "area": "津北片区", "state": "有记录未开播", "accounts": 2, "unknown": 0, "live_accounts": 0, "source_rows": [82, 286], "note": "有职人记录，直播场次与时长均为0", "直播成交金额（元）": 0.0, "直播场次数": 0.0, "直播时长（秒）": 0.0, "直播观看人次": 0.0, "直播成交订单数": 0.0, "职人成交金额（元）": 0.0, "职人核销金额（元）": 0.0}, {"poi": "6601256643759966222", "name": "麗枫酒店·天津武清高铁站大光明中心店", "city": "天津市", "area": "津北片区", "state": "未返回职人记录", "accounts": 0, "unknown": 0, "live_accounts": 0, "source_rows": [], "note": "导出未返回该店职人记录，无法判断是否开播", "直播成交金额（元）": null, "直播场次数": null, "直播时长（秒）": null, "直播观看人次": null, "直播成交订单数": null, "职人成交金额（元）": null, "职人核销金额（元）": null}, {"poi": "6601273342836082702", "name": "维也纳酒店（天津武清大华总部店）", "city": "天津市", "area": "津北片区", "state": "未返回职人记录", "accounts": 0, "unknown": 0, "live_accounts": 0, "source_rows": [], "note": "导出未返回该店职人记录，无法判断是否开播", "直播成交金额（元）": null, "直播场次数": null, "直播时长（秒）": null, "直播观看人次": null, "直播成交订单数": null, "职人成交金额（元）": null, "职人核销金额（元）": null}, {"poi": "6684817408277891079", "name": "维也纳3好酒店（天津北辰双街柴楼地铁站店）", "city": "天津市", "area": "津北片区", "state": "有记录未开播", "accounts": 3, "unknown": 0, "live_accounts": 0, "source_rows": [19, 20, 21, 54, 167], "note": "有职人记录，直播场次与时长均为0", "直播成交金额（元）": 0.0, "直播场次数": 0.0, "直播时长（秒）": 0.0, "直播观看人次": 0.0, "直播成交订单数": 0.0, "职人成交金额（元）": 0.0, "职人核销金额（元）": 0.0}, {"poi": "6760527857455220743", "name": "7天优品（天津古文化街天津之眼店）", "city": "天津市", "area": "津北片区", "state": "未返回职人记录", "accounts": 0, "unknown": 0, "live_accounts": 0, "source_rows": [], "note": "导出未返回该店职人记录，无法判断是否开播", "直播成交金额（元）": null, "直播场次数": null, "直播时长（秒）": null, "直播观看人次": null, "直播成交订单数": null, "职人成交金额（元）": null, "职人核销金额（元）": null}, {"poi": "6780254888182958084", "name": "麗枫酒店（天津火车站天津之眼店）", "city": "天津市", "area": "津北片区", "state": "未返回职人记录", "accounts": 0, "unknown": 0, "live_accounts": 0, "source_rows": [], "note": "导出未返回该店职人记录，无法判断是否开播", "直播成交金额（元）": null, "直播场次数": null, "直播时长（秒）": null, "直播观看人次": null, "直播成交订单数": null, "职人成交金额（元）": null, "职人核销金额（元）": null}, {"poi": "6819941238427502596", "name": "维也纳智好酒店（天津之眼古文化街店）", "city": "天津市", "area": "津北片区", "state": "未返回职人记录", "accounts": 0, "unknown": 0, "live_accounts": 0, "source_rows": [], "note": "导出未返回该店职人记录，无法判断是否开播", "直播成交金额（元）": null, "直播场次数": null, "直播时长（秒）": null, "直播观看人次": null, "直播成交订单数": null, "职人成交金额（元）": null, "职人核销金额（元）": null}, {"poi": "6914401232568190990", "name": "维也纳3好酒店(天津淮河道地铁站店)", "city": "天津市", "area": "津北片区", "state": "未返回职人记录", "accounts": 0, "unknown": 0, "live_accounts": 0, "source_rows": [], "note": "导出未返回该店职人记录，无法判断是否开播", "直播成交金额（元）": null, "直播场次数": null, "直播时长（秒）": null, "直播观看人次": null, "直播成交订单数": null, "职人成交金额（元）": null, "职人核销金额（元）": null}, {"poi": "6924421482093234189", "name": "希岸Deluxe酒店天津武清友谊百货店", "city": "天津市", "area": "津北片区", "state": "未返回职人记录", "accounts": 0, "unknown": 0, "live_accounts": 0, "source_rows": [], "note": "导出未返回该店职人记录，无法判断是否开播", "直播成交金额（元）": null, "直播场次数": null, "直播时长（秒）": null, "直播观看人次": null, "直播成交订单数": null, "职人成交金额（元）": null, "职人核销金额（元）": null}, {"poi": "6960652153400592414", "name": "喆啡酒店（天津火车站天津之眼中山路地铁站店）", "city": "天津市", "area": "津北片区", "state": "未返回职人记录", "accounts": 0, "unknown": 0, "live_accounts": 0, "source_rows": [], "note": "导出未返回该店职人记录，无法判断是否开播", "直播成交金额（元）": null, "直播场次数": null, "直播时长（秒）": null, "直播观看人次": null, "直播成交订单数": null, "职人成交金额（元）": null, "职人核销金额（元）": null}, {"poi": "7013563128763910175", "name": "麗枫酒店·天津北辰道儿童医院刘园地铁站店", "city": "天津市", "area": "津北片区", "state": "有记录未开播", "accounts": 1, "unknown": 1, "live_accounts": 0, "source_rows": [140, 166], "note": "有职人记录，直播场次与时长均为0", "直播成交金额（元）": 0.0, "直播场次数": 0.0, "直播时长（秒）": 0.0, "直播观看人次": 0.0, "直播成交订单数": 0.0, "职人成交金额（元）": 0.0, "职人核销金额（元）": 0.0}, {"poi": "7081318591441668127", "name": "麗枫酒店· 天津站意式风情区天津之眼店", "city": "天津市", "area": "津北片区", "state": "未返回职人记录", "accounts": 0, "unknown": 0, "live_accounts": 0, "source_rows": [], "note": "导出未返回该店职人记录，无法判断是否开播", "直播成交金额（元）": null, "直播场次数": null, "直播时长（秒）": null, "直播观看人次": null, "直播成交订单数": null, "职人成交金额（元）": null, "职人核销金额（元）": null}, {"poi": "7140795379049580552", "name": "喆啡酒店天津西站天津之眼店", "city": "天津市", "area": "津北片区", "state": "未返回职人记录", "accounts": 0, "unknown": 0, "live_accounts": 0, "source_rows": [], "note": "导出未返回该店职人记录，无法判断是否开播", "直播成交金额（元）": null, "直播场次数": null, "直播时长（秒）": null, "直播观看人次": null, "直播成交订单数": null, "职人成交金额（元）": null, "职人核销金额（元）": null}, {"poi": "7222162953171109903", "name": "丽怡酒店（天津武清开发区万达店）", "city": "天津市", "area": "津北片区", "state": "有记录未开播", "accounts": 2, "unknown": 0, "live_accounts": 0, "source_rows": [18, 112], "note": "有职人记录，直播场次与时长均为0", "直播成交金额（元）": 0.0, "直播场次数": 0.0, "直播时长（秒）": 0.0, "直播观看人次": 0.0, "直播成交订单数": 0.0, "职人成交金额（元）": 0.0, "职人核销金额（元）": 0.0}, {"poi": "7232169595811924026", "name": "维也纳酒店（天津北辰区华北集团地铁站店）", "city": "天津市", "area": "津北片区", "state": "未返回职人记录", "accounts": 0, "unknown": 0, "live_accounts": 0, "source_rows": [], "note": "导出未返回该店职人记录，无法判断是否开播", "直播成交金额（元）": null, "直播场次数": null, "直播时长（秒）": null, "直播观看人次": null, "直播成交订单数": null, "职人成交金额（元）": null, "职人核销金额（元）": null}, {"poi": "7275258766595983414", "name": "希岸酒店天津宜兴埠北地铁站店", "city": "天津市", "area": "津北片区", "state": "未返回职人记录", "accounts": 0, "unknown": 0, "live_accounts": 0, "source_rows": [], "note": "导出未返回该店职人记录，无法判断是否开播", "直播成交金额（元）": null, "直播场次数": null, "直播时长（秒）": null, "直播观看人次": null, "直播成交订单数": null, "职人成交金额（元）": null, "职人核销金额（元）": null}, {"poi": "7278641233155590185", "name": "维也纳智好天津北辰西堤头店", "city": "天津市", "area": "津北片区", "state": "未返回职人记录", "accounts": 0, "unknown": 0, "live_accounts": 0, "source_rows": [], "note": "导出未返回该店职人记录，无法判断是否开播", "直播成交金额（元）": null, "直播场次数": null, "直播时长（秒）": null, "直播观看人次": null, "直播成交订单数": null, "职人成交金额（元）": null, "职人核销金额（元）": null}, {"poi": "7428829464932386852", "name": "麗枫酒店（天津武清京清汽车产业园店）", "city": "天津市", "area": "津北片区", "state": "有记录未开播", "accounts": 1, "unknown": 0, "live_accounts": 0, "source_rows": [197], "note": "有职人记录，直播场次与时长均为0", "直播成交金额（元）": 0.0, "直播场次数": 0.0, "直播时长（秒）": 0.0, "直播观看人次": 0.0, "直播成交订单数": 0.0, "职人成交金额（元）": 0.0, "职人核销金额（元）": 0.0}, {"poi": "7487536797837166592", "name": "7天优品酒店（天津北辰双街工业园区柴楼地铁站店）", "city": "天津市", "area": "津北片区", "state": "未返回职人记录", "accounts": 0, "unknown": 0, "live_accounts": 0, "source_rows": [], "note": "导出未返回该店职人记录，无法判断是否开播", "直播成交金额（元）": null, "直播场次数": null, "直播时长（秒）": null, "直播观看人次": null, "直播成交订单数": null, "职人成交金额（元）": null, "职人核销金额（元）": null}, {"poi": "7507914299096959012", "name": "天津意式风情区原拓酒店", "city": "城市待核实", "area": "津北片区", "state": "未返回职人记录", "accounts": 0, "unknown": 0, "live_accounts": 0, "source_rows": [], "note": "导出未返回该店职人记录，无法判断是否开播", "直播成交金额（元）": null, "直播场次数": null, "直播时长（秒）": null, "直播观看人次": null, "直播成交订单数": null, "职人成交金额（元）": null, "职人核销金额（元）": null}], "accounts": [{"key": "20261122-20261128:2247019023312007", "uid": "2247019023312007", "valid_uid": true, "nickname": "田喜碧", "aliases": ["田喜碧"], "douyin": ["dyx98egdxuu1"], "types": ["个人职人号"], "statuses": ["签约完成"], "period": "20261122-20261128", "pois": ["7222162953171109903"], "source_rows": [18], "metric_conflict": false, "attribution_poi": "7222162953171109903", "直播成交金额（元）": 0.0, "直播场次数": 0.0, "直播时长（秒）": 0.0, "直播观看人次": 0.0, "直播成交订单数": 0.0, "职人成交金额（元）": 0.0, "职人核销金额（元）": 0.0, "live": false, "note": "按周期UID计一次", "stores": ["丽怡酒店（天津武清开发区万达店）"], "cities": ["天津市"], "areas": ["津北片区"]}, {"key": "20261122-20261128:2236824647659085", "uid": "2236824647659085", "valid_uid": true, "nickname": "小维维", "aliases": ["小维维", "维也纳3好酒店（天津北辰柴楼地铁站店）"], "douyin": ["78220480386"], "types": ["商家职人号", "个人职人号"], "statuses": ["升级失败", "已解绑"], "period": "20261122-20261128", "pois": ["6684817408277891079"], "source_rows": [19, 167], "metric_conflict": false, "attribution_poi": "6684817408277891079", "直播成交金额（元）": 0.0, "直播场次数": 0.0, "直播时长（秒）": 0.0, "直播观看人次": 0.0, "直播成交订单数": 0.0, "职人成交金额（元）": 0.0, "职人核销金额（元）": 0.0, "live": false, "note": "同周期UID重复；指标完全一致，仅计一次", "stores": ["维也纳3好酒店（天津北辰双街柴楼地铁站店）"], "cities": ["天津市"], "areas": ["津北片区"]}, {"key": "20261122-20261128:60351689082", "uid": "60351689082", "valid_uid": true, "nickname": "伍贰陆", "aliases": ["伍贰陆", "亦菲·维也纳3好"], "douyin": ["966477894"], "types": ["个人职人号", "商家职人号"], "statuses": ["签约完成", "升级失败"], "period": "20261122-20261128", "pois": ["6684817408277891079"], "source_rows": [20, 21], "metric_conflict": false, "attribution_poi": "6684817408277891079", "直播成交金额（元）": 0.0, "直播场次数": 0.0, "直播时长（秒）": 0.0, "直播观看人次": 0.0, "直播成交订单数": 0.0, "职人成交金额（元）": 0.0, "职人核销金额（元）": 0.0, "live": false, "note": "同周期UID重复；指标完全一致，仅计一次", "stores": ["维也纳3好酒店（天津北辰双街柴楼地铁站店）"], "cities": ["天津市"], "areas": ["津北片区"]}, {"key": "20261122-20261128:78616171534", "uid": "78616171534", "valid_uid": true, "nickname": "Zoe_", "aliases": ["Zoe_"], "douyin": ["zoe86095"], "types": ["个人职人号"], "statuses": ["签约完成"], "period": "20261122-20261128", "pois": ["6684817408277891079"], "source_rows": [54], "metric_conflict": false, "attribution_poi": "6684817408277891079", "直播成交金额（元）": 0.0, "直播场次数": 0.0, "直播时长（秒）": 0.0, "直播观看人次": 0.0, "直播成交订单数": 0.0, "职人成交金额（元）": 0.0, "职人核销金额（元）": 0.0, "live": false, "note": "按周期UID计一次", "stores": ["维也纳3好酒店（天津北辰双街柴楼地铁站店）"], "cities": ["天津市"], "areas": ["津北片区"]}, {"key": "20261122-20261128:2632644665806599", "uid": "2632644665806599", "valid_uid": true, "nickname": "涂玉", "aliases": ["涂玉"], "douyin": ["59988921019"], "types": ["个人职人号"], "statuses": ["签约完成"], "period": "20261122-20261128", "pois": ["6601137938665310216"], "source_rows": [81], "metric_conflict": false, "attribution_poi": "6601137938665310216", "直播成交金额（元）": 0.0, "直播场次数": 0.0, "直播时长（秒）": 0.0, "直播观看人次": 0.0, "直播成交订单数": 0.0, "职人成交金额（元）": 0.0, "职人核销金额（元）": 0.0, "live": false, "note": "按周期UID计一次", "stores": ["锦江之星天津之眼中山路酒店"], "cities": ["天津市"], "areas": ["津北片区"]}, {"key": "20261122-20261128:3438888060988845", "uid": "3438888060988845", "valid_uid": true, "nickname": "海河寄晚风", "aliases": ["海河寄晚风"], "douyin": ["zhefeijsq9988"], "types": ["个人职人号"], "statuses": ["签约完成"], "period": "20261122-20261128", "pois": ["6601139129520506893"], "source_rows": [82], "metric_conflict": false, "attribution_poi": "6601139129520506893", "直播成交金额（元）": 0.0, "直播场次数": 0.0, "直播时长（秒）": 0.0, "直播观看人次": 0.0, "直播成交订单数": 0.0, "职人成交金额（元）": 0.0, "职人核销金额（元）": 0.0, "live": false, "note": "按周期UID计一次", "stores": ["喆啡酒店（天津火车站天津之眼店）"], "cities": ["天津市"], "areas": ["津北片区"]}, {"key": "20261122-20261128:105428866559", "uid": "105428866559", "valid_uid": true, "nickname": "钱串子✨", "aliases": ["钱串子✨"], "douyin": ["qianbao1718"], "types": ["个人职人号"], "statuses": ["签约完成"], "period": "20261122-20261128", "pois": ["7222162953171109903"], "source_rows": [112], "metric_conflict": false, "attribution_poi": "7222162953171109903", "直播成交金额（元）": 0.0, "直播场次数": 0.0, "直播时长（秒）": 0.0, "直播观看人次": 0.0, "直播成交订单数": 0.0, "职人成交金额（元）": 0.0, "职人核销金额（元）": 0.0, "live": false, "note": "按周期UID计一次", "stores": ["丽怡酒店（天津武清开发区万达店）"], "cities": ["天津市"], "areas": ["津北片区"]}, {"key": "20261122-20261128:94319259551", "uid": "94319259551", "valid_uid": true, "nickname": "开心", "aliases": ["开心"], "douyin": ["slnsjy1105"], "types": ["个人职人号"], "statuses": ["签约完成"], "period": "20261122-20261128", "pois": ["6601127322340821000"], "source_rows": [117], "metric_conflict": false, "attribution_poi": "6601127322340821000", "直播成交金额（元）": 0.0, "直播场次数": 0.0, "直播时长（秒）": 0.0, "直播观看人次": 0.0, "直播成交订单数": 0.0, "职人成交金额（元）": 0.0, "职人核销金额（元）": 0.0, "live": false, "note": "按周期UID计一次", "stores": ["喆啡酒店（天津武清高铁站佛罗伦萨小镇店）"], "cities": ["城市待核实"], "areas": ["津北片区"]}, {"key": "20261122-20261128:99330129469", "uid": "99330129469", "valid_uid": true, "nickname": "*鑫*哥*哥*9111*", "aliases": ["*鑫*哥*哥*9111*"], "douyin": ["993723811"], "types": ["个人职人号"], "statuses": ["签约完成"], "period": "20261122-20261128", "pois": ["7013563128763910175"], "source_rows": [140], "metric_conflict": false, "attribution_poi": "7013563128763910175", "直播成交金额（元）": 0.0, "直播场次数": 0.0, "直播时长（秒）": 0.0, "直播观看人次": 0.0, "直播成交订单数": 0.0, "职人成交金额（元）": 0.0, "职人核销金额（元）": 0.0, "live": false, "note": "按周期UID计一次", "stores": ["麗枫酒店·天津北辰道儿童医院刘园地铁站店"], "cities": ["天津市"], "areas": ["津北片区"]}, {"key": "20261122-20261128:无UID行166", "uid": "未返回有效UID", "valid_uid": false, "nickname": "鑫哥哥-麗枫酒店 LAVANDE", "aliases": ["鑫哥哥-麗枫酒店 LAVANDE"], "douyin": ["-"], "types": ["商家职人号"], "statuses": ["创建失败"], "period": "20261122-20261128", "pois": ["7013563128763910175"], "source_rows": [166], "metric_conflict": false, "attribution_poi": "7013563128763910175", "直播成交金额（元）": 0.0, "直播场次数": 0.0, "直播时长（秒）": 0.0, "直播观看人次": 0.0, "直播成交订单数": 0.0, "职人成交金额（元）": 0.0, "职人核销金额（元）": 0.0, "live": false, "note": "UID为0或无效，保留原行；不计入可识别职人数", "stores": ["麗枫酒店·天津北辰道儿童医院刘园地铁站店"], "cities": ["天津市"], "areas": ["津北片区"]}, {"key": "20261122-20261128:94648055523", "uid": "94648055523", "valid_uid": true, "nickname": "✨Shy✨", "aliases": ["✨Shy✨"], "douyin": ["576503647"], "types": ["个人职人号"], "statuses": ["签约完成"], "period": "20261122-20261128", "pois": ["7428829464932386852"], "source_rows": [197], "metric_conflict": false, "attribution_poi": "7428829464932386852", "直播成交金额（元）": 0.0, "直播场次数": 0.0, "直播时长（秒）": 0.0, "直播观看人次": 0.0, "直播成交订单数": 0.0, "职人成交金额（元）": 0.0, "职人核销金额（元）": 0.0, "live": false, "note": "按周期UID计一次", "stores": ["麗枫酒店（天津武清京清汽车产业园店）"], "cities": ["天津市"], "areas": ["津北片区"]}, {"key": "20261122-20261128:1118669191514563", "uid": "1118669191514563", "valid_uid": true, "nickname": "喆啡酒店（天津火车站天津之眼店）丽丽", "aliases": ["喆啡酒店（天津火车站天津之眼店）丽丽"], "douyin": ["29609707784"], "types": ["商家职人号"], "statuses": ["运营中"], "period": "20261122-20261128", "pois": ["6601139129520506893"], "source_rows": [286], "metric_conflict": false, "attribution_poi": "6601139129520506893", "直播成交金额（元）": 0.0, "直播场次数": 0.0, "直播时长（秒）": 0.0, "直播观看人次": 0.0, "直播成交订单数": 0.0, "职人成交金额（元）": 0.0, "职人核销金额（元）": 0.0, "live": false, "note": "按周期UID计一次", "stores": ["喆啡酒店（天津火车站天津之眼店）"], "cities": ["天津市"], "areas": ["津北片区"]}, {"key": "20261122-20261128:2334992934116093", "uid": "2334992934116093", "valid_uid": true, "nickname": "＿Ari.", "aliases": ["＿Ari."], "douyin": ["Yx9826."], "types": ["个人职人号"], "statuses": ["签约完成"], "period": "20261122-20261128", "pois": ["6601127322340821000"], "source_rows": [303], "metric_conflict": false, "attribution_poi": "6601127322340821000", "直播成交金额（元）": 0.0, "直播场次数": 0.0, "直播时长（秒）": 0.0, "直播观看人次": 0.0, "直播成交订单数": 0.0, "职人成交金额（元）": 0.0, "职人核销金额（元）": 0.0, "live": false, "note": "按周期UID计一次", "stores": ["喆啡酒店（天津武清高铁站佛罗伦萨小镇店）"], "cities": ["城市待核实"], "areas": ["津北片区"]}], "metrics": {"amount": "直播成交金额（元）", "sessions": "直播场次数", "seconds": "直播时长（秒）", "views": "直播观看人次", "orders": "直播成交订单数", "total": "职人成交金额（元）", "redeem": "职人核销金额（元）"}}</script>
-  <script>(() => {
-  "use strict";
-  const section = document.getElementById("employee-live");
-  if (!section) return;
-  const data = JSON.parse(document.getElementById("employee-data").textContent);
-  const M = data.metrics;
-  const escape = value => String(value ?? "—").replace(/[&<>"']/g, c =>
-    ({"&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"})[c]);
-  const numeric = (value, digits = 0) => value == null ? "—" :
-    Number(value).toLocaleString("zh-CN", {minimumFractionDigits: digits, maximumFractionDigits: digits});
-  const hours = value => value == null ? "—" : numeric(value / 3600, 2);
-  const small = value => `<small>${escape(value)}</small>`;
-  const badge = state => `<span class="employee-state ${state === "有开播" ? "is-live" : ""}">${escape(state)}</span>`;
-  const textCell = (title, subtitle) => `<td>${escape(title)}${small(subtitle)}</td>`;
-  const commonMetrics = row =>
-    `<td>${numeric(row[M.amount],2)}</td><td>${numeric(row[M.sessions])}</td>` +
-    `<td>${hours(row[M.seconds])}</td><td>${numeric(row[M.views])}</td><td>${numeric(row[M.orders])}</td>`;
-  let view = "stores", sortKey = M.amount, ascending = false;
-  const table = section.querySelector("#employee-detail-table");
-  const body = table.querySelector("tbody");
-  const filter = field => section.querySelector(`#employee-${field}`);
-  const stateOf = row => row.metric_conflict ? "数据待核实" :
-    row.live ? "有开播" : !row.valid_uid ? "UID待核实" : "有记录未开播";
-  const sorted = rows => rows.slice().sort((a,b) => {
-    let va = a[sortKey], vb = b[sortKey];
-    if (va == null && vb != null) return 1;
-    if (vb == null && va != null) return -1;
-    const cmp = typeof va === "number" && typeof vb === "number" ?
-      va-vb : String(va ?? "").localeCompare(String(vb ?? ""), "zh-CN");
-    return (ascending ? 1 : -1) * cmp;
-  });
-  const header = (label, key) => `<th><button type="button" data-employee-sort="${escape(key)}">` +
-    `${escape(label)}<span aria-hidden="true">${key === sortKey ? ascending ? " ↑" : " ↓" : " ↕"}</span></button></th>`;
-  function render() {
-    const q = filter("search").value.trim().toLowerCase();
-    const city = filter("city").value, state = filter("state").value;
-    const source = view === "stores" ? data.stores : data.accounts;
-    const rows = sorted(source.filter(row => {
-      const locations = view === "stores" ? [row.city] : row.cities;
-      const rowState = view === "stores" ? row.state : stateOf(row);
-      return (!q || JSON.stringify(row).toLowerCase().includes(q)) &&
-        (!city || locations.includes(city)) && (!state || rowState === state);
-    }));
-    const commonHead = header("直播成交（元）",M.amount) + header("场次",M.sessions) +
-      header("时长（小时）",M.seconds) + header("观看人次",M.views) + header("订单数",M.orders);
-    table.querySelector("thead").innerHTML = `<tr>${view === "stores" ?
-      header("门店 / POI","name") + header("城市 / 片区","city") + "<th>本周状态</th>" +
-      header("职人关联数","accounts") + header("开播职人","live_accounts") + commonHead + "<th>具体说明</th>" :
-      header("职人 / UID","nickname") + "<th>城市 / 门店 / POI</th><th>本周开播 / 签约状态</th>" +
-      commonHead + header("职人全渠道成交（元）",M.total) + header("职人全渠道核销（元）",M.redeem) +
-      "<th>来源与核对</th>"}</tr>`;
-    body.innerHTML = rows.length ? rows.map(row => `<tr>${view === "stores" ?
-      textCell(row.name,row.poi) + textCell(row.city,row.area) + `<td>${badge(row.state)}</td>` +
-      `<td>${row.accounts}${row.unknown ? small(`另有 ${row.unknown} 条UID待核实`) : ""}</td>` +
-      `<td>${row.live_accounts}</td>` + commonMetrics(row) + textCell(row.note,`源行 ${row.source_rows.join("、") || "无"}`) :
-      textCell(row.nickname,row.uid) +
-      textCell(row.cities.join(" / ") || "门店待核实",
-        (row.stores.join(" / ") || "喆啡酒店（名称对应多个POI）") + " · " + (row.pois.join(" / ") || "POI待核实")) +
-      `<td>${badge(stateOf(row))}${small(row.statuses.join(" / "))}${small(row.types.join(" / "))}</td>` +
-      commonMetrics(row) + `<td>${numeric(row[M.total],2)}</td><td>${numeric(row[M.redeem],2)}</td>` +
-      textCell(row.note,`源行 ${row.source_rows.join("、")} · 曾用昵称 ${row.aliases.join(" / ")} · 抖音号 ${row.douyin.join(" / ")}`)}</tr>`).join("") :
-      `<tr><td colspan="12" class="employee-empty">没有符合条件的记录。可清空搜索或重置筛选。</td></tr>`;
-    section.querySelector("#employee-count").textContent =
-      `当前 ${rows.length} / ${source.length} ${view === "stores" ? "家门店" : "条去重记录（含UID待核实）"}`;
-    table.querySelectorAll("[data-employee-sort]").forEach(button => button.addEventListener("click", () => {
-      const key = button.dataset.employeeSort;
-      ascending = key === sortKey ? !ascending : false;
-      sortKey = key; render();
-    }));
-    for (const button of section.querySelectorAll("[data-employee-view]")) {
-      const active = button.dataset.employeeView === view;
-      button.classList.toggle("is-active", active);
-      button.setAttribute("aria-selected", String(active));
-    }
-  }
-  section.querySelectorAll("[data-employee-view]").forEach(button => button.addEventListener("click", () => {
-    view = button.dataset.employeeView; sortKey = M.amount; ascending = false; render();
-  }));
-  ["search","city","state"].forEach(field => filter(field).addEventListener(field === "search" ? "input" : "change", render));
-  section.querySelector("#employee-reset").addEventListener("click", () => {
-    ["search","city","state"].forEach(field => {
-      filter(field).value = "";
-      filter(field).dispatchEvent(new Event(field === "search" ? "input" : "change", {bubbles:true}));
-    });
-    sortKey=M.amount; ascending=false; render();
-    filter("search").focus();
-  });
-  render();
-})();
-</script>
-</section>
-
-<section class="section" id="merchant-live">
+    <section class="section" id="merchant-live">
       <div class="section-head"><div><h2>商家自播</h2><p>商家官号 · 近 7 日 / 昨日 · 数据来源：生意经</p></div></div>
       <div class="live-view-switch" role="tablist" aria-label="直播时间范围"><button type="button" class="live-view-btn is-active" data-live-view="week" role="tab" aria-selected="true">近 7 天</button><button type="button" class="live-view-btn" data-live-view="day" role="tab" aria-selected="false">昨日</button></div>
       <style>
@@ -5622,10 +5460,11 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
     </section>
 
 
+
   </main>
 </div>
 <nav class="mobile-nav">
-  <button class="active" data-target="overview">总览</button><button data-target="provinces">组织</button><button data-target="stores">门店</button><button data-target="attribution">归因</button><button data-target="providers">服务商</button><button data-target="voucher">通兑</button><button data-target="operation-score">经营分</button><button data-target="inventory">库存</button><button data-target="merchant-live">自播</button><button data-target="employee-live">职人直播</button>
+  <button class="active" data-target="overview">总览</button><button data-target="provinces">组织</button><button data-target="stores">门店</button><button data-target="attribution">归因</button><button data-target="providers">服务商</button><button data-target="voucher">通兑</button><button data-target="operation-score">经营分</button><button data-target="inventory">库存</button><button data-target="merchant-live">自播</button>
 </nav>
 <script>
 const navItems=[...document.querySelectorAll('[data-target]')];
