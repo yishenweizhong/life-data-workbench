@@ -3885,11 +3885,12 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
     </article><article class="panel" style="margin-top:16px"><div class="panel-head"><div><h2>二级片区明细</h2><p>片区不按行政城市推断，以门店总表标注为准</p></div></div>
       <div class="table-scroll">
         <table>
-          <thead><tr><th>一级省区</th><th>二级片区</th><th>主数据门店</th><th>有数据门店</th><th>本期支付</th><th>支付增长率</th><th>本期核销</th><th>核销增长率</th><th>动销门店</th></tr></thead>
+          <thead><tr><th>一级省区</th><th>二级片区</th><th>片区总姓名</th><th>主数据门店</th><th>有数据门店</th><th>本期支付</th><th>支付增长率</th><th>本期核销</th><th>核销增长率</th><th>动销门店</th></tr></thead>
           <tbody>
             <tr>
               <td><strong>河南省区</strong></td>
               <td><strong>郑州南片区</strong></td>
+              <td>高旭阳</td>
               <td class="num">52家</td>
               <td class="num">46家</td>
               <td class="num">14.33万</td>
@@ -5177,9 +5178,17 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
       <article class="panel local-panel" data-panel="growth" style="display:none">
       <div class="table-scroll">
         <table>
-          <thead><tr><th>#</th><th>门店 / 服务商</th><th>本期支付</th><th>上期支付</th><th>增减额</th><th>经营渠道拆解</th></tr></thead>
-          <tbody>
-            <tr>
+          <thead><tr><th>#</th>
+            <th><button class="sort-trigger growth-ranking-sort-trigger" type="button" data-sort-key="store" onclick="sortRankedTable('growth-ranking-body','growth-ranking-sort-trigger','store','store')" title="按门店 / 服务商升序或降序">门店 / 服务商 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger growth-ranking-sort-trigger" type="button" data-sort-key="payment-current" onclick="sortRankedTable('growth-ranking-body','growth-ranking-sort-trigger','payment-current','')" title="按本期支付升序或降序">本期支付 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger growth-ranking-sort-trigger" type="button" data-sort-key="payment-previous" onclick="sortRankedTable('growth-ranking-body','growth-ranking-sort-trigger','payment-previous','')" title="按上期支付升序或降序">上期支付 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger growth-ranking-sort-trigger" type="button" data-sort-key="payment-change" onclick="sortRankedTable('growth-ranking-body','growth-ranking-sort-trigger','payment-change','')" title="按增减额升序或降序">增减额 <span class="sort-indicator">↕</span></button></th>
+            <th>经营渠道拆解</th></tr></thead>
+          <tbody id="growth-ranking-body">
+            <tr data-store="凯里亚德酒店(郑州只有河南海昌公园店)"
+                data-payment-current="14494.2"
+                data-payment-previous="6767.799999999999"
+                data-payment-change="7726.4000000000015">
               <td class="rank">01</td>
               <td><strong>凯里亚德酒店(郑州只有河南海昌公园店)</strong><small>郑州市 · 杭州四库传媒有限公司</small></td>
               <td class="num">1.45万</td>
@@ -5188,7 +5197,10 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
               <td class="channel-stack"><span class="channel-chip positive">短视频 +5,901</span><span class="channel-chip positive">达播 +2,327</span><span class="channel-chip positive">自播 +189</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="7天酒店(禹州胖东来店)"
+                data-payment-current="4991.4"
+                data-payment-previous="1959.0"
+                data-payment-change="3032.3999999999996">
               <td class="rank">02</td>
               <td><strong>7天酒店(禹州胖东来店)</strong><small>许昌市 · 杭州四库传媒有限公司</small></td>
               <td class="num">4,991</td>
@@ -5197,7 +5209,10 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
               <td class="channel-stack"><span class="channel-chip positive">达播 +2,844</span><span class="channel-chip negative">短视频 -79</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="维也纳酒店(5.0 漯河黄河东路店)"
+                data-payment-current="5458.9"
+                data-payment-previous="2487.0"
+                data-payment-change="2971.8999999999996">
               <td class="rank">03</td>
               <td><strong>维也纳酒店(5.0 漯河黄河东路店)</strong><small>漯河市 · 杭州四库传媒有限公司</small></td>
               <td class="num">5,459</td>
@@ -5206,7 +5221,10 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
               <td class="channel-stack"><span class="channel-chip positive">短视频 0</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="麗枫酒店(许昌金汇广场胖东来天使城店)"
+                data-payment-current="4199.0"
+                data-payment-previous="1500.7"
+                data-payment-change="2698.3">
               <td class="rank">04</td>
               <td><strong>麗枫酒店(许昌金汇广场胖东来天使城店)</strong><small>许昌市 · 广东省粤时代文化科技有限公司</small></td>
               <td class="num">4,199</td>
@@ -5215,7 +5233,10 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
               <td class="channel-stack"><span class="empty">暂无经营渠道明细</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="希岸轻雅酒店(郑州华南城锦艺城店)"
+                data-payment-current="6813.9"
+                data-payment-previous="4591.1"
+                data-payment-change="2222.7999999999993">
               <td class="rank">05</td>
               <td><strong>希岸轻雅酒店(郑州华南城锦艺城店)</strong><small>郑州市 · 深圳市创天烁科技有限公司</small></td>
               <td class="num">6,814</td>
@@ -5224,7 +5245,10 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
               <td class="channel-stack"><span class="channel-chip negative">自播 -666</span><span class="channel-chip positive">短视频 +319</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="IU酒店(郑州二七万达王胡砦地铁站店)"
+                data-payment-current="2919.5"
+                data-payment-previous="1043.0"
+                data-payment-change="1876.5">
               <td class="rank">06</td>
               <td><strong>IU酒店(郑州二七万达王胡砦地铁站店)</strong><small>郑州市 · 未绑定服务商</small></td>
               <td class="num">2,920</td>
@@ -5233,7 +5257,10 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
               <td class="channel-stack"><span class="channel-chip negative">达播 -298</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="维也纳酒店(郑州紫荆山南路龙湖店)"
+                data-payment-current="3413.1000000000004"
+                data-payment-previous="1673.5000000000002"
+                data-payment-change="1739.6000000000001">
               <td class="rank">07</td>
               <td><strong>维也纳酒店(郑州紫荆山南路龙湖店)</strong><small>郑州市 · 河南叁伍柒科技有限公司</small></td>
               <td class="num">3,413</td>
@@ -5242,7 +5269,10 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
               <td class="channel-stack"><span class="channel-chip negative">短视频 -478</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="维也纳酒店·(许昌金汇广场胖东来天使城店)"
+                data-payment-current="5725.0"
+                data-payment-previous="4083.1000000000004"
+                data-payment-change="1641.8999999999996">
               <td class="rank">08</td>
               <td><strong>维也纳酒店·(许昌金汇广场胖东来天使城店)</strong><small>许昌市 · 未绑定服务商</small></td>
               <td class="num">5,725</td>
@@ -5251,7 +5281,10 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
               <td class="channel-stack"><span class="channel-chip positive">达播 +2,023</span><span class="channel-chip positive">自播 +1,612</span><span class="channel-chip positive">短视频 +418</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="维也纳酒店(郑州华南城店)"
+                data-payment-current="5332.900000000001"
+                data-payment-previous="3804.3"
+                data-payment-change="1528.6000000000004">
               <td class="rank">09</td>
               <td><strong>维也纳酒店(郑州华南城店)</strong><small>郑州市 · 未绑定服务商</small></td>
               <td class="num">5,333</td>
@@ -5260,7 +5293,10 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
               <td class="channel-stack"><span class="channel-chip negative">短视频 -278</span><span class="channel-chip negative">自播 -149</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="维也纳国际酒店(郑州嵩山南路店)"
+                data-payment-current="6660.000000000002"
+                data-payment-previous="5309.700000000001"
+                data-payment-change="1350.300000000001">
               <td class="rank">10</td>
               <td><strong>维也纳国际酒店(郑州嵩山南路店)</strong><small>郑州市 · 深圳市创天烁科技有限公司</small></td>
               <td class="num">6,660</td>
@@ -5275,9 +5311,17 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
       <article class="panel local-panel" data-panel="decline" style="display:none">
       <div class="table-scroll">
         <table>
-          <thead><tr><th>#</th><th>门店 / 服务商</th><th>本期支付</th><th>上期支付</th><th>增减额</th><th>经营渠道拆解</th></tr></thead>
-          <tbody>
-            <tr>
+          <thead><tr><th>#</th>
+            <th><button class="sort-trigger decline-ranking-sort-trigger" type="button" data-sort-key="store" onclick="sortRankedTable('decline-ranking-body','decline-ranking-sort-trigger','store','store')" title="按门店 / 服务商升序或降序">门店 / 服务商 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger decline-ranking-sort-trigger" type="button" data-sort-key="payment-current" onclick="sortRankedTable('decline-ranking-body','decline-ranking-sort-trigger','payment-current','')" title="按本期支付升序或降序">本期支付 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger decline-ranking-sort-trigger" type="button" data-sort-key="payment-previous" onclick="sortRankedTable('decline-ranking-body','decline-ranking-sort-trigger','payment-previous','')" title="按上期支付升序或降序">上期支付 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger decline-ranking-sort-trigger" type="button" data-sort-key="payment-change" onclick="sortRankedTable('decline-ranking-body','decline-ranking-sort-trigger','payment-change','')" title="按增减额升序或降序">增减额 <span class="sort-indicator">↕</span></button></th>
+            <th>经营渠道拆解</th></tr></thead>
+          <tbody id="decline-ranking-body">
+            <tr data-store="锦江都城酒店(郑州二七万达店)"
+                data-payment-current="9817.5"
+                data-payment-previous="15135.950000000003"
+                data-payment-change="-5318.450000000003">
               <td class="rank">01</td>
               <td><strong>锦江都城酒店(郑州二七万达店)</strong><small>郑州市 · 杭州四库传媒有限公司</small></td>
               <td class="num">9,818</td>
@@ -5286,7 +5330,10 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
               <td class="channel-stack"><span class="channel-chip negative">达播 -418</span><span class="channel-chip positive">短视频 +224</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="维也纳国际酒店(郑州航空港比亚迪百汇新天地店)"
+                data-payment-current="299.0"
+                data-payment-previous="4746.8"
+                data-payment-change="-4447.8">
               <td class="rank">02</td>
               <td><strong>维也纳国际酒店(郑州航空港比亚迪百汇新天地店)</strong><small>开封市 · 河南道凯酒店管理有限公司</small></td>
               <td class="num">299</td>
@@ -5295,7 +5342,10 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
               <td class="channel-stack"><span class="empty">暂无经营渠道明细</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="维也纳酒店(5.0新郑轩辕湖店)"
+                data-payment-current="5022.150000000001"
+                data-payment-previous="7849.7"
+                data-payment-change="-2827.5499999999993">
               <td class="rank">03</td>
               <td><strong>维也纳酒店(5.0新郑轩辕湖店)</strong><small>郑州市 · 河南道凯酒店管理有限公司</small></td>
               <td class="num">5,022</td>
@@ -5304,7 +5354,10 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
               <td class="channel-stack"><span class="channel-chip negative">自播 -1,204</span><span class="channel-chip negative">达播 -179</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="麗枫酒店(郑州新郑轩辕湖店)"
+                data-payment-current="889.9"
+                data-payment-previous="3307.7999999999997"
+                data-payment-change="-2417.8999999999996">
               <td class="rank">04</td>
               <td><strong>麗枫酒店(郑州新郑轩辕湖店)</strong><small>郑州市 · 未绑定服务商</small></td>
               <td class="num">890</td>
@@ -5313,7 +5366,10 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
               <td class="channel-stack"><span class="empty">暂无经营渠道明细</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="7天酒店(郑州方特只有河南店)"
+                data-payment-current="2063.2"
+                data-payment-previous="4212.5"
+                data-payment-change="-2149.3">
               <td class="rank">05</td>
               <td><strong>7天酒店(郑州方特只有河南店)</strong><small>郑州市 · 杭州四库传媒有限公司</small></td>
               <td class="num">2,063</td>
@@ -5322,7 +5378,10 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
               <td class="channel-stack"><span class="channel-chip negative">达播 -2,489</span><span class="channel-chip negative">短视频 -198</span><span class="channel-chip positive">自播 +119</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="麗枫酒店(郑州经开区国际物流园店)"
+                data-payment-current="557.0"
+                data-payment-previous="2606.0"
+                data-payment-change="-2049.0">
               <td class="rank">06</td>
               <td><strong>麗枫酒店(郑州经开区国际物流园店)</strong><small>郑州市 · 河南叁伍柒科技有限公司</small></td>
               <td class="num">557</td>
@@ -5331,7 +5390,10 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
               <td class="channel-stack"><span class="empty">暂无经营渠道明细</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="锦江之星酒店(郑州二七万达京广南路地铁站店)"
+                data-payment-current="1589.9"
+                data-payment-previous="3490.2"
+                data-payment-change="-1900.2999999999997">
               <td class="rank">07</td>
               <td><strong>锦江之星酒店(郑州二七万达京广南路地铁站店)</strong><small>郑州市 · 杭州四库传媒有限公司</small></td>
               <td class="num">1,590</td>
@@ -5340,7 +5402,10 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
               <td class="channel-stack"><span class="empty">暂无经营渠道明细</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="潮漫酒店(郑州火车站二七广场店)"
+                data-payment-current="5603.500000000002"
+                data-payment-previous="7033.800000000003"
+                data-payment-change="-1430.300000000001">
               <td class="rank">08</td>
               <td><strong>潮漫酒店(郑州火车站二七广场店)</strong><small>郑州市 · 河南美程酒店管理有限公司</small></td>
               <td class="num">5,604</td>
@@ -5349,7 +5414,10 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
               <td class="channel-stack"><span class="channel-chip negative">达播 -417</span><span class="channel-chip negative">短视频 -278</span><span class="channel-chip negative">自播 -278</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="维也纳酒店(许昌东站芙蓉湖地铁站店)"
+                data-payment-current="3321.0"
+                data-payment-previous="4699.0"
+                data-payment-change="-1378.0">
               <td class="rank">09</td>
               <td><strong>维也纳酒店(许昌东站芙蓉湖地铁站店)</strong><small>许昌市 · 未绑定服务商</small></td>
               <td class="num">3,321</td>
@@ -5358,7 +5426,10 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
               <td class="channel-stack"><span class="channel-chip negative">短视频 -189</span><span class="channel-chip positive">自播 +86</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="维也纳酒店(郑州机场店)"
+                data-payment-current="0.0"
+                data-payment-previous="1342.6000000000001"
+                data-payment-change="-1342.6000000000001">
               <td class="rank">10</td>
               <td><strong>维也纳酒店(郑州机场店)</strong><small>郑州市 · 未绑定服务商</small></td>
               <td class="num">0</td>
@@ -5607,9 +5678,28 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
       <div class="grid-2"><article class="panel"><div class="panel-head"><div><h2>服务商累计表现</h2><p>支付、核销、绑定规模与单店产出 · 金额单位：万元</p></div></div>
       <div class="table-scroll">
         <table>
-          <thead><tr><th>#</th><th>服务商</th><th>绑定门店</th><th>动销门店</th><th>支付 GMV</th><th>支付增长率</th><th>核销 GMV</th><th>核销增长率</th><th>平均单店支付</th><th>单店支付增长率</th><th>平均单店核销</th></tr></thead>
-          <tbody>
-            <tr>
+          <thead><tr><th>#</th>
+            <th><button class="sort-trigger provider-ranking-sort-trigger" type="button" data-sort-key="provider" onclick="sortRankedTable('provider-ranking-body','provider-ranking-sort-trigger','provider','provider')" title="按服务商升序或降序">服务商 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger provider-ranking-sort-trigger" type="button" data-sort-key="provider-binding" onclick="sortRankedTable('provider-ranking-body','provider-ranking-sort-trigger','provider-binding','')" title="按绑定门店升序或降序">绑定门店 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger provider-ranking-sort-trigger" type="button" data-sort-key="provider-active" onclick="sortRankedTable('provider-ranking-body','provider-ranking-sort-trigger','provider-active','')" title="按动销门店升序或降序">动销门店 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger provider-ranking-sort-trigger" type="button" data-sort-key="provider-payment" onclick="sortRankedTable('provider-ranking-body','provider-ranking-sort-trigger','provider-payment','')" title="按支付 GMV升序或降序">支付 GMV <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger provider-ranking-sort-trigger" type="button" data-sort-key="provider-payment-growth" onclick="sortRankedTable('provider-ranking-body','provider-ranking-sort-trigger','provider-payment-growth','')" title="按支付增长率升序或降序">支付增长率 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger provider-ranking-sort-trigger" type="button" data-sort-key="provider-redeem" onclick="sortRankedTable('provider-ranking-body','provider-ranking-sort-trigger','provider-redeem','')" title="按核销 GMV升序或降序">核销 GMV <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger provider-ranking-sort-trigger" type="button" data-sort-key="provider-redeem-growth" onclick="sortRankedTable('provider-ranking-body','provider-ranking-sort-trigger','provider-redeem-growth','')" title="按核销增长率升序或降序">核销增长率 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger provider-ranking-sort-trigger" type="button" data-sort-key="provider-average-payment" onclick="sortRankedTable('provider-ranking-body','provider-ranking-sort-trigger','provider-average-payment','')" title="按平均单店支付升序或降序">平均单店支付 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger provider-ranking-sort-trigger" type="button" data-sort-key="provider-average-growth" onclick="sortRankedTable('provider-ranking-body','provider-ranking-sort-trigger','provider-average-growth','')" title="按单店支付增长率升序或降序">单店支付增长率 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger provider-ranking-sort-trigger" type="button" data-sort-key="provider-average-redeem" onclick="sortRankedTable('provider-ranking-body','provider-ranking-sort-trigger','provider-average-redeem','')" title="按平均单店核销升序或降序">平均单店核销 <span class="sort-indicator">↕</span></button></th></tr></thead>
+          <tbody id="provider-ranking-body">
+            <tr data-provider="杭州四库传媒有限公司"
+                data-provider-binding="18.0"
+                data-provider-active="16.0"
+                data-provider-payment="67590.24999999997"
+                data-provider-payment-growth="0.06786165404980915"
+                data-provider-redeem="26195.349999999995"
+                data-provider-redeem-growth="-0.1424491025217126"
+                data-provider-average-payment="4224.390624999998"
+                data-provider-average-growth="0.0011203006716962172"
+                data-provider-average-redeem="1637.2093749999997">
               <td class="rank">01</td>
               <td><strong>杭州四库传媒有限公司</strong></td>
               <td class="num">18家</td>
@@ -5623,7 +5713,16 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
               <td class="num">1,637</td>
             </tr>
 
-            <tr>
+            <tr data-provider="河南叁伍柒科技有限公司"
+                data-provider-binding="5.0"
+                data-provider-active="5.0"
+                data-provider-payment="7459.0999999999985"
+                data-provider-payment-growth="-0.18502048620595446"
+                data-provider-redeem="5653.75"
+                data-provider-redeem-growth="0.7571326454500245"
+                data-provider-average-payment="1491.8199999999997"
+                data-provider-average-growth="-0.18502048620595446"
+                data-provider-average-redeem="1130.75">
               <td class="rank">02</td>
               <td><strong>河南叁伍柒科技有限公司</strong></td>
               <td class="num">5家</td>
@@ -5637,7 +5736,16 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
               <td class="num">1,131</td>
             </tr>
 
-            <tr>
+            <tr data-provider="河南道凯酒店管理有限公司"
+                data-provider-binding="3.0"
+                data-provider-active="3.0"
+                data-provider-payment="10845.549999999997"
+                data-provider-payment-growth="-0.43402513228893846"
+                data-provider-redeem="8972.0"
+                data-provider-redeem-growth="0.05473525815856317"
+                data-provider-average-payment="3615.1833333333325"
+                data-provider-average-growth="-0.43402513228893846"
+                data-provider-average-redeem="2990.6666666666665">
               <td class="rank">03</td>
               <td><strong>河南道凯酒店管理有限公司</strong></td>
               <td class="num">3家</td>
@@ -5651,7 +5759,16 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
               <td class="num">2,991</td>
             </tr>
 
-            <tr>
+            <tr data-provider="深圳市创天烁科技有限公司"
+                data-provider-binding="2.0"
+                data-provider-active="2.0"
+                data-provider-payment="13473.900000000001"
+                data-provider-payment-growth="0.3608900290885586"
+                data-provider-redeem="8130.6"
+                data-provider-redeem-growth="0.021252543522495948"
+                data-provider-average-payment="6736.950000000001"
+                data-provider-average-growth="0.3608900290885586"
+                data-provider-average-redeem="4065.3">
               <td class="rank">04</td>
               <td><strong>深圳市创天烁科技有限公司</strong></td>
               <td class="num">2家</td>
@@ -5665,7 +5782,16 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
               <td class="num">4,065</td>
             </tr>
 
-            <tr>
+            <tr data-provider="南通青蛙酒旅科技有限公司"
+                data-provider-binding="1.0"
+                data-provider-active="1.0"
+                data-provider-payment="3505.000000000001"
+                data-provider-payment-growth="-0.26759445001671667"
+                data-provider-redeem="2314.2000000000003"
+                data-provider-redeem-growth="-0.10047809694095677"
+                data-provider-average-payment="3505.000000000001"
+                data-provider-average-growth="-0.26759445001671667"
+                data-provider-average-redeem="2314.2000000000003">
               <td class="rank">05</td>
               <td><strong>南通青蛙酒旅科技有限公司</strong></td>
               <td class="num">1家</td>
@@ -5679,7 +5805,16 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
               <td class="num">2,314</td>
             </tr>
 
-            <tr>
+            <tr data-provider="广东省粤时代文化科技有限公司"
+                data-provider-binding="1.0"
+                data-provider-active="1.0"
+                data-provider-payment="4199.0"
+                data-provider-payment-growth="1.7980275871260076"
+                data-provider-redeem="2260.0"
+                data-provider-redeem-growth="1.2759315206445114"
+                data-provider-average-payment="4199.0"
+                data-provider-average-growth="1.7980275871260076"
+                data-provider-average-redeem="2260.0">
               <td class="rank">06</td>
               <td><strong>广东省粤时代文化科技有限公司</strong></td>
               <td class="num">1家</td>
@@ -5693,7 +5828,16 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
               <td class="num">2,260</td>
             </tr>
 
-            <tr>
+            <tr data-provider="河南中鼎文旅科技有限公司"
+                data-provider-binding="1.0"
+                data-provider-active="0.0"
+                data-provider-payment="0.0"
+                data-provider-payment-growth="0.0"
+                data-provider-redeem="0.0"
+                data-provider-redeem-growth="0.0"
+                data-provider-average-payment="0.0"
+                data-provider-average-growth="0.0"
+                data-provider-average-redeem="0.0">
               <td class="rank">07</td>
               <td><strong>河南中鼎文旅科技有限公司</strong></td>
               <td class="num">1家</td>
@@ -5707,7 +5851,16 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
               <td class="num">0</td>
             </tr>
 
-            <tr>
+            <tr data-provider="河南美程酒店管理有限公司"
+                data-provider-binding="1.0"
+                data-provider-active="1.0"
+                data-provider-payment="5603.500000000002"
+                data-provider-payment-growth="-0.20334669737552968"
+                data-provider-redeem="2205.55"
+                data-provider-redeem-growth="-0.22896346792518785"
+                data-provider-average-payment="5603.500000000002"
+                data-provider-average-growth="-0.20334669737552968"
+                data-provider-average-redeem="2205.55">
               <td class="rank">08</td>
               <td><strong>河南美程酒店管理有限公司</strong></td>
               <td class="num">1家</td>
@@ -5721,7 +5874,16 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
               <td class="num">2,206</td>
             </tr>
 
-            <tr>
+            <tr data-provider="未绑定服务商"
+                data-provider-binding="16.0"
+                data-provider-active="15.0"
+                data-provider-payment="28001.34999999999"
+                data-provider-payment-growth="0.02712016726578992"
+                data-provider-redeem="12112.5"
+                data-provider-redeem-growth="-0.07136230861821768"
+                data-provider-average-payment="1866.756666666666"
+                data-provider-average-growth="0.02712016726578992"
+                data-provider-average-redeem="807.5">
               <td class="rank">09</td>
               <td><strong>未绑定服务商</strong></td>
               <td class="num">16家</td>
@@ -5735,7 +5897,16 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
               <td class="num">808</td>
             </tr>
 
-            <tr>
+            <tr data-provider="绑定待核实"
+                data-provider-binding="4.0"
+                data-provider-active="2.0"
+                data-provider-payment="2635.0"
+                data-provider-payment-growth="-0.1306499505113824"
+                data-provider-redeem="1325.0"
+                data-provider-redeem-growth="-0.31133056133056136"
+                data-provider-average-payment="1317.5"
+                data-provider-average-growth="-0.5653249752556913"
+                data-provider-average-redeem="662.5">
               <td class="rank">10</td>
               <td><strong>绑定待核实</strong></td>
               <td class="num">4家</td>
@@ -5824,7 +5995,7 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
       .live-missing{color:var(--muted);font-size:11.5px}
       </style>
       <div data-live-panel="week">
-      <div class="kpis" id="store-live-coverage"><article class="kpi" data-live-metric="total"><span class="kpi-label">总门店</span><b class="kpi-value">52<small style="font-size:14px">家</small></b><div class="kpi-foot">当前组织名单 · POI 去重</div></article><article class="kpi" data-live-metric="live"><span class="kpi-label">已开播门店</span><b class="kpi-value">15<small style="font-size:14px">家</small></b><div class="kpi-foot">周期内至少开播一次</div></article><article class="kpi" data-live-metric="not-live"><span class="kpi-label">未开播门店</span><b class="kpi-value">37<small style="font-size:14px">家</small></b><div class="kpi-foot">未匹配到本期开播记录</div></article><article class="kpi" data-live-metric="rate"><span class="kpi-label">门店开播率</span><b class="kpi-value">28.8%<small style="font-size:14px"></small></b><div class="kpi-foot">已开播门店 ÷ 总门店</div></article></div><p style="font-size:12px;color:var(--muted);line-height:1.7">统计周期：2026-11-29 至 2026-12-05。商家官号直播场次或直播时长大于 0 计为开播，按门店 POI 去重；账号所属门店名称仅接受唯一 POI 匹配。未开播表示未匹配到本期开播记录，未匹配账号可能影响统计结果。</p><article class="panel" style="margin:16px 0"><div class="panel-head"><div><h2>各片区门店开播率与自播业绩</h2><p>近 7 日 · 与当前省区、片区选择一致</p></div></div><div style="overflow-x:auto"><table id="store-live-area-summary"><thead><tr><th>片区</th><th>总门店</th><th>已开播</th><th>未开播*</th><th>开播率</th><th>直播支付额</th><th>直播时长</th><th>直播场次</th><th>开播账号数</th></tr></thead><tbody><tr><td>郑州南片区</td><td>52</td><td>15</td><td>37</td><td>28.8%</td><td>4,167</td><td>242.9h</td><td>82</td><td>15</td></tr></tbody></table></div></article>
+      <div class="kpis" id="store-live-coverage"><article class="kpi" data-live-metric="total"><span class="kpi-label">总门店</span><b class="kpi-value">52<small style="font-size:14px">家</small></b><div class="kpi-foot">当前组织名单 · POI 去重</div></article><article class="kpi" data-live-metric="live"><span class="kpi-label">已开播门店</span><b class="kpi-value">15<small style="font-size:14px">家</small></b><div class="kpi-foot">周期内至少开播一次</div></article><article class="kpi" data-live-metric="not-live"><span class="kpi-label">未开播门店</span><b class="kpi-value">37<small style="font-size:14px">家</small></b><div class="kpi-foot">未匹配到本期开播记录</div></article><article class="kpi" data-live-metric="rate"><span class="kpi-label">门店开播率</span><b class="kpi-value">28.8%<small style="font-size:14px"></small></b><div class="kpi-foot">已开播门店 ÷ 总门店</div></article></div><p style="font-size:12px;color:var(--muted);line-height:1.7">统计周期：2026-11-29 至 2026-12-05。商家官号直播场次或直播时长大于 0 计为开播，按门店 POI 去重；账号所属门店名称仅接受唯一 POI 匹配。未开播表示未匹配到本期开播记录，未匹配账号可能影响统计结果。</p><article class="panel" style="margin:16px 0"><div class="panel-head"><div><h2>各片区门店开播率与自播业绩</h2><p>近 7 日 · 与当前省区、片区选择一致</p></div></div><div style="overflow-x:auto"><table id="store-live-area-summary"><thead><tr><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="area" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','area','area')" title="按片区升序或降序">片区 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="leader" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','leader','leader')" title="按片区总姓名升序或降序">片区总姓名 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="total-stores" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','total-stores','')" title="按总门店升序或降序">总门店 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="live-stores" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','live-stores','')" title="按已开播升序或降序">已开播 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="not-live-stores" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','not-live-stores','')" title="按未开播*升序或降序">未开播* <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="live-rate" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','live-rate','')" title="按开播率升序或降序">开播率 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="live-payment" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','live-payment','')" title="按直播支付额升序或降序">直播支付额 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="live-hours" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','live-hours','')" title="按直播时长升序或降序">直播时长 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="live-sessions" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','live-sessions','')" title="按直播场次升序或降序">直播场次 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="live-accounts" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','live-accounts','')" title="按开播账号数升序或降序">开播账号数 <span class="sort-indicator">↕</span></button></th></tr></thead><tbody id="merchant-live-area-body"><tr data-area="郑州南片区" data-leader="高旭阳" data-total-stores="52.0" data-live-stores="15.0" data-not-live-stores="37.0" data-live-rate="0.28846153846153844" data-live-payment="4166.8" data-live-hours="242.91111111111107" data-live-sessions="82.0" data-live-accounts="15.0"><td>郑州南片区</td><td>高旭阳</td><td>52</td><td>15</td><td>37</td><td>28.8%</td><td>4,167</td><td>242.9h</td><td>82</td><td>15</td></tr></tbody></table></div></article>
       <div class="kpis">
         <article class="kpi"><span class="kpi-label">直播成交金额</span><b class="kpi-value">4,167</b><div class="kpi-foot"><span class="positive">+18.6%</span><span>较前 7 日 3,514</span></div></article>
         <article class="kpi"><span class="kpi-label">直播场次</span><b class="kpi-value">82<small style="font-size:14px">场</small></b><div class="kpi-foot"><span class="negative">-5.7%</span><span>较前 7 日 87场</span></div></article>
@@ -6472,7 +6643,7 @@ html[data-jj-redo="v1"] .wb-scroll-hint::before { content: "↔"; font-size: 12p
       .live-missing{color:var(--muted);font-size:11.5px}
       </style>
       <div data-live-panel="week">
-      <div class="kpis" id="store-live-coverage"><article class="kpi" data-live-metric="total"><span class="kpi-label">总门店</span><b class="kpi-value">52<small style="font-size:14px">家</small></b><div class="kpi-foot">当前组织名单 · POI 去重</div></article><article class="kpi" data-live-metric="live"><span class="kpi-label">已开播门店</span><b class="kpi-value">2<small style="font-size:14px">家</small></b><div class="kpi-foot">周期内至少开播一次</div></article><article class="kpi" data-live-metric="not-live"><span class="kpi-label">未开播门店</span><b class="kpi-value">50<small style="font-size:14px">家</small></b><div class="kpi-foot">未匹配到本期开播记录</div></article><article class="kpi" data-live-metric="rate"><span class="kpi-label">门店开播率</span><b class="kpi-value">3.8%<small style="font-size:14px"></small></b><div class="kpi-foot">已开播门店 ÷ 总门店</div></article></div><p style="font-size:12px;color:var(--muted);line-height:1.7">统计周期：2026-11-29 至 2026-12-05。职人/店员直播场次或直播时长大于 0 计为开播，按门店 POI 去重；账号所属门店名称仅接受唯一 POI 匹配。未开播表示未匹配到本期开播记录，未匹配账号可能影响统计结果。</p><article class="panel" style="margin:16px 0"><div class="panel-head"><div><h2>各片区门店开播率与自播业绩</h2><p>近 7 日 · 与当前省区、片区选择一致</p></div></div><div style="overflow-x:auto"><table id="store-live-area-summary"><thead><tr><th>片区</th><th>总门店</th><th>已开播</th><th>未开播*</th><th>开播率</th><th>直播支付额</th><th>直播时长</th><th>直播场次</th><th>开播账号数</th></tr></thead><tbody><tr><td>郑州南片区</td><td>52</td><td>2</td><td>50</td><td>3.8%</td><td>378</td><td>56.6h</td><td>25</td><td>4</td></tr></tbody></table></div></article>
+      <div class="kpis" id="store-live-coverage"><article class="kpi" data-live-metric="total"><span class="kpi-label">总门店</span><b class="kpi-value">52<small style="font-size:14px">家</small></b><div class="kpi-foot">当前组织名单 · POI 去重</div></article><article class="kpi" data-live-metric="live"><span class="kpi-label">已开播门店</span><b class="kpi-value">2<small style="font-size:14px">家</small></b><div class="kpi-foot">周期内至少开播一次</div></article><article class="kpi" data-live-metric="not-live"><span class="kpi-label">未开播门店</span><b class="kpi-value">50<small style="font-size:14px">家</small></b><div class="kpi-foot">未匹配到本期开播记录</div></article><article class="kpi" data-live-metric="rate"><span class="kpi-label">门店开播率</span><b class="kpi-value">3.8%<small style="font-size:14px"></small></b><div class="kpi-foot">已开播门店 ÷ 总门店</div></article></div><p style="font-size:12px;color:var(--muted);line-height:1.7">统计周期：2026-11-29 至 2026-12-05。职人/店员直播场次或直播时长大于 0 计为开播，按门店 POI 去重；账号所属门店名称仅接受唯一 POI 匹配。未开播表示未匹配到本期开播记录，未匹配账号可能影响统计结果。</p><article class="panel" style="margin:16px 0"><div class="panel-head"><div><h2>各片区门店开播率与自播业绩</h2><p>近 7 日 · 与当前省区、片区选择一致</p></div></div><div style="overflow-x:auto"><table id="store-live-area-summary"><thead><tr><th><button class="sort-trigger employee-live-area-sort-trigger" type="button" data-sort-key="area" onclick="sortRankedTable('employee-live-area-body','employee-live-area-sort-trigger','area','area')" title="按片区升序或降序">片区 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger employee-live-area-sort-trigger" type="button" data-sort-key="leader" onclick="sortRankedTable('employee-live-area-body','employee-live-area-sort-trigger','leader','leader')" title="按片区总姓名升序或降序">片区总姓名 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger employee-live-area-sort-trigger" type="button" data-sort-key="total-stores" onclick="sortRankedTable('employee-live-area-body','employee-live-area-sort-trigger','total-stores','')" title="按总门店升序或降序">总门店 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger employee-live-area-sort-trigger" type="button" data-sort-key="live-stores" onclick="sortRankedTable('employee-live-area-body','employee-live-area-sort-trigger','live-stores','')" title="按已开播升序或降序">已开播 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger employee-live-area-sort-trigger" type="button" data-sort-key="not-live-stores" onclick="sortRankedTable('employee-live-area-body','employee-live-area-sort-trigger','not-live-stores','')" title="按未开播*升序或降序">未开播* <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger employee-live-area-sort-trigger" type="button" data-sort-key="live-rate" onclick="sortRankedTable('employee-live-area-body','employee-live-area-sort-trigger','live-rate','')" title="按开播率升序或降序">开播率 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger employee-live-area-sort-trigger" type="button" data-sort-key="live-payment" onclick="sortRankedTable('employee-live-area-body','employee-live-area-sort-trigger','live-payment','')" title="按直播支付额升序或降序">直播支付额 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger employee-live-area-sort-trigger" type="button" data-sort-key="live-hours" onclick="sortRankedTable('employee-live-area-body','employee-live-area-sort-trigger','live-hours','')" title="按直播时长升序或降序">直播时长 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger employee-live-area-sort-trigger" type="button" data-sort-key="live-sessions" onclick="sortRankedTable('employee-live-area-body','employee-live-area-sort-trigger','live-sessions','')" title="按直播场次升序或降序">直播场次 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger employee-live-area-sort-trigger" type="button" data-sort-key="live-accounts" onclick="sortRankedTable('employee-live-area-body','employee-live-area-sort-trigger','live-accounts','')" title="按开播账号数升序或降序">开播账号数 <span class="sort-indicator">↕</span></button></th></tr></thead><tbody id="employee-live-area-body"><tr data-area="郑州南片区" data-leader="高旭阳" data-total-stores="52.0" data-live-stores="2.0" data-not-live-stores="50.0" data-live-rate="0.038461538461538464" data-live-payment="378.0" data-live-hours="56.55250000000001" data-live-sessions="25.0" data-live-accounts="4.0"><td>郑州南片区</td><td>高旭阳</td><td>52</td><td>2</td><td>50</td><td>3.8%</td><td>378</td><td>56.6h</td><td>25</td><td>4</td></tr></tbody></table></div></article>
       <div class="kpis">
         <article class="kpi"><span class="kpi-label">直播成交金额</span><b class="kpi-value">378</b><div class="kpi-foot"><span class="negative">-33.3%</span><span>较前 7 日 567</span></div></article>
         <article class="kpi"><span class="kpi-label">直播场次</span><b class="kpi-value">25<small style="font-size:14px">场</small></b><div class="kpi-foot"><span class="positive">+38.9%</span><span>较前 7 日 18场</span></div></article>
@@ -6811,6 +6982,46 @@ document.getElementById('inventory-group-filter')?.addEventListener('change',eve
   filterInventoryTable();
 });
 filterInventoryTable();
+function updateSortControls(root,selector,key,direction){
+  root.querySelectorAll(selector).forEach(button=>{
+    const active=button.dataset.sortKey===key;
+    button.classList.toggle('active',active);
+    const header=button.closest('th');
+    if(header)header.setAttribute('aria-sort',active
+      ?(direction==='asc'?'ascending':'descending')
+      :'none');
+    const indicator=button.querySelector('.sort-indicator');
+    if(indicator)indicator.textContent=active?(direction==='asc'?'↑':'↓'):'↕';
+  });
+}
+const rankedTableSortState={};
+function sortRankedTable(bodyId,triggerClass,nextKey,stringKeysCsv=''){
+  const body=document.getElementById(bodyId);
+  if(!body)return;
+  const state=rankedTableSortState[bodyId]||{key:'',direction:'desc'};
+  const stringKeys=new Set(stringKeysCsv.split(',').filter(Boolean));
+  if(nextKey===state.key)state.direction=state.direction==='asc'?'desc':'asc';
+  else{
+    state.key=nextKey;
+    state.direction=stringKeys.has(nextKey)?'asc':'desc';
+  }
+  rankedTableSortState[bodyId]=state;
+  const rows=[...body.querySelectorAll('tr')];
+  rows.sort((a,b)=>{
+    const rawA=a.getAttribute('data-'+state.key)||'';
+    const rawB=b.getAttribute('data-'+state.key)||'';
+    const result=stringKeys.has(state.key)
+      ?rawA.localeCompare(rawB,'zh-CN')
+      :Number(rawA)-Number(rawB);
+    return state.direction==='asc'?result:-result;
+  });
+  rows.forEach((row,index)=>{
+    body.appendChild(row);
+    const rank=row.querySelector('.rank');
+    if(rank)rank.textContent=String(index+1).padStart(2,'0');
+  });
+  updateSortControls(body.closest('table'),'.'+triggerClass,state.key,state.direction);
+}
 let operationScoreSortKey='';
 let operationScoreSortDirection='desc';
 function sortOperationScoreTable(nextKey){
@@ -6832,14 +7043,10 @@ function sortOperationScoreTable(nextKey){
     return operationScoreSortDirection==='asc'?result:-result;
   });
   rows.forEach(row=>body.appendChild(row));
-  document.querySelectorAll('.operation-score-sort-trigger').forEach(button=>{
-    const active=button.dataset.sortKey===operationScoreSortKey;
-    button.classList.toggle('active',active);
-    const indicator=button.querySelector('.sort-indicator');
-    if(indicator)indicator.textContent=active
-      ?(operationScoreSortDirection==='asc'?'↑':'↓')
-      :'↕';
-  });
+  updateSortControls(
+    document,'.operation-score-sort-trigger',
+    operationScoreSortKey,operationScoreSortDirection
+  );
   filterOperationScoreTable();
 }
 function filterOperationScoreTable(){
@@ -6898,12 +7105,7 @@ function sortStoreTable(nextKey){
     const rank=row.querySelector('.rank');
     if(rank)rank.textContent=String(index+1).padStart(2,'0');
   });
-  document.querySelectorAll('.store-sort-trigger').forEach(button=>{
-    const active=button.dataset.sortKey===storeSortKey;
-    button.classList.toggle('active',active);
-    const indicator=button.querySelector('.sort-indicator');
-    if(indicator)indicator.textContent=active?(storeSortDirection==='asc'?'↑':'↓'):'↕';
-  });
+  updateSortControls(document,'.store-sort-trigger',storeSortKey,storeSortDirection);
   filterStoreTable();
 }
 function filterStoreTable(){
@@ -6958,14 +7160,10 @@ function sortMerchantCityTable(nextKey){
     return merchantCitySortDirection==='asc'?result:-result;
   });
   rows.forEach(row=>body.appendChild(row));
-  document.querySelectorAll('.merchant-city-sort-trigger').forEach(button=>{
-    const active=button.dataset.sortKey===merchantCitySortKey;
-    button.classList.toggle('active',active);
-    const indicator=button.querySelector('.sort-indicator');
-    if(indicator)indicator.textContent=active
-      ?(merchantCitySortDirection==='asc'?'↑':'↓')
-      :'↕';
-  });
+  updateSortControls(
+    document,'.merchant-city-sort-trigger',
+    merchantCitySortKey,merchantCitySortDirection
+  );
   filterMerchantCityTable();
 }
 function filterMerchantCityTable(){
@@ -7014,14 +7212,10 @@ function sortMerchantAccountTable(nextKey){
     return merchantAccountSortDirection==='asc'?result:-result;
   });
   rows.forEach(row=>body.appendChild(row));
-  document.querySelectorAll('.merchant-account-sort-trigger').forEach(button=>{
-    const active=button.dataset.sortKey===merchantAccountSortKey;
-    button.classList.toggle('active',active);
-    const indicator=button.querySelector('.sort-indicator');
-    if(indicator)indicator.textContent=active
-      ?(merchantAccountSortDirection==='asc'?'↑':'↓')
-      :'↕';
-  });
+  updateSortControls(
+    document,'.merchant-account-sort-trigger',
+    merchantAccountSortKey,merchantAccountSortDirection
+  );
   filterMerchantAccountTable();
 }
 function filterMerchantAccountTable(){
@@ -7081,18 +7275,19 @@ function sortChannelTable(nextKey){
     return channelSortDirection==='asc'?result:-result;
   });
   rows.forEach(row=>body.appendChild(row));
-  document.querySelectorAll('.channel-sort-trigger').forEach(button=>{
-    const active=button.dataset.sortKey===channelSortKey;
-    button.classList.toggle('active',active);
-    const indicator=button.querySelector('.sort-indicator');
-    if(indicator)indicator.textContent=active?(channelSortDirection==='asc'?'↑':'↓'):'↕';
-  });
+  updateSortControls(document,'.channel-sort-trigger',channelSortKey,channelSortDirection);
 }
 sortStoreTable('redeem-current');
 sortChannelTable('redeem-delta');
 sortMerchantCityTable('city-live-amount');
 sortMerchantAccountTable('account-live-amount');
 sortOperationScoreTable('score');
+sortRankedTable(
+  'merchant-live-area-body','merchant-live-area-sort-trigger','live-rate'
+);
+sortRankedTable(
+  'employee-live-area-body','employee-live-area-sort-trigger','live-rate'
+);
 document.documentElement.dataset.workbench="{\"region\": \"山河大区 · 河南省区 · 郑州南片区\", \"periods\": {\"previous_start\": \"2026-11-22\", \"previous_end\": \"2026-11-28\", \"current_start\": \"2026-11-29\", \"current_end\": \"2026-12-05\"}, \"verification\": {\"detail_row_count\": 1760, \"channel_row_count\": 1812, \"other_region_row_count\": 0, \"provider_count\": 9, \"store_count\": 46, \"voucher_product_count\": 14, \"product_structure_closed\": true, \"master_store_count\": 52, \"data_store_count\": 46, \"zero_data_store_count\": 6, \"organization_province_count\": 1, \"organization_area_count\": 1, \"unmapped_area_store_count\": 0, \"area_master_store_count\": 52, \"selected_province\": \"河南省区\", \"selected_area\": \"郑州南片区\", \"detail_channel_closure\": {\"意向成交金额\": true, \"意向成交券数\": true, \"意向成交间夜\": true, \"核销金额\": true, \"核销券数\": true, \"核销间夜\": true}, \"provider_binding_counts\": {\"杭州四库传媒有限公司\": 18, \"深圳市创天烁科技有限公司\": 2, \"河南道凯酒店管理有限公司\": 3, \"未绑定服务商\": 16, \"河南叁伍柒科技有限公司\": 5, \"南通青蛙酒旅科技有限公司\": 1, \"广东省粤时代文化科技有限公司\": 1, \"河南美程酒店管理有限公司\": 1, \"绑定待核实\": 4, \"河南中鼎文旅科技有限公司\": 1}, \"bound_store_count\": 32, \"unbound_store_count\": 16, \"binding_unknown_store_count\": 4, \"passed\": true, \"store_live_coverage\": {\"total_stores\": 52, \"live_stores\": 15, \"not_live_stores\": 37, \"live_rate\": 0.28846153846153844, \"start\": \"2026-11-29\", \"end\": \"2026-12-05\"}}, \"organization_navigation\": {\"selected_province\": \"河南省区\", \"selected_area\": \"郑州南片区\", \"province_urls\": {\"\": \"workbench_shanhe.html\", \"山西省区\": \"workbench_shanhe__山西省区.html\", \"河南省区\": \"workbench_shanhe__河南省区.html\", \"鲁东省区\": \"workbench_shanhe__鲁东省区.html\", \"鲁西省区\": \"workbench_shanhe__鲁西省区.html\"}, \"area_urls\": {\"山西省区\": {\"山西东片区\": \"workbench_shanhe__山西省区__山西东片区.html\", \"山西中片区\": \"workbench_shanhe__山西省区__山西中片区.html\", \"山西北片区\": \"workbench_shanhe__山西省区__山西北片区.html\", \"山西南片区\": \"workbench_shanhe__山西省区__山西南片区.html\", \"山西西片区\": \"workbench_shanhe__山西省区__山西西片区.html\"}, \"河南省区\": {\"河南东片区\": \"workbench_shanhe__河南省区__河南东片区.html\", \"河南中片区\": \"workbench_shanhe__河南省区__河南中片区.html\", \"河南北片区\": \"workbench_shanhe__河南省区__河南北片区.html\", \"河南南片区\": \"workbench_shanhe__河南省区__河南南片区.html\", \"河南西南片区\": \"workbench_shanhe__河南省区__河南西南片区.html\", \"河南西片区\": \"workbench_shanhe__河南省区__河南西片区.html\", \"郑州中片区\": \"workbench_shanhe__河南省区__郑州中片区.html\", \"郑州北片区\": \"workbench_shanhe__河南省区__郑州北片区.html\", \"郑州南片区\": \"workbench_shanhe__河南省区__郑州南片区.html\"}, \"鲁东省区\": {\"临沂片区\": \"workbench_shanhe__鲁东省区__临沂片区.html\", \"威烟片区\": \"workbench_shanhe__鲁东省区__威烟片区.html\", \"日照片区\": \"workbench_shanhe__鲁东省区__日照片区.html\", \"沂枣片区\": \"workbench_shanhe__鲁东省区__沂枣片区.html\", \"淄博片区\": \"workbench_shanhe__鲁东省区__淄博片区.html\", \"潍坊片区\": \"workbench_shanhe__鲁东省区__潍坊片区.html\", \"烟台片区\": \"workbench_shanhe__鲁东省区__烟台片区.html\", \"青岛前海片区\": \"workbench_shanhe__鲁东省区__青岛前海片区.html\", \"青岛北片区\": \"workbench_shanhe__鲁东省区__青岛北片区.html\", \"青岛西片区\": \"workbench_shanhe__鲁东省区__青岛西片区.html\"}, \"鲁西省区\": {\"德州片区\": \"workbench_shanhe__鲁西省区__德州片区.html\", \"泰安片区\": \"workbench_shanhe__鲁西省区__泰安片区.html\", \"济南东片区\": \"workbench_shanhe__鲁西省区__济南东片区.html\", \"济南中片区\": \"workbench_shanhe__鲁西省区__济南中片区.html\", \"济南北片区\": \"workbench_shanhe__鲁西省区__济南北片区.html\", \"济宁片区\": \"workbench_shanhe__鲁西省区__济宁片区.html\", \"济滨片区\": \"workbench_shanhe__鲁西省区__济滨片区.html\", \"滨东片区\": \"workbench_shanhe__鲁西省区__滨东片区.html\", \"聊宁片区\": \"workbench_shanhe__鲁西省区__聊宁片区.html\", \"菏泽片区\": \"workbench_shanhe__鲁西省区__菏泽片区.html\"}}}}";
 </script>
 <!-- workbench-presentation-v1:script:start -->

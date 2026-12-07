@@ -4176,11 +4176,12 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
     </article><article class="panel" style="margin-top:16px"><div class="panel-head"><div><h2>二级片区明细</h2><p>片区不按行政城市推断，以门店总表标注为准</p></div></div>
       <div class="table-scroll">
         <table>
-          <thead><tr><th>一级省区</th><th>二级片区</th><th>主数据门店</th><th>有数据门店</th><th>本期支付</th><th>支付增长率</th><th>本期核销</th><th>核销增长率</th><th>动销门店</th></tr></thead>
+          <thead><tr><th>一级省区</th><th>二级片区</th><th>片区总姓名</th><th>主数据门店</th><th>有数据门店</th><th>本期支付</th><th>支付增长率</th><th>本期核销</th><th>核销增长率</th><th>动销门店</th></tr></thead>
           <tbody>
             <tr>
               <td><strong>津河省区</strong></td>
               <td><strong>津西片区</strong></td>
+              <td>—</td>
               <td class="num">37家</td>
               <td class="num">36家</td>
               <td class="num">14.80万</td>
@@ -5108,9 +5109,17 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
       <article class="panel local-panel" data-panel="growth" style="display:none">
       <div class="table-scroll">
         <table>
-          <thead><tr><th>#</th><th>门店 / 服务商</th><th>本期支付</th><th>上期支付</th><th>增减额</th><th>经营渠道拆解</th></tr></thead>
-          <tbody>
-            <tr>
+          <thead><tr><th>#</th>
+            <th><button class="sort-trigger growth-ranking-sort-trigger" type="button" data-sort-key="store" onclick="sortRankedTable('growth-ranking-body','growth-ranking-sort-trigger','store','store')" title="按门店 / 服务商升序或降序">门店 / 服务商 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger growth-ranking-sort-trigger" type="button" data-sort-key="payment-current" onclick="sortRankedTable('growth-ranking-body','growth-ranking-sort-trigger','payment-current','')" title="按本期支付升序或降序">本期支付 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger growth-ranking-sort-trigger" type="button" data-sort-key="payment-previous" onclick="sortRankedTable('growth-ranking-body','growth-ranking-sort-trigger','payment-previous','')" title="按上期支付升序或降序">上期支付 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger growth-ranking-sort-trigger" type="button" data-sort-key="payment-change" onclick="sortRankedTable('growth-ranking-body','growth-ranking-sort-trigger','payment-change','')" title="按增减额升序或降序">增减额 <span class="sort-indicator">↕</span></button></th>
+            <th>经营渠道拆解</th></tr></thead>
+          <tbody id="growth-ranking-body">
+            <tr data-store="LAVANDE麗枫酒店(天津理工大学店)"
+                data-payment-current="13026.2"
+                data-payment-previous="6972.9"
+                data-payment-change="6053.300000000001">
               <td class="rank">01</td>
               <td><strong>LAVANDE麗枫酒店(天津理工大学店)</strong><small>天津市 · 北京昱海黑科技有限公司</small></td>
               <td class="num">1.30万</td>
@@ -5119,7 +5128,10 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
               <td class="channel-stack"><span class="channel-chip positive">达播 +916</span><span class="channel-chip positive">短视频 +807</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="麗枫酒店(天津梅江会展中心山姆会员店)"
+                data-payment-current="43166.2"
+                data-payment-previous="38744.9"
+                data-payment-change="4421.299999999996">
               <td class="rank">02</td>
               <td><strong>麗枫酒店(天津梅江会展中心山姆会员店)</strong><small>天津市 · 未绑定服务商</small></td>
               <td class="num">4.32万</td>
@@ -5128,7 +5140,10 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
               <td class="channel-stack"><span class="channel-chip negative">自播 -1,054</span><span class="channel-chip negative">达播 -418</span><span class="channel-chip negative">短视频 -258</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="希岸酒店(天津中北大道店)"
+                data-payment-current="6541.549999999999"
+                data-payment-previous="2307.1"
+                data-payment-change="4234.449999999999">
               <td class="rank">03</td>
               <td><strong>希岸酒店(天津中北大道店)</strong><small>天津市 · 未绑定服务商</small></td>
               <td class="num">6,542</td>
@@ -5137,7 +5152,10 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
               <td class="channel-stack"><span class="channel-chip positive">达播 +714</span><span class="channel-chip positive">短视频 +238</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="7天优品酒店(天津火车站北广场地铁站店)"
+                data-payment-current="11028.0"
+                data-payment-previous="7259.0"
+                data-payment-change="3769.0">
               <td class="rank">04</td>
               <td><strong>7天优品酒店(天津火车站北广场地铁站店)</strong><small>天津市 · 北京昱海黑科技有限公司</small></td>
               <td class="num">1.10万</td>
@@ -5146,7 +5164,10 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
               <td class="channel-stack"><span class="channel-chip positive">达播 +536</span><span class="channel-chip positive">短视频 +298</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="喆啡酒店(天津火车站北广场店)"
+                data-payment-current="5600.9"
+                data-payment-previous="2080.1"
+                data-payment-change="3520.7999999999997">
               <td class="rank">05</td>
               <td><strong>喆啡酒店(天津火车站北广场店)</strong><small>天津市 · 未绑定服务商</small></td>
               <td class="num">5,601</td>
@@ -5155,7 +5176,10 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
               <td class="channel-stack"><span class="channel-chip negative">自播 -478</span><span class="channel-chip positive">达播 +478</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="喆啡酒店(天津奥体中心华苑店)"
+                data-payment-current="7327.1"
+                data-payment-previous="4131.0"
+                data-payment-change="3196.1000000000004">
               <td class="rank">06</td>
               <td><strong>喆啡酒店(天津奥体中心华苑店)</strong><small>天津市 · 北京昱海黑科技有限公司</small></td>
               <td class="num">7,327</td>
@@ -5164,7 +5188,10 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
               <td class="channel-stack"><span class="channel-chip positive">达播 +1,602</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="锦江之星(天津新开路店)"
+                data-payment-current="4041.2999999999997"
+                data-payment-previous="1384.6000000000001"
+                data-payment-change="2656.7">
               <td class="rank">07</td>
               <td><strong>锦江之星(天津新开路店)</strong><small>天津市 · 未绑定服务商</small></td>
               <td class="num">4,041</td>
@@ -5173,7 +5200,10 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
               <td class="channel-stack"><span class="empty">暂无经营渠道明细</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="喆啡酒店(天津城建大学华鼎智地园区店)"
+                data-payment-current="3625.2"
+                data-payment-previous="1074.0"
+                data-payment-change="2551.2">
               <td class="rank">08</td>
               <td><strong>喆啡酒店(天津城建大学华鼎智地园区店)</strong><small>天津市 · 未绑定服务商</small></td>
               <td class="num">3,625</td>
@@ -5182,7 +5212,10 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
               <td class="channel-stack"><span class="channel-chip positive">短视频 +816</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="丽怡酒店(天津静海团泊大学城店)"
+                data-payment-current="3236.4"
+                data-payment-previous="1559.9"
+                data-payment-change="1676.5">
               <td class="rank">09</td>
               <td><strong>丽怡酒店(天津静海团泊大学城店)</strong><small>天津市 · 北京昱海黑科技有限公司</small></td>
               <td class="num">3,236</td>
@@ -5191,7 +5224,10 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
               <td class="channel-stack"><span class="empty">暂无经营渠道明细</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="丽枫酒店(天津中北大道店)"
+                data-payment-current="3263.2"
+                data-payment-previous="1640.0"
+                data-payment-change="1623.1999999999998">
               <td class="rank">10</td>
               <td><strong>丽枫酒店(天津中北大道店)</strong><small>天津市 · 未绑定服务商</small></td>
               <td class="num">3,263</td>
@@ -5206,9 +5242,17 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
       <article class="panel local-panel" data-panel="decline" style="display:none">
       <div class="table-scroll">
         <table>
-          <thead><tr><th>#</th><th>门店 / 服务商</th><th>本期支付</th><th>上期支付</th><th>增减额</th><th>经营渠道拆解</th></tr></thead>
-          <tbody>
-            <tr>
+          <thead><tr><th>#</th>
+            <th><button class="sort-trigger decline-ranking-sort-trigger" type="button" data-sort-key="store" onclick="sortRankedTable('decline-ranking-body','decline-ranking-sort-trigger','store','store')" title="按门店 / 服务商升序或降序">门店 / 服务商 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger decline-ranking-sort-trigger" type="button" data-sort-key="payment-current" onclick="sortRankedTable('decline-ranking-body','decline-ranking-sort-trigger','payment-current','')" title="按本期支付升序或降序">本期支付 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger decline-ranking-sort-trigger" type="button" data-sort-key="payment-previous" onclick="sortRankedTable('decline-ranking-body','decline-ranking-sort-trigger','payment-previous','')" title="按上期支付升序或降序">上期支付 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger decline-ranking-sort-trigger" type="button" data-sort-key="payment-change" onclick="sortRankedTable('decline-ranking-body','decline-ranking-sort-trigger','payment-change','')" title="按增减额升序或降序">增减额 <span class="sort-indicator">↕</span></button></th>
+            <th>经营渠道拆解</th></tr></thead>
+          <tbody id="decline-ranking-body">
+            <tr data-store="丽枫酒店(霸州胜芳店)"
+                data-payment-current="424.0"
+                data-payment-previous="3113.4000000000005"
+                data-payment-change="-2689.4000000000005">
               <td class="rank">01</td>
               <td><strong>丽枫酒店(霸州胜芳店)</strong><small>廊坊市 · 未绑定服务商</small></td>
               <td class="num">424</td>
@@ -5217,7 +5261,10 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
               <td class="channel-stack"><span class="empty">暂无经营渠道明细</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="麗枫酒店(天津海河万达店)"
+                data-payment-current="5957.0"
+                data-payment-previous="7710.1"
+                data-payment-change="-1753.1000000000004">
               <td class="rank">02</td>
               <td><strong>麗枫酒店(天津海河万达店)</strong><small>天津市 · 北京昱海黑科技有限公司</small></td>
               <td class="num">5,957</td>
@@ -5226,7 +5273,10 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
               <td class="channel-stack"><span class="channel-chip negative">达播 -619</span><span class="channel-chip positive">短视频 +558</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="锦江之星(八纬路音乐学院店)"
+                data-payment-current="1776.1999999999998"
+                data-payment-previous="3381.1"
+                data-payment-change="-1604.9">
               <td class="rank">03</td>
               <td><strong>锦江之星(八纬路音乐学院店)</strong><small>天津市 · 未绑定服务商</small></td>
               <td class="num">1,776</td>
@@ -5235,7 +5285,10 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
               <td class="channel-stack"><span class="empty">暂无经营渠道明细</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="喆啡酒店(天津火车站店)"
+                data-payment-current="4019.15"
+                data-payment-previous="5370.0"
+                data-payment-change="-1350.85">
               <td class="rank">04</td>
               <td><strong>喆啡酒店(天津火车站店)</strong><small>天津市 · 未绑定服务商</small></td>
               <td class="num">4,019</td>
@@ -5244,7 +5297,10 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
               <td class="channel-stack"><span class="channel-chip negative">自播 -358</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="喆·啡酒店(天津静海团泊大学城店)"
+                data-payment-current="1636.0"
+                data-payment-previous="2853.7000000000003"
+                data-payment-change="-1217.7000000000003">
               <td class="rank">05</td>
               <td><strong>喆·啡酒店(天津静海团泊大学城店)</strong><small>天津市 · 未绑定服务商</small></td>
               <td class="num">1,636</td>
@@ -5253,7 +5309,10 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
               <td class="channel-stack"><span class="empty">暂无经营渠道明细</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="丽柏酒店(天津站津湾广场店)"
+                data-payment-current="0.0"
+                data-payment-previous="1182.1"
+                data-payment-change="-1182.1">
               <td class="rank">06</td>
               <td><strong>丽柏酒店(天津站津湾广场店)</strong><small>天津市 · 北京昱海黑科技有限公司</small></td>
               <td class="num">0</td>
@@ -5262,7 +5321,10 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
               <td class="channel-stack"><span class="channel-chip negative">短视频 -584</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="丽柏酒店(天津静海万达广场店)"
+                data-payment-current="1075.0"
+                data-payment-previous="2152.9"
+                data-payment-change="-1077.9">
               <td class="rank">07</td>
               <td><strong>丽柏酒店(天津静海万达广场店)</strong><small>天津市 · 未绑定服务商</small></td>
               <td class="num">1,075</td>
@@ -5271,7 +5333,10 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
               <td class="channel-stack"><span class="empty">暂无经营渠道明细</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="喆啡酒店(天津曹庄地铁站交通学院店)"
+                data-payment-current="727.0"
+                data-payment-previous="1648.8"
+                data-payment-change="-921.8">
               <td class="rank">08</td>
               <td><strong>喆啡酒店(天津曹庄地铁站交通学院店)</strong><small>天津市 · 未绑定服务商</small></td>
               <td class="num">727</td>
@@ -5280,7 +5345,10 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
               <td class="channel-stack"><span class="empty">暂无经营渠道明细</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="喆啡酒店(天津梅江会展中心店)"
+                data-payment-current="467.1"
+                data-payment-previous="1124.0"
+                data-payment-change="-656.9">
               <td class="rank">09</td>
               <td><strong>喆啡酒店(天津梅江会展中心店)</strong><small>天津市 · 未绑定服务商</small></td>
               <td class="num">467</td>
@@ -5289,7 +5357,10 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
               <td class="channel-stack"><span class="channel-chip negative">达播 -179</span></td>
             </tr>
 
-            <tr>
+            <tr data-store="iu酒店(天津梅江会展大寺店)"
+                data-payment-current="656.0"
+                data-payment-previous="1235.9"
+                data-payment-change="-579.9000000000001">
               <td class="rank">10</td>
               <td><strong>iu酒店(天津梅江会展大寺店)</strong><small>天津市 · 未绑定服务商</small></td>
               <td class="num">656</td>
@@ -5538,9 +5609,28 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
       <div class="grid-2"><article class="panel"><div class="panel-head"><div><h2>服务商累计表现</h2><p>支付、核销、绑定规模与单店产出 · 金额单位：万元</p></div></div>
       <div class="table-scroll">
         <table>
-          <thead><tr><th>#</th><th>服务商</th><th>绑定门店</th><th>动销门店</th><th>支付 GMV</th><th>支付增长率</th><th>核销 GMV</th><th>核销增长率</th><th>平均单店支付</th><th>单店支付增长率</th><th>平均单店核销</th></tr></thead>
-          <tbody>
-            <tr>
+          <thead><tr><th>#</th>
+            <th><button class="sort-trigger provider-ranking-sort-trigger" type="button" data-sort-key="provider" onclick="sortRankedTable('provider-ranking-body','provider-ranking-sort-trigger','provider','provider')" title="按服务商升序或降序">服务商 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger provider-ranking-sort-trigger" type="button" data-sort-key="provider-binding" onclick="sortRankedTable('provider-ranking-body','provider-ranking-sort-trigger','provider-binding','')" title="按绑定门店升序或降序">绑定门店 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger provider-ranking-sort-trigger" type="button" data-sort-key="provider-active" onclick="sortRankedTable('provider-ranking-body','provider-ranking-sort-trigger','provider-active','')" title="按动销门店升序或降序">动销门店 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger provider-ranking-sort-trigger" type="button" data-sort-key="provider-payment" onclick="sortRankedTable('provider-ranking-body','provider-ranking-sort-trigger','provider-payment','')" title="按支付 GMV升序或降序">支付 GMV <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger provider-ranking-sort-trigger" type="button" data-sort-key="provider-payment-growth" onclick="sortRankedTable('provider-ranking-body','provider-ranking-sort-trigger','provider-payment-growth','')" title="按支付增长率升序或降序">支付增长率 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger provider-ranking-sort-trigger" type="button" data-sort-key="provider-redeem" onclick="sortRankedTable('provider-ranking-body','provider-ranking-sort-trigger','provider-redeem','')" title="按核销 GMV升序或降序">核销 GMV <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger provider-ranking-sort-trigger" type="button" data-sort-key="provider-redeem-growth" onclick="sortRankedTable('provider-ranking-body','provider-ranking-sort-trigger','provider-redeem-growth','')" title="按核销增长率升序或降序">核销增长率 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger provider-ranking-sort-trigger" type="button" data-sort-key="provider-average-payment" onclick="sortRankedTable('provider-ranking-body','provider-ranking-sort-trigger','provider-average-payment','')" title="按平均单店支付升序或降序">平均单店支付 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger provider-ranking-sort-trigger" type="button" data-sort-key="provider-average-growth" onclick="sortRankedTable('provider-ranking-body','provider-ranking-sort-trigger','provider-average-growth','')" title="按单店支付增长率升序或降序">单店支付增长率 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger provider-ranking-sort-trigger" type="button" data-sort-key="provider-average-redeem" onclick="sortRankedTable('provider-ranking-body','provider-ranking-sort-trigger','provider-average-redeem','')" title="按平均单店核销升序或降序">平均单店核销 <span class="sort-indicator">↕</span></button></th></tr></thead>
+          <tbody id="provider-ranking-body">
+            <tr data-provider="北京昱海黑科技有限公司"
+                data-provider-binding="7.0"
+                data-provider-active="6.0"
+                data-provider-payment="45213.7"
+                data-provider-payment-growth="0.3411752491694351"
+                data-provider-redeem="13516.0"
+                data-provider-redeem-growth="-0.22553289021315603"
+                data-provider-average-payment="7535.616666666666"
+                data-provider-average-growth="0.5647044573643409"
+                data-provider-average-redeem="2252.6666666666665">
               <td class="rank">01</td>
               <td><strong>北京昱海黑科技有限公司</strong></td>
               <td class="num">7家</td>
@@ -5554,7 +5644,16 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
               <td class="num">2,253</td>
             </tr>
 
-            <tr>
+            <tr data-provider="天津壹欧喜佑文化传媒有限责任公司"
+                data-provider-binding="1.0"
+                data-provider-active="1.0"
+                data-provider-payment="9278.650000000001"
+                data-provider-payment-growth="0.06614385843961879"
+                data-provider-redeem="583.0"
+                data-provider-redeem-growth="-0.6288987905792489"
+                data-provider-average-payment="9278.650000000001"
+                data-provider-average-growth="0.06614385843961879"
+                data-provider-average-redeem="583.0">
               <td class="rank">02</td>
               <td><strong>天津壹欧喜佑文化传媒有限责任公司</strong></td>
               <td class="num">1家</td>
@@ -5568,7 +5667,16 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
               <td class="num">583</td>
             </tr>
 
-            <tr>
+            <tr data-provider="未绑定服务商"
+                data-provider-binding="29.0"
+                data-provider-active="28.0"
+                data-provider-payment="93477.60000000003"
+                data-provider-payment-growth="0.1723975317313009"
+                data-provider-redeem="32676.799999999992"
+                data-provider-redeem-growth="-0.0692518250774038"
+                data-provider-average-payment="3338.4857142857154"
+                data-provider-average-growth="0.1305261913123259"
+                data-provider-average-redeem="1167.0285714285712">
               <td class="rank">03</td>
               <td><strong>未绑定服务商</strong></td>
               <td class="num">29家</td>
@@ -5675,7 +5783,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
       .live-missing{color:var(--muted);font-size:11.5px}
       </style>
       <div data-live-panel="week">
-      <div class="kpis" id="store-live-coverage"><article class="kpi" data-live-metric="total"><span class="kpi-label">总门店</span><b class="kpi-value">37<small style="font-size:14px">家</small></b><div class="kpi-foot">当前组织名单 · POI 去重</div></article><article class="kpi" data-live-metric="live"><span class="kpi-label">已开播门店</span><b class="kpi-value">1<small style="font-size:14px">家</small></b><div class="kpi-foot">周期内至少开播一次</div></article><article class="kpi" data-live-metric="not-live"><span class="kpi-label">未开播门店</span><b class="kpi-value">36<small style="font-size:14px">家</small></b><div class="kpi-foot">未匹配到本期开播记录</div></article><article class="kpi" data-live-metric="rate"><span class="kpi-label">门店开播率</span><b class="kpi-value">2.7%<small style="font-size:14px"></small></b><div class="kpi-foot">已开播门店 ÷ 总门店</div></article></div><p style="font-size:12px;color:var(--muted);line-height:1.7">统计周期：2026-11-29 至 2026-12-05。商家官号直播场次或直播时长大于 0 计为开播，按门店 POI 去重；账号所属门店名称仅接受唯一 POI 匹配。未开播表示未匹配到本期开播记录，未匹配账号可能影响统计结果。</p><article class="panel" style="margin:16px 0"><div class="panel-head"><div><h2>各片区门店开播率与自播业绩</h2><p>近 7 日 · 与当前省区、片区选择一致</p></div></div><div style="overflow-x:auto"><table id="store-live-area-summary"><thead><tr><th>片区</th><th>总门店</th><th>已开播</th><th>未开播*</th><th>开播率</th><th>直播支付额</th><th>直播时长</th><th>直播场次</th><th>开播账号数</th></tr></thead><tbody><tr><td>津西片区</td><td>37</td><td>1</td><td>36</td><td>2.7%</td><td>2,268</td><td>5.8h</td><td>7</td><td>1</td></tr></tbody></table></div></article>
+      <div class="kpis" id="store-live-coverage"><article class="kpi" data-live-metric="total"><span class="kpi-label">总门店</span><b class="kpi-value">37<small style="font-size:14px">家</small></b><div class="kpi-foot">当前组织名单 · POI 去重</div></article><article class="kpi" data-live-metric="live"><span class="kpi-label">已开播门店</span><b class="kpi-value">1<small style="font-size:14px">家</small></b><div class="kpi-foot">周期内至少开播一次</div></article><article class="kpi" data-live-metric="not-live"><span class="kpi-label">未开播门店</span><b class="kpi-value">36<small style="font-size:14px">家</small></b><div class="kpi-foot">未匹配到本期开播记录</div></article><article class="kpi" data-live-metric="rate"><span class="kpi-label">门店开播率</span><b class="kpi-value">2.7%<small style="font-size:14px"></small></b><div class="kpi-foot">已开播门店 ÷ 总门店</div></article></div><p style="font-size:12px;color:var(--muted);line-height:1.7">统计周期：2026-11-29 至 2026-12-05。商家官号直播场次或直播时长大于 0 计为开播，按门店 POI 去重；账号所属门店名称仅接受唯一 POI 匹配。未开播表示未匹配到本期开播记录，未匹配账号可能影响统计结果。</p><article class="panel" style="margin:16px 0"><div class="panel-head"><div><h2>各片区门店开播率与自播业绩</h2><p>近 7 日 · 与当前省区、片区选择一致</p></div></div><div style="overflow-x:auto"><table id="store-live-area-summary"><thead><tr><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="area" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','area','area')" title="按片区升序或降序">片区 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="leader" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','leader','leader')" title="按片区总姓名升序或降序">片区总姓名 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="total-stores" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','total-stores','')" title="按总门店升序或降序">总门店 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="live-stores" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','live-stores','')" title="按已开播升序或降序">已开播 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="not-live-stores" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','not-live-stores','')" title="按未开播*升序或降序">未开播* <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="live-rate" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','live-rate','')" title="按开播率升序或降序">开播率 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="live-payment" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','live-payment','')" title="按直播支付额升序或降序">直播支付额 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="live-hours" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','live-hours','')" title="按直播时长升序或降序">直播时长 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="live-sessions" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','live-sessions','')" title="按直播场次升序或降序">直播场次 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="live-accounts" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','live-accounts','')" title="按开播账号数升序或降序">开播账号数 <span class="sort-indicator">↕</span></button></th></tr></thead><tbody id="merchant-live-area-body"><tr data-area="津西片区" data-leader="" data-total-stores="37.0" data-live-stores="1.0" data-not-live-stores="36.0" data-live-rate="0.02702702702702703" data-live-payment="2268.0" data-live-hours="5.788611111111111" data-live-sessions="7.0" data-live-accounts="1.0"><td>津西片区</td><td>—</td><td>37</td><td>1</td><td>36</td><td>2.7%</td><td>2,268</td><td>5.8h</td><td>7</td><td>1</td></tr></tbody></table></div></article>
       <div class="kpis">
         <article class="kpi"><span class="kpi-label">直播成交金额</span><b class="kpi-value">2,268</b><div class="kpi-foot"><span class="negative">-21.9%</span><span>较前 7 日 2,904</span></div></article>
         <article class="kpi"><span class="kpi-label">直播场次</span><b class="kpi-value">7<small style="font-size:14px">场</small></b><div class="kpi-foot"><span class="positive">+16.7%</span><span>较前 7 日 6场</span></div></article>
@@ -5992,6 +6100,46 @@ document.getElementById('inventory-group-filter')?.addEventListener('change',eve
   filterInventoryTable();
 });
 filterInventoryTable();
+function updateSortControls(root,selector,key,direction){
+  root.querySelectorAll(selector).forEach(button=>{
+    const active=button.dataset.sortKey===key;
+    button.classList.toggle('active',active);
+    const header=button.closest('th');
+    if(header)header.setAttribute('aria-sort',active
+      ?(direction==='asc'?'ascending':'descending')
+      :'none');
+    const indicator=button.querySelector('.sort-indicator');
+    if(indicator)indicator.textContent=active?(direction==='asc'?'↑':'↓'):'↕';
+  });
+}
+const rankedTableSortState={};
+function sortRankedTable(bodyId,triggerClass,nextKey,stringKeysCsv=''){
+  const body=document.getElementById(bodyId);
+  if(!body)return;
+  const state=rankedTableSortState[bodyId]||{key:'',direction:'desc'};
+  const stringKeys=new Set(stringKeysCsv.split(',').filter(Boolean));
+  if(nextKey===state.key)state.direction=state.direction==='asc'?'desc':'asc';
+  else{
+    state.key=nextKey;
+    state.direction=stringKeys.has(nextKey)?'asc':'desc';
+  }
+  rankedTableSortState[bodyId]=state;
+  const rows=[...body.querySelectorAll('tr')];
+  rows.sort((a,b)=>{
+    const rawA=a.getAttribute('data-'+state.key)||'';
+    const rawB=b.getAttribute('data-'+state.key)||'';
+    const result=stringKeys.has(state.key)
+      ?rawA.localeCompare(rawB,'zh-CN')
+      :Number(rawA)-Number(rawB);
+    return state.direction==='asc'?result:-result;
+  });
+  rows.forEach((row,index)=>{
+    body.appendChild(row);
+    const rank=row.querySelector('.rank');
+    if(rank)rank.textContent=String(index+1).padStart(2,'0');
+  });
+  updateSortControls(body.closest('table'),'.'+triggerClass,state.key,state.direction);
+}
 let operationScoreSortKey='';
 let operationScoreSortDirection='desc';
 function sortOperationScoreTable(nextKey){
@@ -6013,14 +6161,10 @@ function sortOperationScoreTable(nextKey){
     return operationScoreSortDirection==='asc'?result:-result;
   });
   rows.forEach(row=>body.appendChild(row));
-  document.querySelectorAll('.operation-score-sort-trigger').forEach(button=>{
-    const active=button.dataset.sortKey===operationScoreSortKey;
-    button.classList.toggle('active',active);
-    const indicator=button.querySelector('.sort-indicator');
-    if(indicator)indicator.textContent=active
-      ?(operationScoreSortDirection==='asc'?'↑':'↓')
-      :'↕';
-  });
+  updateSortControls(
+    document,'.operation-score-sort-trigger',
+    operationScoreSortKey,operationScoreSortDirection
+  );
   filterOperationScoreTable();
 }
 function filterOperationScoreTable(){
@@ -6079,12 +6223,7 @@ function sortStoreTable(nextKey){
     const rank=row.querySelector('.rank');
     if(rank)rank.textContent=String(index+1).padStart(2,'0');
   });
-  document.querySelectorAll('.store-sort-trigger').forEach(button=>{
-    const active=button.dataset.sortKey===storeSortKey;
-    button.classList.toggle('active',active);
-    const indicator=button.querySelector('.sort-indicator');
-    if(indicator)indicator.textContent=active?(storeSortDirection==='asc'?'↑':'↓'):'↕';
-  });
+  updateSortControls(document,'.store-sort-trigger',storeSortKey,storeSortDirection);
   filterStoreTable();
 }
 function filterStoreTable(){
@@ -6139,14 +6278,10 @@ function sortMerchantCityTable(nextKey){
     return merchantCitySortDirection==='asc'?result:-result;
   });
   rows.forEach(row=>body.appendChild(row));
-  document.querySelectorAll('.merchant-city-sort-trigger').forEach(button=>{
-    const active=button.dataset.sortKey===merchantCitySortKey;
-    button.classList.toggle('active',active);
-    const indicator=button.querySelector('.sort-indicator');
-    if(indicator)indicator.textContent=active
-      ?(merchantCitySortDirection==='asc'?'↑':'↓')
-      :'↕';
-  });
+  updateSortControls(
+    document,'.merchant-city-sort-trigger',
+    merchantCitySortKey,merchantCitySortDirection
+  );
   filterMerchantCityTable();
 }
 function filterMerchantCityTable(){
@@ -6195,14 +6330,10 @@ function sortMerchantAccountTable(nextKey){
     return merchantAccountSortDirection==='asc'?result:-result;
   });
   rows.forEach(row=>body.appendChild(row));
-  document.querySelectorAll('.merchant-account-sort-trigger').forEach(button=>{
-    const active=button.dataset.sortKey===merchantAccountSortKey;
-    button.classList.toggle('active',active);
-    const indicator=button.querySelector('.sort-indicator');
-    if(indicator)indicator.textContent=active
-      ?(merchantAccountSortDirection==='asc'?'↑':'↓')
-      :'↕';
-  });
+  updateSortControls(
+    document,'.merchant-account-sort-trigger',
+    merchantAccountSortKey,merchantAccountSortDirection
+  );
   filterMerchantAccountTable();
 }
 function filterMerchantAccountTable(){
@@ -6262,18 +6393,19 @@ function sortChannelTable(nextKey){
     return channelSortDirection==='asc'?result:-result;
   });
   rows.forEach(row=>body.appendChild(row));
-  document.querySelectorAll('.channel-sort-trigger').forEach(button=>{
-    const active=button.dataset.sortKey===channelSortKey;
-    button.classList.toggle('active',active);
-    const indicator=button.querySelector('.sort-indicator');
-    if(indicator)indicator.textContent=active?(channelSortDirection==='asc'?'↑':'↓'):'↕';
-  });
+  updateSortControls(document,'.channel-sort-trigger',channelSortKey,channelSortDirection);
 }
 sortStoreTable('redeem-current');
 sortChannelTable('redeem-delta');
 sortMerchantCityTable('city-live-amount');
 sortMerchantAccountTable('account-live-amount');
 sortOperationScoreTable('score');
+sortRankedTable(
+  'merchant-live-area-body','merchant-live-area-sort-trigger','live-rate'
+);
+sortRankedTable(
+  'employee-live-area-body','employee-live-area-sort-trigger','live-rate'
+);
 document.documentElement.dataset.workbench="{\"region\": \"津河省区 · 津西片区\", \"periods\": {\"previous_start\": \"2026-11-22\", \"previous_end\": \"2026-11-28\", \"current_start\": \"2026-11-29\", \"current_end\": \"2026-12-05\"}, \"verification\": {\"detail_row_count\": 1174, \"channel_row_count\": 1219, \"other_region_row_count\": 0, \"provider_count\": 3, \"store_count\": 36, \"voucher_product_count\": 9, \"product_structure_closed\": true, \"master_store_count\": 37, \"data_store_count\": 36, \"zero_data_store_count\": 1, \"organization_province_count\": 1, \"organization_area_count\": 1, \"unmapped_area_store_count\": 0, \"area_master_store_count\": 37, \"selected_province\": \"津河省区\", \"selected_area\": \"津西片区\", \"detail_channel_closure\": {\"意向成交金额\": true, \"意向成交券数\": true, \"意向成交间夜\": true, \"核销金额\": true, \"核销券数\": true, \"核销间夜\": true}, \"provider_binding_counts\": {\"未绑定服务商\": 29, \"北京昱海黑科技有限公司\": 7, \"天津壹欧喜佑文化传媒有限责任公司\": 1}, \"bound_store_count\": 8, \"unbound_store_count\": 29, \"binding_unknown_store_count\": 0, \"passed\": true, \"store_live_coverage\": {\"total_stores\": 37, \"live_stores\": 1, \"not_live_stores\": 36, \"live_rate\": 0.02702702702702703, \"start\": \"2026-11-29\", \"end\": \"2026-12-05\"}}, \"organization_navigation\": {\"selected_province\": \"津河省区\", \"selected_area\": \"津西片区\", \"province_urls\": {\"津河省区\": \"workbench_jinhe.html\"}, \"area_urls\": {\"津河省区\": {\"唐山北片区\": \"workbench_jinhe__津河省区__唐山北片区.html\", \"唐山南片区\": \"workbench_jinhe__津河省区__唐山南片区.html\", \"廊坊片区\": \"workbench_jinhe__津河省区__廊坊片区.html\", \"津东片区\": \"workbench_jinhe__津河省区__津东片区.html\", \"津北片区\": \"workbench_jinhe__津河省区__津北片区.html\", \"津南片区\": \"workbench_jinhe__津河省区__津南片区.html\", \"津西北片区\": \"workbench_jinhe__津河省区__津西北片区.html\", \"津西片区\": \"workbench_jinhe__津河省区__津西片区.html\", \"滨海片区\": \"workbench_jinhe__津河省区__滨海片区.html\", \"秦皇岛片区\": \"workbench_jinhe__津河省区__秦皇岛片区.html\"}}}}";
 </script>
 <!-- workbench-presentation-v1:script:start -->
