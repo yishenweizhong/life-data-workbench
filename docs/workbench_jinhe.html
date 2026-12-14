@@ -4112,7 +4112,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
     <button class="nav-item" data-target="operation-score"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10"/><path d="M12 12 19 5"/><path d="M16 5h3v3"/><path d="M7 16h10"/></svg></span><span>门店经营分</span></button>
     <button class="nav-item" data-target="inventory"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m21 8-9-5-9 5 9 5 9-5Z"/><path d="m3 8 9 5 9-5M3 12l9 5 9-5M3 16l9 5 9-5"/></svg></span><span>门店库存</span></button>
     <button class="nav-item" data-target="merchant-live"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.93 4.93a10 10 0 0 0 0 14.14M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M8.46 8.46a5 5 0 0 0 0 7.08M15.54 8.46a5 5 0 0 1 0 7.08"/><circle cx="12" cy="12" r="1"/></svg></span><span>商家自播</span></button>
-
+    <button class="nav-item" data-target="employee-live"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.93 4.93a10 10 0 0 0 0 14.14M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M8.46 8.46a5 5 0 0 0 0 7.08M15.54 8.46a5 5 0 0 1 0 7.08"/><circle cx="12" cy="12" r="1"/></svg></span><span>职人自播</span></button>
   </aside>
   <main class="content">
     <header class="topbar">
@@ -4123,7 +4123,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
 
     <section class="section active" id="overview">
       <div class="glass-tabs">
-        <button class="glass-tab active">总体</button><button class="glass-tab" data-target="provinces">组织</button><button class="glass-tab" data-target="stores">门店</button><button class="glass-tab" data-target="providers">服务商</button><button class="glass-tab" data-target="voucher">通兑商品</button><button class="glass-tab" data-target="operation-score">经营分</button><button class="glass-tab" data-target="inventory">门店库存</button><button class="glass-tab" data-target="merchant-live">商家自播</button>
+        <button class="glass-tab active">总体</button><button class="glass-tab" data-target="provinces">组织</button><button class="glass-tab" data-target="stores">门店</button><button class="glass-tab" data-target="providers">服务商</button><button class="glass-tab" data-target="voucher">通兑商品</button><button class="glass-tab" data-target="operation-score">经营分</button><button class="glass-tab" data-target="inventory">门店库存</button><button class="glass-tab" data-target="merchant-live">商家自播</button><button class="glass-tab" data-target="employee-live">职人自播</button>
       </div>
       <div class="kpis">
         <article class="kpi"><span class="kpi-label">门店归属支付 GMV</span><b class="kpi-value">54.04万</b><div class="kpi-foot"><span class="negative">-45.0%</span><span>较上期 98.34万</span></div></article>
@@ -12602,27 +12602,6 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
     <section class="section" id="voucher">
       <div class="section-head"><div><h2>通兑商品</h2><p>省区支付与核销趋势 · 商品目录按ID精确匹配</p></div></div>
 
-      <article class="panel" id="voucher-live-reconciliation" style="margin-bottom:16px">
-        <div class="panel-head"><div><h2>直播专场口径对照</h2>
-        <p>2026-12-08 · 锦江荟华北酒店官方旗舰店 · 金额单位：元</p></div></div>
-        <div class="kpis">
-          <article class="kpi"><span class="kpi-label">直播间成交金额</span>
-          <b class="kpi-value">10.28万</b>
-          <div class="kpi-foot"><span>账号直播口径</span><span>生意经商家自播</span></div></article>
-          <article class="kpi"><span class="kpi-label">门店通兑官号直播支付</span>
-          <b class="kpi-value">0</b>
-          <div class="kpi-foot"><span>9个新商品</span><span>门店交易归属口径</span></div></article>
-          <article class="kpi"><span class="kpi-label">门店通兑全渠道支付</span>
-          <b class="kpi-value">8,970</b>
-          <div class="kpi-foot"><span>9个新商品</span><span>含直播、搜索、货架等</span></div></article>
-          <article class="kpi"><span class="kpi-label">直播与门店官播差额</span>
-          <b class="kpi-value">10.28万</b>
-          <div class="kpi-foot"><span>口径差额</span><span>不能直接认定为退款</span></div></article>
-        </div>
-        <p class="wb-account-scope">直播间成交金额按账号汇总；门店通兑支付按津河组织门店和商品ID归属。
-        当前源表没有退款金额字段，因此只能确认两套统计范围不同，不能仅凭差额判断退款金额。</p>
-      </article>
-
       <div class="kpis">
         <article class="kpi"><span class="kpi-label">门店通兑支付 GMV</span><b class="kpi-value">5.43万</b><div class="kpi-foot"><span>本期 7 天累计</span><span>支付券 156张</span></div></article>
         <article class="kpi"><span class="kpi-label">通兑核销 GMV</span><b class="kpi-value">1.65万</b><div class="kpi-foot"><span>本期 7 天累计</span><span>核销券 93张</span></div></article>
@@ -12720,10 +12699,10 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
       <div data-live-panel="week">
       <div class="kpis" id="store-live-coverage"><article class="kpi" data-live-metric="total"><span class="kpi-label">总门店</span><b class="kpi-value">315<small style="font-size:14px">家</small></b><div class="kpi-foot">当前组织名单 · POI 去重</div></article><article class="kpi" data-live-metric="live"><span class="kpi-label">已开播门店</span><b class="kpi-value">17<small style="font-size:14px">家</small></b><div class="kpi-foot">周期内至少开播一次</div></article><article class="kpi" data-live-metric="not-live"><span class="kpi-label">未开播门店</span><b class="kpi-value">298<small style="font-size:14px">家</small></b><div class="kpi-foot">未匹配到本期开播记录</div></article><article class="kpi" data-live-metric="rate"><span class="kpi-label">门店开播率</span><b class="kpi-value">5.4%<small style="font-size:14px"></small></b><div class="kpi-foot">已开播门店 ÷ 总门店</div></article></div><p style="font-size:12px;color:var(--muted);line-height:1.7">统计周期：2026-12-07 至 2026-12-13。商家官号直播场次或直播时长大于 0 计为开播，按门店 POI 去重；账号所属门店名称仅接受唯一 POI 匹配。未开播表示未匹配到本期开播记录，未匹配账号可能影响统计结果。</p><article class="panel" style="margin:16px 0"><div class="panel-head"><div><h2>各片区门店开播率与自播业绩</h2><p>近 7 日 · 与当前省区、片区选择一致</p></div></div><div style="overflow-x:auto"><table id="store-live-area-summary"><thead><tr><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="area" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','area','area')" title="按片区升序或降序">片区 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="leader" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','leader','leader')" title="按片区总姓名升序或降序">片区总姓名 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="total-stores" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','total-stores','')" title="按总门店升序或降序">总门店 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="live-stores" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','live-stores','')" title="按已开播升序或降序">已开播 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="not-live-stores" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','not-live-stores','')" title="按未开播*升序或降序">未开播* <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="live-rate" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','live-rate','')" title="按开播率升序或降序">开播率 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="live-payment" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','live-payment','')" title="按直播支付额升序或降序">直播支付额 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="live-hours" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','live-hours','')" title="按直播时长升序或降序">直播时长 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="live-sessions" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','live-sessions','')" title="按直播场次升序或降序">直播场次 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger merchant-live-area-sort-trigger" type="button" data-sort-key="live-accounts" onclick="sortRankedTable('merchant-live-area-body','merchant-live-area-sort-trigger','live-accounts','')" title="按开播账号数升序或降序">开播账号数 <span class="sort-indicator">↕</span></button></th></tr></thead><tbody id="merchant-live-area-body"><tr data-area="未匹配片区" data-leader="" data-total-stores="13.0" data-live-stores="1.0" data-not-live-stores="12.0" data-live-rate="0.07692307692307693" data-live-payment="0.0" data-live-hours="1.3530555555555557" data-live-sessions="1.0" data-live-accounts="1.0"><td>未匹配片区</td><td>—</td><td>13</td><td>1</td><td>12</td><td>7.7%</td><td>0</td><td>1.4h</td><td>1</td><td>1</td></tr><tr data-area="唐山北片区" data-leader="" data-total-stores="27.0" data-live-stores="1.0" data-not-live-stores="26.0" data-live-rate="0.037037037037037035" data-live-payment="0.0" data-live-hours="3.6819444444444445" data-live-sessions="5.0" data-live-accounts="1.0"><td>唐山北片区</td><td>—</td><td>27</td><td>1</td><td>26</td><td>3.7%</td><td>0</td><td>3.7h</td><td>5</td><td>1</td></tr><tr data-area="唐山南片区" data-leader="" data-total-stores="25.0" data-live-stores="0.0" data-not-live-stores="25.0" data-live-rate="0.0" data-live-payment="0.0" data-live-hours="0.0" data-live-sessions="0.0" data-live-accounts="0.0"><td>唐山南片区</td><td>—</td><td>25</td><td>0</td><td>25</td><td>0.0%</td><td>0</td><td>0.0h</td><td>0</td><td>0</td></tr><tr data-area="廊坊片区" data-leader="" data-total-stores="34.0" data-live-stores="3.0" data-not-live-stores="31.0" data-live-rate="0.08823529411764706" data-live-payment="219.0" data-live-hours="12.19638888888889" data-live-sessions="7.0" data-live-accounts="3.0"><td>廊坊片区</td><td>—</td><td>34</td><td>3</td><td>31</td><td>8.8%</td><td>219</td><td>12.2h</td><td>7</td><td>3</td></tr><tr data-area="津东片区" data-leader="" data-total-stores="31.0" data-live-stores="2.0" data-not-live-stores="29.0" data-live-rate="0.06451612903225806" data-live-payment="1692.0" data-live-hours="13.798333333333332" data-live-sessions="6.0" data-live-accounts="2.0"><td>津东片区</td><td>—</td><td>31</td><td>2</td><td>29</td><td>6.5%</td><td>1,692</td><td>13.8h</td><td>6</td><td>2</td></tr><tr data-area="津北片区" data-leader="" data-total-stores="22.0" data-live-stores="2.0" data-not-live-stores="20.0" data-live-rate="0.09090909090909091" data-live-payment="3740.0" data-live-hours="15.176944444444443" data-live-sessions="14.0" data-live-accounts="2.0"><td>津北片区</td><td>—</td><td>22</td><td>2</td><td>20</td><td>9.1%</td><td>3,740</td><td>15.2h</td><td>14</td><td>2</td></tr><tr data-area="津南片区" data-leader="" data-total-stores="31.0" data-live-stores="3.0" data-not-live-stores="28.0" data-live-rate="0.0967741935483871" data-live-payment="1213.1" data-live-hours="17.988333333333333" data-live-sessions="17.0" data-live-accounts="3.0"><td>津南片区</td><td>—</td><td>31</td><td>3</td><td>28</td><td>9.7%</td><td>1,213</td><td>18.0h</td><td>17</td><td>3</td></tr><tr data-area="津西北片区" data-leader="" data-total-stores="26.0" data-live-stores="0.0" data-not-live-stores="26.0" data-live-rate="0.0" data-live-payment="0.0" data-live-hours="0.0" data-live-sessions="0.0" data-live-accounts="0.0"><td>津西北片区</td><td>—</td><td>26</td><td>0</td><td>26</td><td>0.0%</td><td>0</td><td>0.0h</td><td>0</td><td>0</td></tr><tr data-area="津西片区" data-leader="" data-total-stores="37.0" data-live-stores="2.0" data-not-live-stores="35.0" data-live-rate="0.05405405405405406" data-live-payment="1174.0" data-live-hours="4.501944444444444" data-live-sessions="7.0" data-live-accounts="2.0"><td>津西片区</td><td>—</td><td>37</td><td>2</td><td>35</td><td>5.4%</td><td>1,174</td><td>4.5h</td><td>7</td><td>2</td></tr><tr data-area="滨海片区" data-leader="" data-total-stores="33.0" data-live-stores="0.0" data-not-live-stores="33.0" data-live-rate="0.0" data-live-payment="0.0" data-live-hours="0.0" data-live-sessions="0.0" data-live-accounts="0.0"><td>滨海片区</td><td>—</td><td>33</td><td>0</td><td>33</td><td>0.0%</td><td>0</td><td>0.0h</td><td>0</td><td>0</td></tr><tr data-area="秦皇岛片区" data-leader="" data-total-stores="36.0" data-live-stores="3.0" data-not-live-stores="33.0" data-live-rate="0.08333333333333333" data-live-payment="1043.0" data-live-hours="46.15694444444445" data-live-sessions="29.0" data-live-accounts="3.0"><td>秦皇岛片区</td><td>—</td><td>36</td><td>3</td><td>33</td><td>8.3%</td><td>1,043</td><td>46.2h</td><td>29</td><td>3</td></tr></tbody></table></div></article>
       <div class="kpis">
-        <article class="kpi"><span class="kpi-label">直播成交金额</span><b class="kpi-value">28.91万</b><div class="kpi-foot"><span class="negative">-65.4%</span><span>较前 7 日 83.48万</span></div></article>
-        <article class="kpi"><span class="kpi-label">直播场次</span><b class="kpi-value">93<small style="font-size:14px">场</small></b><div class="kpi-foot"><span class="neutral">+0.0%</span><span>较前 7 日 93场</span></div></article>
-        <article class="kpi"><span class="kpi-label">直播时长</span><b class="kpi-value">157.4h</b><div class="kpi-foot"><span class="positive">+19.0%</span><span>较前 7 日 132.3h</span></div></article>
-        <article class="kpi"><span class="kpi-label">开播账号</span><b class="kpi-value">18<small style="font-size:14px">个</small></b><div class="kpi-foot"><span class="positive">+2个</span><span>较前 7 日</span></div></article>
+        <article class="kpi"><span class="kpi-label">直播成交金额</span><b class="kpi-value">9,081</b><div class="kpi-foot"><span class="negative">-68.8%</span><span>较前 7 日 2.91万</span></div></article>
+        <article class="kpi"><span class="kpi-label">直播场次</span><b class="kpi-value">86<small style="font-size:14px">场</small></b><div class="kpi-foot"><span class="negative">-4.4%</span><span>较前 7 日 90场</span></div></article>
+        <article class="kpi"><span class="kpi-label">直播时长</span><b class="kpi-value">114.9h</b><div class="kpi-foot"><span class="negative">-1.6%</span><span>较前 7 日 116.8h</span></div></article>
+        <article class="kpi"><span class="kpi-label">开播账号</span><b class="kpi-value">17<small style="font-size:14px">个</small></b><div class="kpi-foot"><span class="positive">+2个</span><span>较前 7 日</span></div></article>
       </div>
       <article class="panel" style="margin-top:16px">
         <div class="panel-head trend-panel-head"><div class="trend-heading"><h2>直播成交与时长每日趋势</h2><span class="trend-range">12-07–12-13</span></div></div>
@@ -12731,15 +12710,15 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
       <div class="merchant-trend-canvas">
         <svg class="chart-svg merchant-amount-chart" viewBox="0 0 760 245"
              role="img" aria-label="商家官号直播成交金额每日趋势，单位万元">
-          <line x1="54" y1="34.0" x2="736" y2="34.0" stroke="#ECEEF3" stroke-width="1"/><line x1="54" y1="122.5" x2="736" y2="122.5" stroke="#ECEEF3" stroke-width="1"/><line x1="54" y1="211.0" x2="736" y2="211.0" stroke="#ECEEF3" stroke-width="1"/><text x="44" y="38.0" text-anchor="end" class="axis-label">10.4</text><text x="44" y="126.5" text-anchor="end" class="axis-label">5.2</text><text x="44" y="215.0" text-anchor="end" class="axis-label">0.0</text>
-          <path d="M54.0 209.6 L167.7 34.0 L281.3 108.5 L395.0 112.1 L508.7 103.0 L622.3 207.6 L736.0 207.9" fill="none" stroke="#8B6DFF"
+          <line x1="54" y1="34.0" x2="736" y2="34.0" stroke="#ECEEF3" stroke-width="1"/><line x1="54" y1="122.5" x2="736" y2="122.5" stroke="#ECEEF3" stroke-width="1"/><line x1="54" y1="211.0" x2="736" y2="211.0" stroke="#ECEEF3" stroke-width="1"/><text x="44" y="38.0" text-anchor="end" class="axis-label">0.2</text><text x="44" y="126.5" text-anchor="end" class="axis-label">0.1</text><text x="44" y="215.0" text-anchor="end" class="axis-label">0.0</text>
+          <path d="M54.0 139.5 L167.7 148.5 L281.3 103.9 L395.0 76.9 L508.7 111.9 L622.3 34.0 L736.0 46.8" fill="none" stroke="#8B6DFF"
                 stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle class="merchant-live-point" cx="54.0" cy="209.6" r="5" fill="#8B6DFF"/><text class="merchant-live-point-label" x="58.0" y="197.6" text-anchor="start" fill="#8B6DFF">0.1万</text><circle class="merchant-live-point" cx="167.7" cy="34.0" r="5" fill="#8B6DFF"/><text class="merchant-live-point-label" x="167.7" y="22.0" text-anchor="middle" fill="#8B6DFF">10.4万</text><circle class="merchant-live-point" cx="281.3" cy="108.5" r="5" fill="#8B6DFF"/><text class="merchant-live-point-label" x="281.3" y="96.5" text-anchor="middle" fill="#8B6DFF">6.0万</text><circle class="merchant-live-point" cx="395.0" cy="112.1" r="5" fill="#8B6DFF"/><text class="merchant-live-point-label" x="395.0" y="100.1" text-anchor="middle" fill="#8B6DFF">5.8万</text><circle class="merchant-live-point" cx="508.7" cy="103.0" r="5" fill="#8B6DFF"/><text class="merchant-live-point-label" x="508.7" y="91.0" text-anchor="middle" fill="#8B6DFF">6.3万</text><circle class="merchant-live-point" cx="622.3" cy="207.6" r="5" fill="#8B6DFF"/><text class="merchant-live-point-label" x="622.3" y="195.6" text-anchor="middle" fill="#8B6DFF">0.2万</text><circle class="merchant-live-point" cx="736.0" cy="207.9" r="5" fill="#8B6DFF"/><text class="merchant-live-point-label" x="732.0" y="195.9" text-anchor="end" fill="#8B6DFF">0.2万</text>
+          <circle class="merchant-live-point" cx="54.0" cy="139.5" r="5" fill="#8B6DFF"/><text class="merchant-live-point-label" x="58.0" y="127.5" text-anchor="start" fill="#8B6DFF">0.1万</text><circle class="merchant-live-point" cx="167.7" cy="148.5" r="5" fill="#8B6DFF"/><text class="merchant-live-point-label" x="167.7" y="136.5" text-anchor="middle" fill="#8B6DFF">0.1万</text><circle class="merchant-live-point" cx="281.3" cy="103.9" r="5" fill="#8B6DFF"/><text class="merchant-live-point-label" x="281.3" y="91.9" text-anchor="middle" fill="#8B6DFF">0.1万</text><circle class="merchant-live-point" cx="395.0" cy="76.9" r="5" fill="#8B6DFF"/><text class="merchant-live-point-label" x="395.0" y="64.9" text-anchor="middle" fill="#8B6DFF">0.1万</text><circle class="merchant-live-point" cx="508.7" cy="111.9" r="5" fill="#8B6DFF"/><text class="merchant-live-point-label" x="508.7" y="99.9" text-anchor="middle" fill="#8B6DFF">0.1万</text><circle class="merchant-live-point" cx="622.3" cy="34.0" r="5" fill="#8B6DFF"/><text class="merchant-live-point-label" x="622.3" y="22.0" text-anchor="middle" fill="#8B6DFF">0.2万</text><circle class="merchant-live-point" cx="736.0" cy="46.8" r="5" fill="#8B6DFF"/><text class="merchant-live-point-label" x="732.0" y="34.8" text-anchor="end" fill="#8B6DFF">0.2万</text>
         </svg>
         <div class="merchant-subchart-title">每日直播时长 <span>单位：小时</span></div>
         <svg class="chart-svg merchant-duration-chart" viewBox="0 0 760 155"
              role="img" aria-label="商家官号每日直播时长，单位小时">
-          <line x1="54" y1="28.0" x2="736" y2="28.0" stroke="#ECEEF3" stroke-width="1"/><line x1="54" y1="121.0" x2="736" y2="121.0" stroke="#ECEEF3" stroke-width="1"/><rect class="merchant-duration-bar" x="31.6" y="86.9" width="44.8" height="34.1" rx="4" fill="#00A7A0" fill-opacity=".82"/><text class="merchant-duration-label" x="54.0" y="79.9" text-anchor="middle" fill="#00A7A0">11.7h</text><rect class="merchant-duration-bar" x="145.3" y="46.9" width="44.8" height="74.1" rx="4" fill="#00A7A0" fill-opacity=".82"/><text class="merchant-duration-label" x="167.7" y="39.9" text-anchor="middle" fill="#00A7A0">25.4h</text><rect class="merchant-duration-bar" x="258.9" y="50.5" width="44.8" height="70.5" rx="4" fill="#00A7A0" fill-opacity=".82"/><text class="merchant-duration-label" x="281.3" y="43.5" text-anchor="middle" fill="#00A7A0">24.2h</text><rect class="merchant-duration-bar" x="372.6" y="39.4" width="44.8" height="81.6" rx="4" fill="#00A7A0" fill-opacity=".82"/><text class="merchant-duration-label" x="395.0" y="32.4" text-anchor="middle" fill="#00A7A0">28.0h</text><rect class="merchant-duration-bar" x="486.3" y="28.0" width="44.8" height="93.0" rx="4" fill="#00A7A0" fill-opacity=".82"/><text class="merchant-duration-label" x="508.7" y="21.0" text-anchor="middle" fill="#00A7A0">31.9h</text><rect class="merchant-duration-bar" x="599.9" y="75.8" width="44.8" height="45.2" rx="4" fill="#00A7A0" fill-opacity=".82"/><text class="merchant-duration-label" x="622.3" y="68.8" text-anchor="middle" fill="#00A7A0">15.5h</text><rect class="merchant-duration-bar" x="713.6" y="60.7" width="44.8" height="60.3" rx="4" fill="#00A7A0" fill-opacity=".82"/><text class="merchant-duration-label" x="736.0" y="53.7" text-anchor="middle" fill="#00A7A0">20.7h</text><text x="54.0" y="145" text-anchor="middle" class="axis-label">12-07</text><text x="167.7" y="145" text-anchor="middle" class="axis-label">12-08</text><text x="281.3" y="145" text-anchor="middle" class="axis-label">12-09</text><text x="395.0" y="145" text-anchor="middle" class="axis-label">12-10</text><text x="508.7" y="145" text-anchor="middle" class="axis-label">12-11</text><text x="622.3" y="145" text-anchor="middle" class="axis-label">12-12</text><text x="736.0" y="145" text-anchor="middle" class="axis-label">12-13</text>
+          <line x1="54" y1="28.0" x2="736" y2="28.0" stroke="#ECEEF3" stroke-width="1"/><line x1="54" y1="121.0" x2="736" y2="121.0" stroke="#ECEEF3" stroke-width="1"/><rect class="merchant-duration-bar" x="31.6" y="70.6" width="44.8" height="50.4" rx="4" fill="#00A7A0" fill-opacity=".82"/><text class="merchant-duration-label" x="54.0" y="63.6" text-anchor="middle" fill="#00A7A0">11.7h</text><rect class="merchant-duration-bar" x="145.3" y="62.0" width="44.8" height="59.0" rx="4" fill="#00A7A0" fill-opacity=".82"/><text class="merchant-duration-label" x="167.7" y="55.0" text-anchor="middle" fill="#00A7A0">13.7h</text><rect class="merchant-duration-bar" x="258.9" y="61.8" width="44.8" height="59.2" rx="4" fill="#00A7A0" fill-opacity=".82"/><text class="merchant-duration-label" x="281.3" y="54.8" text-anchor="middle" fill="#00A7A0">13.7h</text><rect class="merchant-duration-bar" x="372.6" y="43.5" width="44.8" height="77.5" rx="4" fill="#00A7A0" fill-opacity=".82"/><text class="merchant-duration-label" x="395.0" y="36.5" text-anchor="middle" fill="#00A7A0">18.0h</text><rect class="merchant-duration-bar" x="486.3" y="28.0" width="44.8" height="93.0" rx="4" fill="#00A7A0" fill-opacity=".82"/><text class="merchant-duration-label" x="508.7" y="21.0" text-anchor="middle" fill="#00A7A0">21.6h</text><rect class="merchant-duration-bar" x="599.9" y="54.1" width="44.8" height="66.9" rx="4" fill="#00A7A0" fill-opacity=".82"/><text class="merchant-duration-label" x="622.3" y="47.1" text-anchor="middle" fill="#00A7A0">15.5h</text><rect class="merchant-duration-bar" x="713.6" y="31.7" width="44.8" height="89.3" rx="4" fill="#00A7A0" fill-opacity=".82"/><text class="merchant-duration-label" x="736.0" y="24.7" text-anchor="middle" fill="#00A7A0">20.7h</text><text x="54.0" y="145" text-anchor="middle" class="axis-label">12-07</text><text x="167.7" y="145" text-anchor="middle" class="axis-label">12-08</text><text x="281.3" y="145" text-anchor="middle" class="axis-label">12-09</text><text x="395.0" y="145" text-anchor="middle" class="axis-label">12-10</text><text x="508.7" y="145" text-anchor="middle" class="axis-label">12-11</text><text x="622.3" y="145" text-anchor="middle" class="axis-label">12-12</text><text x="736.0" y="145" text-anchor="middle" class="axis-label">12-13</text>
         </svg>
       </div>
     </div>
@@ -12768,22 +12747,6 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             <th><button class="sort-trigger merchant-city-sort-trigger" type="button" data-sort-key="city-live-account-count" onclick="sortMerchantCityTable('city-live-account-count')" title="按开播账号排序">开播账号 <span class="sort-indicator">↕</span></button></th>
           </tr></thead>
           <tbody id="merchant-city-body">
-        <tr data-city-name="省区官号专场"
-            data-city-status="有开播"
-            data-city-live-amount="280061.69"
-            data-city-live-sessions="7.0"
-            data-city-live-hours="42.58194444444445"
-            data-city-account-count="1.0"
-            data-city-live-account-count="1.0">
-          <td class="rank">01</td>
-          <td><strong>省区官号专场</strong><small><span class="live-status 有开播">有开播</span></small></td>
-          <td class="num">28.01万</td>
-          <td class="num">7</td>
-          <td class="num">42.6h</td>
-          <td class="num">1</td>
-          <td class="num">1</td>
-        </tr>
-
         <tr data-city-name="天津市"
             data-city-status="有开播"
             data-city-live-amount="7819.1"
@@ -12791,7 +12754,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-city-live-hours="52.81861111111111"
             data-city-account-count="20.0"
             data-city-live-account-count="10.0">
-          <td class="rank">02</td>
+          <td class="rank">01</td>
           <td><strong>天津市</strong><small><span class="live-status 有开播">有开播</span></small></td>
           <td class="num">7,819</td>
           <td class="num">45</td>
@@ -12807,7 +12770,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-city-live-hours="46.15694444444445"
             data-city-account-count="4.0"
             data-city-live-account-count="3.0">
-          <td class="rank">03</td>
+          <td class="rank">02</td>
           <td><strong>秦皇岛市</strong><small><span class="live-status 有开播">有开播</span></small></td>
           <td class="num">1,043</td>
           <td class="num">29</td>
@@ -12823,7 +12786,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-city-live-hours="12.19638888888889"
             data-city-account-count="5.0"
             data-city-live-account-count="3.0">
-          <td class="rank">04</td>
+          <td class="rank">03</td>
           <td><strong>廊坊市</strong><small><span class="live-status 有开播">有开播</span></small></td>
           <td class="num">219</td>
           <td class="num">7</td>
@@ -12839,7 +12802,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-city-live-hours="3.6819444444444445"
             data-city-account-count="2.0"
             data-city-live-account-count="1.0">
-          <td class="rank">05</td>
+          <td class="rank">04</td>
           <td><strong>唐山市</strong><small><span class="live-status 有开播">有开播</span></small></td>
           <td class="num">0</td>
           <td class="num">5</td>
@@ -12858,7 +12821,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
         <input id="merchant-account-search" type="search"
                placeholder="搜索账号、ID 或门店" aria-label="搜索账号、ID 或门店">
         <select id="merchant-account-city-filter" aria-label="按城市筛选账号">
-          <option value="">全部城市</option><option value="唐山市">唐山市</option><option value="天津市">天津市</option><option value="廊坊市">廊坊市</option><option value="省区官号专场">省区官号专场</option><option value="秦皇岛市">秦皇岛市</option>
+          <option value="">全部城市</option><option value="唐山市">唐山市</option><option value="天津市">天津市</option><option value="廊坊市">廊坊市</option><option value="秦皇岛市">秦皇岛市</option>
         </select>
         <select id="merchant-account-status-filter" aria-label="按直播状态筛选账号">
           <option value="">全部状态</option>
@@ -12881,30 +12844,6 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             <th><button class="sort-trigger merchant-account-sort-trigger" type="button" data-sort-key="account-redeem-amount" onclick="sortMerchantAccountTable('account-redeem-amount')" title="按账号核销金额（近7日）排序">账号核销金额（近7日） <span class="sort-indicator">↕</span></button></th>
           </tr></thead>
           <tbody id="merchant-account-body">
-        <tr data-account-name="锦江荟华北酒店官方旗舰店"
-            data-account-id="84859508538"
-            data-account-city="省区官号专场"
-            data-account-store="锦江荟华北酒店官方旗舰店"
-            data-account-location="省区官号专场 锦江荟华北酒店官方旗舰店"
-            data-account-province=""
-            data-account-area=""
-            data-account-status="有直播"
-            data-account-live-amount="280061.69"
-            data-account-live-sessions="7.0"
-            data-account-live-hours="42.58194444444445"
-            data-account-total-amount="280061.69"
-            data-account-redeem-amount="5046.1">
-          <td class="rank">01</td>
-          <td><strong>锦江荟华北酒店官方旗舰店</strong><small>84859508538 · <span class="live-status 有直播">有直播</span></small></td>
-          <td>省区官号专场<small>锦江荟华北酒店官方旗舰店</small></td>
-          <td><small></small></td>
-          <td class="num">280,061.69</td>
-          <td class="num">7</td>
-          <td class="num">42.6h</td>
-          <td class="num">280,061.69</td>
-          <td class="num">5,046.10</td>
-        </tr>
-
         <tr data-account-name="喆啡酒店(天津火车站天津之眼店)专用号"
             data-account-id="96701100681"
             data-account-city="天津市"
@@ -12918,7 +12857,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="8.90611111111111"
             data-account-total-amount="3740.0"
             data-account-redeem-amount="537.0">
-          <td class="rank">02</td>
+          <td class="rank">01</td>
           <td><strong>喆啡酒店(天津火车站天津之眼店)专用号</strong><small>96701100681 · <span class="live-status 有直播">有直播</span></small></td>
           <td>天津市<small>喆啡酒店(天津火车站天津之眼店)</small></td>
           <td>津河省区<small>津北片区</small></td>
@@ -12942,7 +12881,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="11.868333333333332"
             data-account-total-amount="1205.0"
             data-account-redeem-amount="229.0">
-          <td class="rank">03</td>
+          <td class="rank">02</td>
           <td><strong>喆啡酒店-天津海光寺眼科医院店</strong><small>72726815363 · <span class="live-status 有直播">有直播</span></small></td>
           <td>天津市<small>喆啡酒店(天津海光寺眼科医院店)</small></td>
           <td>津河省区<small>津东片区</small></td>
@@ -12966,7 +12905,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="4.358055555555556"
             data-account-total-amount="7044.0"
             data-account-redeem-amount="507.0">
-          <td class="rank">04</td>
+          <td class="rank">03</td>
           <td><strong>麗枫酒店（天津梅江会展中心山姆会员店）</strong><small>55704124620 · <span class="live-status 有直播">有直播</span></small></td>
           <td>天津市<small>麗枫酒店(天津梅江会展中心山姆会员店)</small></td>
           <td>津河省区<small>津西片区</small></td>
@@ -12990,7 +12929,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="3.9850000000000003"
             data-account-total-amount="598.1"
             data-account-redeem-amount="0.0">
-          <td class="rank">05</td>
+          <td class="rank">04</td>
           <td><strong>天津梅江会展中心锦江都城酒店</strong><small>022.83831616 · <span class="live-status 有直播">有直播</span></small></td>
           <td>天津市<small>天津梅江会展中心锦江都城酒店</small></td>
           <td>津河省区<small>津南片区</small></td>
@@ -13014,7 +12953,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="29.837222222222223"
             data-account-total-amount="527.0"
             data-account-redeem-amount="358.0">
-          <td class="rank">06</td>
+          <td class="rank">05</td>
           <td><strong>麗枫酒店北戴河火车站环境工程学院店</strong><small>26164146046 · <span class="live-status 有直播">有直播</span></small></td>
           <td>秦皇岛市<small>麗枫酒店(北戴河火车站环境工程学院店)</small></td>
           <td>津河省区<small>秦皇岛片区</small></td>
@@ -13038,7 +12977,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="8.071388888888889"
             data-account-total-amount="516.0"
             data-account-redeem-amount="0.0">
-          <td class="rank">07</td>
+          <td class="rank">06</td>
           <td><strong>非繁城品酒店(秦皇岛万达世纪港湾店)</strong><small>87650879264 · <span class="live-status 有直播">有直播</span></small></td>
           <td>秦皇岛市<small>非繁城品酒店(秦皇岛火车站万达世纪港湾店)</small></td>
           <td>津河省区<small>秦皇岛片区</small></td>
@@ -13062,7 +13001,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="1.93"
             data-account-total-amount="656.0"
             data-account-redeem-amount="0.0">
-          <td class="rank">08</td>
+          <td class="rank">07</td>
           <td><strong>维也纳酒店(天津海光寺眼科医院店)</strong><small>79531675684 · <span class="live-status 有直播">有直播</span></small></td>
           <td>天津市<small>维也纳酒店(天津海光寺眼科医院店)</small></td>
           <td>津河省区<small>津东片区</small></td>
@@ -13086,7 +13025,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="12.503611111111109"
             data-account-total-amount="376.0"
             data-account-redeem-amount="0.0">
-          <td class="rank">09</td>
+          <td class="rank">08</td>
           <td><strong>维也纳酒店（国家会展中心津南大学城店）</strong><small>85344953692 · <span class="live-status 有直播">有直播</span></small></td>
           <td>天津市<small>维也纳酒店(天津国家会展中心津南大学城店)</small></td>
           <td>津河省区<small>津南片区</small></td>
@@ -13110,7 +13049,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="1.4997222222222222"
             data-account-total-amount="239.0"
             data-account-redeem-amount="209.0">
-          <td class="rank">10</td>
+          <td class="rank">09</td>
           <td><strong>麗枫酒店（天津奥体中心天塔湖景区店）</strong><small>57270825057 · <span class="live-status 有直播">有直播</span></small></td>
           <td>天津市<small>麗枫酒店(天津奥体中心天塔湖景区店)</small></td>
           <td>津河省区<small>津南片区</small></td>
@@ -13134,7 +13073,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="5.346388888888889"
             data-account-total-amount="637.0"
             data-account-redeem-amount="1087.77">
-          <td class="rank">11</td>
+          <td class="rank">10</td>
           <td><strong>麗枫酒店(三河燕郊燕顺路中央美院店）</strong><small>36010185569 · <span class="live-status 有直播">有直播</span></small></td>
           <td>廊坊市<small>麗枫酒店(三河燕郊燕顺路中央美院店)</small></td>
           <td>津河省区<small>廊坊片区</small></td>
@@ -13158,7 +13097,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="3.6819444444444445"
             data-account-total-amount="0.0"
             data-account-redeem-amount="0.0">
-          <td class="rank">12</td>
+          <td class="rank">11</td>
           <td><strong>锦江都城酒店(遵化文化南路店)</strong><small>jjdczh5175 · <span class="live-status 有直播">有直播</span></small></td>
           <td>唐山市<small>锦江都城酒店(遵化文化南路店)</small></td>
           <td>津河省区<small>唐山北片区</small></td>
@@ -13182,7 +13121,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="6.270833333333333"
             data-account-total-amount="676.0"
             data-account-redeem-amount="338.0">
-          <td class="rank">13</td>
+          <td class="rank">12</td>
           <td><strong>喆啡酒店天津西站天津之眼店</strong><small>zfjdtjzyzsldtzd · <span class="live-status 有直播">有直播</span></small></td>
           <td>天津市<small>喆啡酒店(天津西站天津之眼店)</small></td>
           <td>津河省区<small>津北片区</small></td>
@@ -13206,7 +13145,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="8.248333333333333"
             data-account-total-amount="0.0"
             data-account-redeem-amount="0.0">
-          <td class="rank">14</td>
+          <td class="rank">13</td>
           <td><strong>丽枫酒店(秦皇岛抚宁健康大街店)</strong><small>83739530387 · <span class="live-status 有直播">有直播</span></small></td>
           <td>秦皇岛市<small>丽枫酒店(秦皇岛抚宁健康大街店)</small></td>
           <td>津河省区<small>秦皇岛片区</small></td>
@@ -13230,7 +13169,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="3.9819444444444443"
             data-account-total-amount="0.0"
             data-account-redeem-amount="0.0">
-          <td class="rank">15</td>
+          <td class="rank">14</td>
           <td><strong>麗枫酒店(燕郊海油大街店)专用号</strong><small>53740503001 · <span class="live-status 有直播">有直播</span></small></td>
           <td>廊坊市<small>麗枫酒店(燕郊海油大街店)</small></td>
           <td>津河省区<small>廊坊片区</small></td>
@@ -13254,7 +13193,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="0.1438888888888889"
             data-account-total-amount="0.0"
             data-account-redeem-amount="0.0">
-          <td class="rank">16</td>
+          <td class="rank">15</td>
           <td><strong>麗枫酒店(天津海河万达店)专用号</strong><small>lifengjiudian66 · <span class="live-status 有直播">有直播</span></small></td>
           <td>天津市<small>麗枫酒店(天津海河万达店)</small></td>
           <td>津河省区<small>津西片区</small></td>
@@ -13278,7 +13217,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="2.8680555555555554"
             data-account-total-amount="0.0"
             data-account-redeem-amount="0.0">
-          <td class="rank">17</td>
+          <td class="rank">16</td>
           <td><strong>维也纳国际酒店（霸州裕华东道亿辰大厦店）</strong><small>79685040135 · <span class="live-status 有直播">有直播</span></small></td>
           <td>廊坊市<small>维也纳国际酒店(霸州裕华东道亿辰大厦店)</small></td>
           <td>津河省区<small>廊坊片区</small></td>
@@ -13302,7 +13241,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="1.3530555555555557"
             data-account-total-amount="1014.0"
             data-account-redeem-amount="0.0">
-          <td class="rank">18</td>
+          <td class="rank">17</td>
           <td><strong>丽柏酒店(五大道南京路店)专用号</strong><small>97915228799 · <span class="live-status 有直播">有直播</span></small></td>
           <td>天津市<small>丽柏酒店(五大道南京路店)</small></td>
           <td>津河省区<small></small></td>
@@ -13326,7 +13265,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="0.0"
             data-account-total-amount="0.0"
             data-account-redeem-amount="0.0">
-          <td class="rank">19</td>
+          <td class="rank">18</td>
           <td><strong>维也纳国际酒店(固安新机场店)专用号</strong><small>wyngaxjcd123 · <span class="live-status 未直播">未直播</span></small></td>
           <td>廊坊市<small>维也纳国际酒店(固安新机场店)</small></td>
           <td>津河省区<small>廊坊片区</small></td>
@@ -13350,7 +13289,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="0.0"
             data-account-total-amount="0.0"
             data-account-redeem-amount="0.0">
-          <td class="rank">20</td>
+          <td class="rank">19</td>
           <td><strong>维也纳酒店(河北廊坊大城红木城店)专用号</strong><small>dy7ft9ypppmh · <span class="live-status 未直播">未直播</span></small></td>
           <td>廊坊市<small>维也纳酒店(河北廊坊大城红木城店)</small></td>
           <td>津河省区<small>津西片区</small></td>
@@ -13374,7 +13313,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="0.0"
             data-account-total-amount="0.0"
             data-account-redeem-amount="0.0">
-          <td class="rank">21</td>
+          <td class="rank">20</td>
           <td><strong>维也纳酒店(天津大港油田步行街店）</strong><small>92550942551 · <span class="live-status 未直播">未直播</span></small></td>
           <td>天津市<small>维也纳酒店(天津滨海新区大港油田步行街店)</small></td>
           <td>津河省区<small>滨海片区</small></td>
@@ -13398,7 +13337,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="0.0"
             data-account-total-amount="0.0"
             data-account-redeem-amount="0.0">
-          <td class="rank">22</td>
+          <td class="rank">21</td>
           <td><strong>锦江之星酒店(唐山新军屯店)专用号</strong><small>85772181256 · <span class="live-status 未直播">未直播</span></small></td>
           <td>唐山市<small>锦江之星酒店(唐山新军屯店)</small></td>
           <td>津河省区<small></small></td>
@@ -13422,7 +13361,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="0.0"
             data-account-total-amount="2028.6"
             data-account-redeem-amount="338.1">
-          <td class="rank">23</td>
+          <td class="rank">22</td>
           <td><strong>锦江都城(天津大学五大道锦江都城酒店）</strong><small>82701517892 · <span class="live-status 未直播">未直播</span></small></td>
           <td>天津市<small>锦江都城(天津大学总医院五大道店)</small></td>
           <td>津河省区<small>津西北片区</small></td>
@@ -13446,7 +13385,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="0.0"
             data-account-total-amount="0.0"
             data-account-redeem-amount="0.0">
-          <td class="rank">24</td>
+          <td class="rank">23</td>
           <td><strong>维也纳酒店秦皇岛北戴河老虎石店</strong><small>81321691771 · <span class="live-status 未直播">未直播</span></small></td>
           <td>秦皇岛市<small>维也纳酒店(秦皇岛市北戴河店)</small></td>
           <td>津河省区<small>秦皇岛片区</small></td>
@@ -13470,7 +13409,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="0.0"
             data-account-total-amount="239.0"
             data-account-redeem-amount="0.0">
-          <td class="rank">25</td>
+          <td class="rank">24</td>
           <td><strong>维也纳国际酒店（经典版武清大光明店）</strong><small>80499107317 · <span class="live-status 未直播">未直播</span></small></td>
           <td>天津市<small>维也纳国际酒店(经典版天津武清大光明中心店)</small></td>
           <td>津河省区<small></small></td>
@@ -13494,7 +13433,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="0.0"
             data-account-total-amount="0.0"
             data-account-redeem-amount="0.0">
-          <td class="rank">26</td>
+          <td class="rank">25</td>
           <td><strong>维也纳3好酒店（天津北辰柴楼地铁站店）</strong><small>78220480386 · <span class="live-status 未直播">未直播</span></small></td>
           <td>天津市<small>维也纳3好酒店(天津北辰双街柴楼地铁站店)</small></td>
           <td>津河省区<small>津北片区</small></td>
@@ -13518,7 +13457,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="0.0"
             data-account-total-amount="418.1"
             data-account-redeem-amount="0.0">
-          <td class="rank">27</td>
+          <td class="rank">26</td>
           <td><strong>希岸酒店天津奥体中心店</strong><small>67307589621 · <span class="live-status 未直播">未直播</span></small></td>
           <td>天津市<small>希岸酒店(天津奥体中心肿瘤医院地铁站店)</small></td>
           <td>津河省区<small>津南片区</small></td>
@@ -13542,7 +13481,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="0.0"
             data-account-total-amount="0.0"
             data-account-redeem-amount="0.0">
-          <td class="rank">28</td>
+          <td class="rank">27</td>
           <td><strong>麗枫酒店(天津华苑店)专用号</strong><small>58888025455 · <span class="live-status 未直播">未直播</span></small></td>
           <td>天津市<small>麗枫酒店(天津华苑店)</small></td>
           <td>津河省区<small>津西片区</small></td>
@@ -13566,7 +13505,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="0.0"
             data-account-total-amount="895.2"
             data-account-redeem-amount="0.0">
-          <td class="rank">29</td>
+          <td class="rank">28</td>
           <td><strong>凯里亚德酒店（天津空港滨海国际机场店）</strong><small>54916367390 · <span class="live-status 未直播">未直播</span></small></td>
           <td>天津市<small>凯里亚德酒店(天津空港滨海国际机场店)</small></td>
           <td>津河省区<small>津东片区</small></td>
@@ -13590,7 +13529,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="0.0"
             data-account-total-amount="0.0"
             data-account-redeem-amount="0.0">
-          <td class="rank">30</td>
+          <td class="rank">29</td>
           <td><strong>维也纳酒店天津奥体中心店</strong><small>52653817551 · <span class="live-status 未直播">未直播</span></small></td>
           <td>天津市<small>维也纳酒店(天津奥体中心天塔店)</small></td>
           <td>津河省区<small>津西北片区</small></td>
@@ -13614,7 +13553,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="0.0"
             data-account-total-amount="0.0"
             data-account-redeem-amount="0.0">
-          <td class="rank">31</td>
+          <td class="rank">30</td>
           <td><strong>维也纳酒店（天津五大道滨江道步行街店）</strong><small>45228864929 · <span class="live-status 未直播">未直播</span></small></td>
           <td>天津市<small>维也纳国际酒店(天津站滨江道步行街店)</small></td>
           <td>津河省区<small>津东片区</small></td>
@@ -13638,7 +13577,7 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
             data-account-live-hours="0.0"
             data-account-total-amount="4015.0"
             data-account-redeem-amount="1234.0">
-          <td class="rank">32</td>
+          <td class="rank">31</td>
           <td><strong>凯里亚德酒店天津土城地铁站店</strong><small>39266203312 · <span class="live-status 未直播">未直播</span></small></td>
           <td>天津市<small>凯里亚德酒店(天津凯德码头土城地铁站店)</small></td>
           <td>津河省区<small></small></td>
@@ -13683,12 +13622,682 @@ html[data-jj-redo="v1"][data-scheme="a"] #overview .grid-2 {
       </script>
     </section>
 
+    <section class="section" id="employee-live">
+      <div class="section-head"><div><h2>职人自播</h2><p>职人/店员 · 近 7 日 / 昨日 · 数据来源：生意经</p></div></div>
+      <div class="live-view-switch" role="tablist" aria-label="直播时间范围"><button type="button" class="live-view-btn is-active" data-live-view="week" role="tab" aria-selected="true">近 7 天</button><button type="button" class="live-view-btn" data-live-view="day" role="tab" aria-selected="false">昨日</button></div>
+      <style>
+      .live-view-switch{display:inline-flex;gap:2px;padding:3px;margin:10px 0 4px;border-radius:999px;background:rgba(60,46,30,.06)}
+      .live-view-btn{border:0;background:none;padding:7px 15px;border-radius:999px;font-size:12px;line-height:1.2;color:var(--muted);cursor:pointer}
+      .live-view-btn.is-active{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(60,46,30,.12)}
+      .live-day-table td,.live-day-table th{white-space:nowrap}
+      .live-missing{color:var(--muted);font-size:11.5px}
+      </style>
+      <div data-live-panel="week">
+      <div class="kpis" id="store-live-coverage"><article class="kpi" data-live-metric="total"><span class="kpi-label">总门店</span><b class="kpi-value">315<small style="font-size:14px">家</small></b><div class="kpi-foot">当前组织名单 · POI 去重</div></article><article class="kpi" data-live-metric="live"><span class="kpi-label">已开播门店</span><b class="kpi-value">13<small style="font-size:14px">家</small></b><div class="kpi-foot">周期内至少开播一次</div></article><article class="kpi" data-live-metric="not-live"><span class="kpi-label">未开播门店</span><b class="kpi-value">302<small style="font-size:14px">家</small></b><div class="kpi-foot">未匹配到本期开播记录</div></article><article class="kpi" data-live-metric="rate"><span class="kpi-label">门店开播率</span><b class="kpi-value">4.1%<small style="font-size:14px"></small></b><div class="kpi-foot">已开播门店 ÷ 总门店</div></article></div><p style="font-size:12px;color:var(--muted);line-height:1.7">统计周期：2026-12-07 至 2026-12-13。职人/店员直播场次或直播时长大于 0 计为开播，按门店 POI 去重；账号所属门店名称仅接受唯一 POI 匹配。未开播表示未匹配到本期开播记录，未匹配账号可能影响统计结果。</p><article class="panel" style="margin:16px 0"><div class="panel-head"><div><h2>各片区门店开播率与自播业绩</h2><p>近 7 日 · 与当前省区、片区选择一致</p></div></div><div style="overflow-x:auto"><table id="store-live-area-summary"><thead><tr><th><button class="sort-trigger employee-live-area-sort-trigger" type="button" data-sort-key="area" onclick="sortRankedTable('employee-live-area-body','employee-live-area-sort-trigger','area','area')" title="按片区升序或降序">片区 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger employee-live-area-sort-trigger" type="button" data-sort-key="leader" onclick="sortRankedTable('employee-live-area-body','employee-live-area-sort-trigger','leader','leader')" title="按片区总姓名升序或降序">片区总姓名 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger employee-live-area-sort-trigger" type="button" data-sort-key="total-stores" onclick="sortRankedTable('employee-live-area-body','employee-live-area-sort-trigger','total-stores','')" title="按总门店升序或降序">总门店 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger employee-live-area-sort-trigger" type="button" data-sort-key="live-stores" onclick="sortRankedTable('employee-live-area-body','employee-live-area-sort-trigger','live-stores','')" title="按已开播升序或降序">已开播 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger employee-live-area-sort-trigger" type="button" data-sort-key="not-live-stores" onclick="sortRankedTable('employee-live-area-body','employee-live-area-sort-trigger','not-live-stores','')" title="按未开播*升序或降序">未开播* <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger employee-live-area-sort-trigger" type="button" data-sort-key="live-rate" onclick="sortRankedTable('employee-live-area-body','employee-live-area-sort-trigger','live-rate','')" title="按开播率升序或降序">开播率 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger employee-live-area-sort-trigger" type="button" data-sort-key="live-payment" onclick="sortRankedTable('employee-live-area-body','employee-live-area-sort-trigger','live-payment','')" title="按直播支付额升序或降序">直播支付额 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger employee-live-area-sort-trigger" type="button" data-sort-key="live-hours" onclick="sortRankedTable('employee-live-area-body','employee-live-area-sort-trigger','live-hours','')" title="按直播时长升序或降序">直播时长 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger employee-live-area-sort-trigger" type="button" data-sort-key="live-sessions" onclick="sortRankedTable('employee-live-area-body','employee-live-area-sort-trigger','live-sessions','')" title="按直播场次升序或降序">直播场次 <span class="sort-indicator">↕</span></button></th><th><button class="sort-trigger employee-live-area-sort-trigger" type="button" data-sort-key="live-accounts" onclick="sortRankedTable('employee-live-area-body','employee-live-area-sort-trigger','live-accounts','')" title="按开播账号数升序或降序">开播账号数 <span class="sort-indicator">↕</span></button></th></tr></thead><tbody id="employee-live-area-body"><tr data-area="未匹配片区" data-leader="" data-total-stores="13.0" data-live-stores="0.0" data-not-live-stores="13.0" data-live-rate="0.0" data-live-payment="0.0" data-live-hours="0.0" data-live-sessions="0.0" data-live-accounts="0.0"><td>未匹配片区</td><td>—</td><td>13</td><td>0</td><td>13</td><td>0.0%</td><td>0</td><td>0.0h</td><td>0</td><td>0</td></tr><tr data-area="唐山北片区" data-leader="" data-total-stores="27.0" data-live-stores="0.0" data-not-live-stores="27.0" data-live-rate="0.0" data-live-payment="0.0" data-live-hours="0.0" data-live-sessions="0.0" data-live-accounts="0.0"><td>唐山北片区</td><td>—</td><td>27</td><td>0</td><td>27</td><td>0.0%</td><td>0</td><td>0.0h</td><td>0</td><td>0</td></tr><tr data-area="唐山南片区" data-leader="" data-total-stores="25.0" data-live-stores="0.0" data-not-live-stores="25.0" data-live-rate="0.0" data-live-payment="0.0" data-live-hours="0.0" data-live-sessions="0.0" data-live-accounts="0.0"><td>唐山南片区</td><td>—</td><td>25</td><td>0</td><td>25</td><td>0.0%</td><td>0</td><td>0.0h</td><td>0</td><td>0</td></tr><tr data-area="廊坊片区" data-leader="" data-total-stores="34.0" data-live-stores="1.0" data-not-live-stores="33.0" data-live-rate="0.029411764705882353" data-live-payment="0.0" data-live-hours="0.7686111111111111" data-live-sessions="1.0" data-live-accounts="1.0"><td>廊坊片区</td><td>—</td><td>34</td><td>1</td><td>33</td><td>2.9%</td><td>0</td><td>0.8h</td><td>1</td><td>1</td></tr><tr data-area="津东片区" data-leader="" data-total-stores="31.0" data-live-stores="1.0" data-not-live-stores="30.0" data-live-rate="0.03225806451612903" data-live-payment="9196.6" data-live-hours="11.32" data-live-sessions="6.0" data-live-accounts="1.0"><td>津东片区</td><td>—</td><td>31</td><td>1</td><td>30</td><td>3.2%</td><td>9,197</td><td>11.3h</td><td>6</td><td>1</td></tr><tr data-area="津北片区" data-leader="" data-total-stores="22.0" data-live-stores="1.0" data-not-live-stores="21.0" data-live-rate="0.045454545454545456" data-live-payment="3837.0" data-live-hours="10.261111111111111" data-live-sessions="9.0" data-live-accounts="1.0"><td>津北片区</td><td>—</td><td>22</td><td>1</td><td>21</td><td>4.5%</td><td>3,837</td><td>10.3h</td><td>9</td><td>1</td></tr><tr data-area="津南片区" data-leader="" data-total-stores="31.0" data-live-stores="3.0" data-not-live-stores="28.0" data-live-rate="0.0967741935483871" data-live-payment="209.0" data-live-hours="2.4194444444444443" data-live-sessions="6.0" data-live-accounts="4.0"><td>津南片区</td><td>—</td><td>31</td><td>3</td><td>28</td><td>9.7%</td><td>209</td><td>2.4h</td><td>6</td><td>4</td></tr><tr data-area="津西北片区" data-leader="" data-total-stores="26.0" data-live-stores="2.0" data-not-live-stores="24.0" data-live-rate="0.07692307692307693" data-live-payment="716.0" data-live-hours="18.626111111111108" data-live-sessions="7.0" data-live-accounts="2.0"><td>津西北片区</td><td>—</td><td>26</td><td>2</td><td>24</td><td>7.7%</td><td>716</td><td>18.6h</td><td>7</td><td>2</td></tr><tr data-area="津西片区" data-leader="" data-total-stores="37.0" data-live-stores="2.0" data-not-live-stores="35.0" data-live-rate="0.05405405405405406" data-live-payment="219.0" data-live-hours="1.2991666666666668" data-live-sessions="2.0" data-live-accounts="2.0"><td>津西片区</td><td>—</td><td>37</td><td>2</td><td>35</td><td>5.4%</td><td>219</td><td>1.3h</td><td>2</td><td>2</td></tr><tr data-area="滨海片区" data-leader="" data-total-stores="33.0" data-live-stores="0.0" data-not-live-stores="33.0" data-live-rate="0.0" data-live-payment="0.0" data-live-hours="0.0" data-live-sessions="0.0" data-live-accounts="0.0"><td>滨海片区</td><td>—</td><td>33</td><td>0</td><td>33</td><td>0.0%</td><td>0</td><td>0.0h</td><td>0</td><td>0</td></tr><tr data-area="秦皇岛片区" data-leader="" data-total-stores="36.0" data-live-stores="3.0" data-not-live-stores="33.0" data-live-rate="0.08333333333333333" data-live-payment="1383.0" data-live-hours="25.664166666666667" data-live-sessions="23.0" data-live-accounts="4.0"><td>秦皇岛片区</td><td>—</td><td>36</td><td>3</td><td>33</td><td>8.3%</td><td>1,383</td><td>25.7h</td><td>23</td><td>4</td></tr></tbody></table></div></article>
+      <div class="kpis">
+        <article class="kpi"><span class="kpi-label">直播成交金额</span><b class="kpi-value">1.56万</b><div class="kpi-foot"><span class="positive">+100.7%</span><span>较前 7 日 7,752</span></div></article>
+        <article class="kpi"><span class="kpi-label">直播场次</span><b class="kpi-value">54<small style="font-size:14px">场</small></b><div class="kpi-foot"><span class="positive">+63.6%</span><span>较前 7 日 33场</span></div></article>
+        <article class="kpi"><span class="kpi-label">直播时长</span><b class="kpi-value">70.4h</b><div class="kpi-foot"><span class="positive">+276.3%</span><span>较前 7 日 18.7h</span></div></article>
+        <article class="kpi"><span class="kpi-label">开播账号</span><b class="kpi-value">15<small style="font-size:14px">个</small></b><div class="kpi-foot"><span class="positive">+6个</span><span>较前 7 日</span></div></article>
+      </div>
+      <article class="panel" style="margin-top:16px">
+        <div class="panel-head trend-panel-head"><div class="trend-heading"><h2>直播成交与时长每日趋势</h2><span class="trend-range">12-07–12-13</span></div></div>
+        <div class="chart-scroll employee-trend-scroll">
+      <div class="employee-trend-canvas">
+        <svg class="chart-svg employee-amount-chart" viewBox="0 0 760 245"
+             role="img" aria-label="职人/店员直播成交金额每日趋势，单位万元">
+          <line x1="54" y1="34.0" x2="736" y2="34.0" stroke="#ECEEF3" stroke-width="1"/><line x1="54" y1="122.5" x2="736" y2="122.5" stroke="#ECEEF3" stroke-width="1"/><line x1="54" y1="211.0" x2="736" y2="211.0" stroke="#ECEEF3" stroke-width="1"/><text x="44" y="38.0" text-anchor="end" class="axis-label">0.3</text><text x="44" y="126.5" text-anchor="end" class="axis-label">0.2</text><text x="44" y="215.0" text-anchor="end" class="axis-label">0.0</text>
+          <path d="M54.0 113.4 L167.7 35.0 L281.3 78.5 L395.0 159.6 L508.7 108.1 L622.3 143.6 L736.0 34.0" fill="none" stroke="#8B6DFF"
+                stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle class="employee-live-point" cx="54.0" cy="113.4" r="5" fill="#8B6DFF"/><text class="employee-live-point-label" x="58.0" y="101.4" text-anchor="start" fill="#8B6DFF">0.2万</text><circle class="employee-live-point" cx="167.7" cy="35.0" r="5" fill="#8B6DFF"/><text class="employee-live-point-label" x="167.7" y="23.0" text-anchor="middle" fill="#8B6DFF">0.3万</text><circle class="employee-live-point" cx="281.3" cy="78.5" r="5" fill="#8B6DFF"/><text class="employee-live-point-label" x="281.3" y="66.5" text-anchor="middle" fill="#8B6DFF">0.3万</text><circle class="employee-live-point" cx="395.0" cy="159.6" r="5" fill="#8B6DFF"/><text class="employee-live-point-label" x="395.0" y="147.6" text-anchor="middle" fill="#8B6DFF">0.1万</text><circle class="employee-live-point" cx="508.7" cy="108.1" r="5" fill="#8B6DFF"/><text class="employee-live-point-label" x="508.7" y="96.1" text-anchor="middle" fill="#8B6DFF">0.2万</text><circle class="employee-live-point" cx="622.3" cy="143.6" r="5" fill="#8B6DFF"/><text class="employee-live-point-label" x="622.3" y="131.6" text-anchor="middle" fill="#8B6DFF">0.1万</text><circle class="employee-live-point" cx="736.0" cy="34.0" r="5" fill="#8B6DFF"/><text class="employee-live-point-label" x="732.0" y="22.0" text-anchor="end" fill="#8B6DFF">0.3万</text>
+        </svg>
+        <div class="employee-subchart-title">每日直播时长 <span>单位：小时</span></div>
+        <svg class="chart-svg employee-duration-chart" viewBox="0 0 760 155"
+             role="img" aria-label="职人/店员每日直播时长，单位小时">
+          <line x1="54" y1="28.0" x2="736" y2="28.0" stroke="#ECEEF3" stroke-width="1"/><line x1="54" y1="121.0" x2="736" y2="121.0" stroke="#ECEEF3" stroke-width="1"/><rect class="employee-duration-bar" x="31.6" y="36.5" width="44.8" height="84.5" rx="4" fill="#00A7A0" fill-opacity=".82"/><text class="employee-duration-label" x="54.0" y="29.5" text-anchor="middle" fill="#00A7A0">12.1h</text><rect class="employee-duration-bar" x="145.3" y="47.6" width="44.8" height="73.4" rx="4" fill="#00A7A0" fill-opacity=".82"/><text class="employee-duration-label" x="167.7" y="40.6" text-anchor="middle" fill="#00A7A0">10.6h</text><rect class="employee-duration-bar" x="258.9" y="69.7" width="44.8" height="51.3" rx="4" fill="#00A7A0" fill-opacity=".82"/><text class="employee-duration-label" x="281.3" y="62.7" text-anchor="middle" fill="#00A7A0">7.4h</text><rect class="employee-duration-bar" x="372.6" y="75.0" width="44.8" height="46.0" rx="4" fill="#00A7A0" fill-opacity=".82"/><text class="employee-duration-label" x="395.0" y="68.0" text-anchor="middle" fill="#00A7A0">6.6h</text><rect class="employee-duration-bar" x="486.3" y="46.2" width="44.8" height="74.8" rx="4" fill="#00A7A0" fill-opacity=".82"/><text class="employee-duration-label" x="508.7" y="39.2" text-anchor="middle" fill="#00A7A0">10.7h</text><rect class="employee-duration-bar" x="599.9" y="28.0" width="44.8" height="93.0" rx="4" fill="#00A7A0" fill-opacity=".82"/><text class="employee-duration-label" x="622.3" y="21.0" text-anchor="middle" fill="#00A7A0">13.4h</text><rect class="employee-duration-bar" x="713.6" y="54.4" width="44.8" height="66.6" rx="4" fill="#00A7A0" fill-opacity=".82"/><text class="employee-duration-label" x="736.0" y="47.4" text-anchor="middle" fill="#00A7A0">9.6h</text><text x="54.0" y="145" text-anchor="middle" class="axis-label">12-07</text><text x="167.7" y="145" text-anchor="middle" class="axis-label">12-08</text><text x="281.3" y="145" text-anchor="middle" class="axis-label">12-09</text><text x="395.0" y="145" text-anchor="middle" class="axis-label">12-10</text><text x="508.7" y="145" text-anchor="middle" class="axis-label">12-11</text><text x="622.3" y="145" text-anchor="middle" class="axis-label">12-12</text><text x="736.0" y="145" text-anchor="middle" class="axis-label">12-13</text>
+        </svg>
+      </div>
+    </div>
+      </article>
+      <div class="grid-2 equal">
+        <article class="panel"><div class="panel-head"><div><h2>城市自播排名</h2><p>固定区域城市全集 · 可筛选零开播城市并点击业务列排序</p></div></div>
+      <div class="filter-bar employee-filter-bar">
+        <input id="employee-city-search" type="search" placeholder="搜索城市"
+               aria-label="搜索城市">
+        <select id="employee-city-status-filter" aria-label="按开播状态筛选城市">
+          <option value="">全部状态</option>
+          <option value="有开播">有开播</option>
+          <option value="零开播">零开播</option>
+        </select>
+        <span id="employee-city-result-count" class="filter-count"></span>
+      </div>
+      <div class="table-scroll">
+        <table class="employee-table">
+          <thead><tr>
+            <th>#</th>
+            <th><button class="sort-trigger employee-city-sort-trigger" type="button" data-sort-key="city-name" onclick="sortEmployeeCityTable('city-name')" title="按城市排序">城市 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger employee-city-sort-trigger" type="button" data-sort-key="city-live-amount" onclick="sortEmployeeCityTable('city-live-amount')" title="按直播成交金额排序">直播成交金额 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger employee-city-sort-trigger" type="button" data-sort-key="city-live-sessions" onclick="sortEmployeeCityTable('city-live-sessions')" title="按直播场次排序">直播场次 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger employee-city-sort-trigger" type="button" data-sort-key="city-live-hours" onclick="sortEmployeeCityTable('city-live-hours')" title="按直播时长排序">直播时长 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger employee-city-sort-trigger" type="button" data-sort-key="city-account-count" onclick="sortEmployeeCityTable('city-account-count')" title="按账号数排序">账号数 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger employee-city-sort-trigger" type="button" data-sort-key="city-live-account-count" onclick="sortEmployeeCityTable('city-live-account-count')" title="按开播账号排序">开播账号 <span class="sort-indicator">↕</span></button></th>
+          </tr></thead>
+          <tbody id="employee-city-body">
+        <tr data-city-name="天津市"
+            data-city-status="有开播"
+            data-city-live-amount="14177.6"
+            data-city-live-sessions="30.0"
+            data-city-live-hours="43.92583333333334"
+            data-city-account-count="14.0"
+            data-city-live-account-count="10.0">
+          <td class="rank">01</td>
+          <td><strong>天津市</strong><small><span class="live-status 有开播">有开播</span></small></td>
+          <td class="num">1.42万</td>
+          <td class="num">30</td>
+          <td class="num">43.9h</td>
+          <td class="num">14</td>
+          <td class="num">10</td>
+        </tr>
 
+        <tr data-city-name="秦皇岛市"
+            data-city-status="有开播"
+            data-city-live-amount="1383.0"
+            data-city-live-sessions="23.0"
+            data-city-live-hours="25.664166666666667"
+            data-city-account-count="4.0"
+            data-city-live-account-count="4.0">
+          <td class="rank">02</td>
+          <td><strong>秦皇岛市</strong><small><span class="live-status 有开播">有开播</span></small></td>
+          <td class="num">1,383</td>
+          <td class="num">23</td>
+          <td class="num">25.7h</td>
+          <td class="num">4</td>
+          <td class="num">4</td>
+        </tr>
+
+        <tr data-city-name="廊坊市"
+            data-city-status="有开播"
+            data-city-live-amount="0.0"
+            data-city-live-sessions="1.0"
+            data-city-live-hours="0.7686111111111111"
+            data-city-account-count="1.0"
+            data-city-live-account-count="1.0">
+          <td class="rank">03</td>
+          <td><strong>廊坊市</strong><small><span class="live-status 有开播">有开播</span></small></td>
+          <td class="num">0</td>
+          <td class="num">1</td>
+          <td class="num">0.8h</td>
+          <td class="num">1</td>
+          <td class="num">1</td>
+        </tr>
+
+        <tr data-city-name="唐山市"
+            data-city-status="零开播"
+            data-city-live-amount="0.0"
+            data-city-live-sessions="0.0"
+            data-city-live-hours="0.0"
+            data-city-account-count="1.0"
+            data-city-live-account-count="0.0">
+          <td class="rank">04</td>
+          <td><strong>唐山市</strong><small><span class="live-status 零开播">零开播</span></small></td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td class="num">0.0h</td>
+          <td class="num">1</td>
+          <td class="num">0</td>
+        </tr>
+        </tbody>
+        </table>
+      </div>
+    </article>
+        <article class="panel"><div class="panel-head"><div><h2>账号明细</h2><p>14 日出现账号全集 · 金额、场次与时长统计近7日 · “未直播”为近7日直播场次等于0</p></div></div>
+        <p class="wb-account-scope">金额单位：元。账号核销金额包含直播、视频等归因来源，不等于直播核销或门店全渠道核销。搜索、其他账号带来的核销，若未归因到该账号，不计入此列；核销发生在近7日，不要求成交也发生在近7日。</p>
+
+      <div class="filter-bar employee-filter-bar">
+        <input id="employee-account-search" type="search"
+               placeholder="搜索账号、ID 或门店" aria-label="搜索账号、ID 或门店">
+        <select id="employee-account-city-filter" aria-label="按城市筛选账号">
+          <option value="">全部城市</option><option value="唐山市">唐山市</option><option value="天津市">天津市</option><option value="廊坊市">廊坊市</option><option value="秦皇岛市">秦皇岛市</option>
+        </select>
+        <select id="employee-account-status-filter" aria-label="按直播状态筛选账号">
+          <option value="">全部状态</option>
+          <option value="有直播">有直播</option>
+          <option value="未直播">未直播</option>
+        </select>
+        <span id="employee-account-result-count" class="filter-count"></span>
+      </div>
+      <div class="table-scroll">
+        <table class="employee-table">
+          <thead><tr>
+            <th>#</th>
+            <th><button class="sort-trigger employee-account-sort-trigger" type="button" data-sort-key="account-name" onclick="sortEmployeeAccountTable('account-name')" title="按抖音号排序">抖音号 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger employee-account-sort-trigger" type="button" data-sort-key="account-location" onclick="sortEmployeeAccountTable('account-location')" title="按城市 / 门店排序">城市 / 门店 <span class="sort-indicator">↕</span></button></th>
+            <th>一级省区 / 二级片区</th>
+            <th><button class="sort-trigger employee-account-sort-trigger" type="button" data-sort-key="account-live-amount" onclick="sortEmployeeAccountTable('account-live-amount')" title="按直播成交金额排序">直播成交金额 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger employee-account-sort-trigger" type="button" data-sort-key="account-live-sessions" onclick="sortEmployeeAccountTable('account-live-sessions')" title="按直播场次排序">直播场次 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger employee-account-sort-trigger" type="button" data-sort-key="account-live-hours" onclick="sortEmployeeAccountTable('account-live-hours')" title="按直播时长排序">直播时长 <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger employee-account-sort-trigger" type="button" data-sort-key="account-total-amount" onclick="sortEmployeeAccountTable('account-total-amount')" title="按账号成交金额（近7日）排序">账号成交金额（近7日） <span class="sort-indicator">↕</span></button></th>
+            <th><button class="sort-trigger employee-account-sort-trigger" type="button" data-sort-key="account-redeem-amount" onclick="sortEmployeeAccountTable('account-redeem-amount')" title="按账号核销金额（近7日）排序">账号核销金额（近7日） <span class="sort-indicator">↕</span></button></th>
+          </tr></thead>
+          <tbody id="employee-account-body">
+        <tr data-account-name="维也纳国际酒店(天津站滨江道步行街店)"
+            data-account-id="40283734212"
+            data-account-city="天津市"
+            data-account-store="维也纳国际酒店(天津站滨江道步行街店)"
+            data-account-location="天津市 维也纳国际酒店(天津站滨江道步行街店)"
+            data-account-province="津河省区"
+            data-account-area="津东片区"
+            data-account-status="有直播"
+            data-account-live-amount="9196.6"
+            data-account-live-sessions="6.0"
+            data-account-live-hours="11.32"
+            data-account-total-amount="9196.6"
+            data-account-redeem-amount="299.0">
+          <td class="rank">01</td>
+          <td><strong>维也纳国际酒店(天津站滨江道步行街店)</strong><small>40283734212 · <span class="live-status 有直播">有直播</span></small></td>
+          <td>天津市<small>维也纳国际酒店(天津站滨江道步行街店)</small></td>
+          <td>津河省区<small>津东片区</small></td>
+          <td class="num">9,196.60</td>
+          <td class="num">6</td>
+          <td class="num">11.3h</td>
+          <td class="num">9,196.60</td>
+          <td class="num">299.00</td>
+        </tr>
+
+        <tr data-account-name="喆啡酒店（天津火车站天津之眼店）丽丽"
+            data-account-id="29609707784"
+            data-account-city="天津市"
+            data-account-store="喆啡酒店(天津火车站天津之眼店)"
+            data-account-location="天津市 喆啡酒店(天津火车站天津之眼店)"
+            data-account-province="津河省区"
+            data-account-area="津北片区"
+            data-account-status="有直播"
+            data-account-live-amount="3837.0"
+            data-account-live-sessions="9.0"
+            data-account-live-hours="10.261111111111111"
+            data-account-total-amount="3837.0"
+            data-account-redeem-amount="1272.0">
+          <td class="rank">02</td>
+          <td><strong>喆啡酒店（天津火车站天津之眼店）丽丽</strong><small>29609707784 · <span class="live-status 有直播">有直播</span></small></td>
+          <td>天津市<small>喆啡酒店(天津火车站天津之眼店)</small></td>
+          <td>津河省区<small>津北片区</small></td>
+          <td class="num">3,837.00</td>
+          <td class="num">9</td>
+          <td class="num">10.3h</td>
+          <td class="num">3,837.00</td>
+          <td class="num">1,272.00</td>
+        </tr>
+
+        <tr data-account-name="小前台非繁城品"
+            data-account-id="73976667561"
+            data-account-city="秦皇岛市"
+            data-account-store="非繁城品酒店(北戴河老虎石店)"
+            data-account-location="秦皇岛市 非繁城品酒店(北戴河老虎石店)"
+            data-account-province="津河省区"
+            data-account-area="秦皇岛片区"
+            data-account-status="有直播"
+            data-account-live-amount="1304.0"
+            data-account-live-sessions="15.0"
+            data-account-live-hours="20.525833333333335"
+            data-account-total-amount="1304.0"
+            data-account-redeem-amount="0.0">
+          <td class="rank">03</td>
+          <td><strong>小前台非繁城品</strong><small>73976667561 · <span class="live-status 有直播">有直播</span></small></td>
+          <td>秦皇岛市<small>非繁城品酒店(北戴河老虎石店)</small></td>
+          <td>津河省区<small>秦皇岛片区</small></td>
+          <td class="num">1,304.00</td>
+          <td class="num">15</td>
+          <td class="num">20.5h</td>
+          <td class="num">1,304.00</td>
+          <td class="num">0.00</td>
+        </tr>
+
+        <tr data-account-name="昊翾-维也纳"
+            data-account-id="79260189137"
+            data-account-city="天津市"
+            data-account-store="维也纳酒店(天津奥体中心天塔店)"
+            data-account-location="天津市 维也纳酒店(天津奥体中心天塔店)"
+            data-account-province="津河省区"
+            data-account-area="津西北片区"
+            data-account-status="有直播"
+            data-account-live-amount="716.0"
+            data-account-live-sessions="5.0"
+            data-account-live-hours="18.009444444444444"
+            data-account-total-amount="716.0"
+            data-account-redeem-amount="0.0">
+          <td class="rank">04</td>
+          <td><strong>昊翾-维也纳</strong><small>79260189137 · <span class="live-status 有直播">有直播</span></small></td>
+          <td>天津市<small>维也纳酒店(天津奥体中心天塔店)</small></td>
+          <td>津河省区<small>津西北片区</small></td>
+          <td class="num">716.00</td>
+          <td class="num">5</td>
+          <td class="num">18.0h</td>
+          <td class="num">716.00</td>
+          <td class="num">0.00</td>
+        </tr>
+
+        <tr data-account-name="丽怡小美"
+            data-account-id="97548002004"
+            data-account-city="天津市"
+            data-account-store="丽怡酒店(天津静海团泊大学城店)"
+            data-account-location="天津市 丽怡酒店(天津静海团泊大学城店)"
+            data-account-province="津河省区"
+            data-account-area="津西片区"
+            data-account-status="有直播"
+            data-account-live-amount="219.0"
+            data-account-live-sessions="1.0"
+            data-account-live-hours="0.40361111111111114"
+            data-account-total-amount="219.0"
+            data-account-redeem-amount="0.0">
+          <td class="rank">05</td>
+          <td><strong>丽怡小美</strong><small>97548002004 · <span class="live-status 有直播">有直播</span></small></td>
+          <td>天津市<small>丽怡酒店(天津静海团泊大学城店)</small></td>
+          <td>津河省区<small>津西片区</small></td>
+          <td class="num">219.00</td>
+          <td class="num">1</td>
+          <td class="num">0.4h</td>
+          <td class="num">219.00</td>
+          <td class="num">0.00</td>
+        </tr>
+
+        <tr data-account-name="小麗麗枫酒店(天津站五大道景区店)"
+            data-account-id="45200834222"
+            data-account-city="天津市"
+            data-account-store="麗枫酒店(天津站五大道景区店)"
+            data-account-location="天津市 麗枫酒店(天津站五大道景区店)"
+            data-account-province="津河省区"
+            data-account-area="津南片区"
+            data-account-status="有直播"
+            data-account-live-amount="209.0"
+            data-account-live-sessions="2.0"
+            data-account-live-hours="1.166111111111111"
+            data-account-total-amount="209.0"
+            data-account-redeem-amount="0.0">
+          <td class="rank">06</td>
+          <td><strong>小麗麗枫酒店(天津站五大道景区店)</strong><small>45200834222 · <span class="live-status 有直播">有直播</span></small></td>
+          <td>天津市<small>麗枫酒店(天津站五大道景区店)</small></td>
+          <td>津河省区<small>津南片区</small></td>
+          <td class="num">209.00</td>
+          <td class="num">2</td>
+          <td class="num">1.2h</td>
+          <td class="num">209.00</td>
+          <td class="num">0.00</td>
+        </tr>
+
+        <tr data-account-name="小宇·非繁城品"
+            data-account-id="37942553575"
+            data-account-city="秦皇岛市"
+            data-account-store="非繁城品酒店(北戴河老虎石店)"
+            data-account-location="秦皇岛市 非繁城品酒店(北戴河老虎石店)"
+            data-account-province="津河省区"
+            data-account-area="秦皇岛片区"
+            data-account-status="有直播"
+            data-account-live-amount="79.0"
+            data-account-live-sessions="1.0"
+            data-account-live-hours="0.06027777777777778"
+            data-account-total-amount="79.0"
+            data-account-redeem-amount="0.0">
+          <td class="rank">07</td>
+          <td><strong>小宇·非繁城品</strong><small>37942553575 · <span class="live-status 有直播">有直播</span></small></td>
+          <td>秦皇岛市<small>非繁城品酒店(北戴河老虎石店)</small></td>
+          <td>津河省区<small>秦皇岛片区</small></td>
+          <td class="num">79.00</td>
+          <td class="num">1</td>
+          <td class="num">0.1h</td>
+          <td class="num">79.00</td>
+          <td class="num">0.00</td>
+        </tr>
+
+        <tr data-account-name="喆啡小喆"
+            data-account-id="45625581911"
+            data-account-city="秦皇岛市"
+            data-account-store="喆啡酒店(秦皇岛火车站万达广场店)"
+            data-account-location="秦皇岛市 喆啡酒店(秦皇岛火车站万达广场店)"
+            data-account-province="津河省区"
+            data-account-area="秦皇岛片区"
+            data-account-status="有直播"
+            data-account-live-amount="0.0"
+            data-account-live-sessions="6.0"
+            data-account-live-hours="3.331666666666667"
+            data-account-total-amount="139.0"
+            data-account-redeem-amount="0.0">
+          <td class="rank">08</td>
+          <td><strong>喆啡小喆</strong><small>45625581911 · <span class="live-status 有直播">有直播</span></small></td>
+          <td>秦皇岛市<small>喆啡酒店(秦皇岛火车站万达广场店)</small></td>
+          <td>津河省区<small>秦皇岛片区</small></td>
+          <td class="num">0.00</td>
+          <td class="num">6</td>
+          <td class="num">3.3h</td>
+          <td class="num">139.00</td>
+          <td class="num">0.00</td>
+        </tr>
+
+        <tr data-account-name="米粒妈妈"
+            data-account-id="guixia36000"
+            data-account-city="天津市"
+            data-account-store="锦江都城(天津大学总医院五大道店)"
+            data-account-location="天津市 锦江都城(天津大学总医院五大道店)"
+            data-account-province="津河省区"
+            data-account-area="津西北片区"
+            data-account-status="有直播"
+            data-account-live-amount="0.0"
+            data-account-live-sessions="2.0"
+            data-account-live-hours="0.6166666666666667"
+            data-account-total-amount="0.0"
+            data-account-redeem-amount="0.0">
+          <td class="rank">09</td>
+          <td><strong>米粒妈妈</strong><small>guixia36000 · <span class="live-status 有直播">有直播</span></small></td>
+          <td>天津市<small>锦江都城(天津大学总医院五大道店)</small></td>
+          <td>津河省区<small>津西北片区</small></td>
+          <td class="num">0.00</td>
+          <td class="num">2</td>
+          <td class="num">0.6h</td>
+          <td class="num">0.00</td>
+          <td class="num">0.00</td>
+        </tr>
+
+        <tr data-account-name="冰冰麗枫酒店(天津站五大道景区店)"
+            data-account-id="25251496403"
+            data-account-city="天津市"
+            data-account-store="麗枫酒店(天津站五大道景区店)"
+            data-account-location="天津市 麗枫酒店(天津站五大道景区店)"
+            data-account-province="津河省区"
+            data-account-area="津南片区"
+            data-account-status="有直播"
+            data-account-live-amount="0.0"
+            data-account-live-sessions="2.0"
+            data-account-live-hours="0.0"
+            data-account-total-amount="0.0"
+            data-account-redeem-amount="0.0">
+          <td class="rank">10</td>
+          <td><strong>冰冰麗枫酒店(天津站五大道景区店)</strong><small>25251496403 · <span class="live-status 有直播">有直播</span></small></td>
+          <td>天津市<small>麗枫酒店(天津站五大道景区店)</small></td>
+          <td>津河省区<small>津南片区</small></td>
+          <td class="num">0.00</td>
+          <td class="num">2</td>
+          <td class="num">0.0h</td>
+          <td class="num">0.00</td>
+          <td class="num">0.00</td>
+        </tr>
+
+        <tr data-account-name="张良L记"
+            data-account-id="liangji_L1111111"
+            data-account-city="秦皇岛市"
+            data-account-store="维也纳酒店(秦皇岛市北戴河店)"
+            data-account-location="秦皇岛市 维也纳酒店(秦皇岛市北戴河店)"
+            data-account-province="津河省区"
+            data-account-area="秦皇岛片区"
+            data-account-status="有直播"
+            data-account-live-amount="0.0"
+            data-account-live-sessions="1.0"
+            data-account-live-hours="1.746388888888889"
+            data-account-total-amount="0.0"
+            data-account-redeem-amount="0.0">
+          <td class="rank">11</td>
+          <td><strong>张良L记</strong><small>liangji_L1111111 · <span class="live-status 有直播">有直播</span></small></td>
+          <td>秦皇岛市<small>维也纳酒店(秦皇岛市北戴河店)</small></td>
+          <td>津河省区<small>秦皇岛片区</small></td>
+          <td class="num">0.00</td>
+          <td class="num">1</td>
+          <td class="num">1.7h</td>
+          <td class="num">0.00</td>
+          <td class="num">0.00</td>
+        </tr>
+
+        <tr data-account-name="白屿麗枫酒店(天津小白楼地铁站店)"
+            data-account-id="LFJD0001"
+            data-account-city="天津市"
+            data-account-store="麗枫酒店(天津小白楼地铁站店)"
+            data-account-location="天津市 麗枫酒店(天津小白楼地铁站店)"
+            data-account-province="津河省区"
+            data-account-area="津南片区"
+            data-account-status="有直播"
+            data-account-live-amount="0.0"
+            data-account-live-sessions="1.0"
+            data-account-live-hours="0.15166666666666667"
+            data-account-total-amount="0.0"
+            data-account-redeem-amount="0.0">
+          <td class="rank">12</td>
+          <td><strong>白屿麗枫酒店(天津小白楼地铁站店)</strong><small>LFJD0001 · <span class="live-status 有直播">有直播</span></small></td>
+          <td>天津市<small>麗枫酒店(天津小白楼地铁站店)</small></td>
+          <td>津河省区<small>津南片区</small></td>
+          <td class="num">0.00</td>
+          <td class="num">1</td>
+          <td class="num">0.2h</td>
+          <td class="num">0.00</td>
+          <td class="num">0.00</td>
+        </tr>
+
+        <tr data-account-name="酒店小助手·丽怡酒店"
+            data-account-id="60960911501"
+            data-account-city="天津市"
+            data-account-store="丽怡酒店(天津文化中心医大二院地铁站店)"
+            data-account-location="天津市 丽怡酒店(天津文化中心医大二院地铁站店)"
+            data-account-province="津河省区"
+            data-account-area="津南片区"
+            data-account-status="有直播"
+            data-account-live-amount="0.0"
+            data-account-live-sessions="1.0"
+            data-account-live-hours="1.1016666666666668"
+            data-account-total-amount="0.0"
+            data-account-redeem-amount="0.0">
+          <td class="rank">13</td>
+          <td><strong>酒店小助手·丽怡酒店</strong><small>60960911501 · <span class="live-status 有直播">有直播</span></small></td>
+          <td>天津市<small>丽怡酒店(天津文化中心医大二院地铁站店)</small></td>
+          <td>津河省区<small>津南片区</small></td>
+          <td class="num">0.00</td>
+          <td class="num">1</td>
+          <td class="num">1.1h</td>
+          <td class="num">0.00</td>
+          <td class="num">0.00</td>
+        </tr>
+
+        <tr data-account-name="喆小啡（喆啡酒店天津奥体中心华苑店）"
+            data-account-id="48839486109"
+            data-account-city="天津市"
+            data-account-store="喆啡酒店(天津奥体中心华苑店)"
+            data-account-location="天津市 喆啡酒店(天津奥体中心华苑店)"
+            data-account-province="津河省区"
+            data-account-area="津西片区"
+            data-account-status="有直播"
+            data-account-live-amount="0.0"
+            data-account-live-sessions="1.0"
+            data-account-live-hours="0.8955555555555555"
+            data-account-total-amount="0.0"
+            data-account-redeem-amount="0.0">
+          <td class="rank">14</td>
+          <td><strong>喆小啡（喆啡酒店天津奥体中心华苑店）</strong><small>48839486109 · <span class="live-status 有直播">有直播</span></small></td>
+          <td>天津市<small>喆啡酒店(天津奥体中心华苑店)</small></td>
+          <td>津河省区<small>津西片区</small></td>
+          <td class="num">0.00</td>
+          <td class="num">1</td>
+          <td class="num">0.9h</td>
+          <td class="num">0.00</td>
+          <td class="num">0.00</td>
+        </tr>
+
+        <tr data-account-name="🌈可乐瓶盖"
+            data-account-id="1534314171"
+            data-account-city="廊坊市"
+            data-account-store="维也纳国际酒店(河北廊坊大兴国际机场店)"
+            data-account-location="廊坊市 维也纳国际酒店(河北廊坊大兴国际机场店)"
+            data-account-province="津河省区"
+            data-account-area="廊坊片区"
+            data-account-status="有直播"
+            data-account-live-amount="0.0"
+            data-account-live-sessions="1.0"
+            data-account-live-hours="0.7686111111111111"
+            data-account-total-amount="0.0"
+            data-account-redeem-amount="0.0">
+          <td class="rank">15</td>
+          <td><strong>🌈可乐瓶盖</strong><small>1534314171 · <span class="live-status 有直播">有直播</span></small></td>
+          <td>廊坊市<small>维也纳国际酒店(河北廊坊大兴国际机场店)</small></td>
+          <td>津河省区<small>廊坊片区</small></td>
+          <td class="num">0.00</td>
+          <td class="num">1</td>
+          <td class="num">0.8h</td>
+          <td class="num">0.00</td>
+          <td class="num">0.00</td>
+        </tr>
+
+        <tr data-account-name="酒店人娇姐（涨粉中）"
+            data-account-id="61548552903"
+            data-account-city="唐山市"
+            data-account-store="丽枫酒店(唐山曹妃甸理工大学店)"
+            data-account-location="唐山市 丽枫酒店(唐山曹妃甸理工大学店)"
+            data-account-province="津河省区"
+            data-account-area="唐山南片区"
+            data-account-status="未直播"
+            data-account-live-amount="0.0"
+            data-account-live-sessions="0.0"
+            data-account-live-hours="0.0"
+            data-account-total-amount="358.0"
+            data-account-redeem-amount="0.0">
+          <td class="rank">16</td>
+          <td><strong>酒店人娇姐（涨粉中）</strong><small>61548552903 · <span class="live-status 未直播">未直播</span></small></td>
+          <td>唐山市<small>丽枫酒店(唐山曹妃甸理工大学店)</small></td>
+          <td>津河省区<small>唐山南片区</small></td>
+          <td class="num">0.00</td>
+          <td class="num">0</td>
+          <td class="num">0.0h</td>
+          <td class="num">358.00</td>
+          <td class="num">0.00</td>
+        </tr>
+
+        <tr data-account-name="小枫·麗枫"
+            data-account-id="58719952549"
+            data-account-city="天津市"
+            data-account-store="麗枫酒店(天津奥体中心天塔湖景区店)"
+            data-account-location="天津市 麗枫酒店(天津奥体中心天塔湖景区店)"
+            data-account-province="津河省区"
+            data-account-area="津南片区"
+            data-account-status="未直播"
+            data-account-live-amount="0.0"
+            data-account-live-sessions="0.0"
+            data-account-live-hours="0.0"
+            data-account-total-amount="0.0"
+            data-account-redeem-amount="0.0">
+          <td class="rank">17</td>
+          <td><strong>小枫·麗枫</strong><small>58719952549 · <span class="live-status 未直播">未直播</span></small></td>
+          <td>天津市<small>麗枫酒店(天津奥体中心天塔湖景区店)</small></td>
+          <td>津河省区<small>津南片区</small></td>
+          <td class="num">0.00</td>
+          <td class="num">0</td>
+          <td class="num">0.0h</td>
+          <td class="num">0.00</td>
+          <td class="num">0.00</td>
+        </tr>
+
+        <tr data-account-name="丹丹维也纳国际酒店"
+            data-account-id="42656875562"
+            data-account-city="天津市"
+            data-account-store="维也纳国际酒店(天津国家会展中心职业技术师范大学店)"
+            data-account-location="天津市 维也纳国际酒店(天津国家会展中心职业技术师范大学店)"
+            data-account-province="津河省区"
+            data-account-area="津南片区"
+            data-account-status="未直播"
+            data-account-live-amount="0.0"
+            data-account-live-sessions="0.0"
+            data-account-live-hours="0.0"
+            data-account-total-amount="159.0"
+            data-account-redeem-amount="0.0">
+          <td class="rank">18</td>
+          <td><strong>丹丹维也纳国际酒店</strong><small>42656875562 · <span class="live-status 未直播">未直播</span></small></td>
+          <td>天津市<small>维也纳国际酒店(天津国家会展中心职业技术师范大学店)</small></td>
+          <td>津河省区<small>津南片区</small></td>
+          <td class="num">0.00</td>
+          <td class="num">0</td>
+          <td class="num">0.0h</td>
+          <td class="num">159.00</td>
+          <td class="num">0.00</td>
+        </tr>
+
+        <tr data-account-name="人生如梦0520"
+            data-account-id="19840520sjt"
+            data-account-city="天津市"
+            data-account-store="维也纳国际酒店(天津站滨江道步行街店)"
+            data-account-location="天津市 维也纳国际酒店(天津站滨江道步行街店)"
+            data-account-province="津河省区"
+            data-account-area="津东片区"
+            data-account-status="未直播"
+            data-account-live-amount="0.0"
+            data-account-live-sessions="0.0"
+            data-account-live-hours="0.0"
+            data-account-total-amount="0.0"
+            data-account-redeem-amount="0.0">
+          <td class="rank">19</td>
+          <td><strong>人生如梦0520</strong><small>19840520sjt · <span class="live-status 未直播">未直播</span></small></td>
+          <td>天津市<small>维也纳国际酒店(天津站滨江道步行街店)</small></td>
+          <td>津河省区<small>津东片区</small></td>
+          <td class="num">0.00</td>
+          <td class="num">0</td>
+          <td class="num">0.0h</td>
+          <td class="num">0.00</td>
+          <td class="num">0.00</td>
+        </tr>
+
+        <tr data-account-name="富贵维也纳国际酒店"
+            data-account-id="1251427283"
+            data-account-city="天津市"
+            data-account-store="维也纳国际酒店(天津站滨江道步行街店)"
+            data-account-location="天津市 维也纳国际酒店(天津站滨江道步行街店)"
+            data-account-province="津河省区"
+            data-account-area="津东片区"
+            data-account-status="未直播"
+            data-account-live-amount="0.0"
+            data-account-live-sessions="0.0"
+            data-account-live-hours="0.0"
+            data-account-total-amount="0.0"
+            data-account-redeem-amount="0.0">
+          <td class="rank">20</td>
+          <td><strong>富贵维也纳国际酒店</strong><small>1251427283 · <span class="live-status 未直播">未直播</span></small></td>
+          <td>天津市<small>维也纳国际酒店(天津站滨江道步行街店)</small></td>
+          <td>津河省区<small>津东片区</small></td>
+          <td class="num">0.00</td>
+          <td class="num">0</td>
+          <td class="num">0.0h</td>
+          <td class="num">0.00</td>
+          <td class="num">0.00</td>
+        </tr>
+        </tbody>
+        </table>
+      </div>
+    </article>
+      </div>
+      </div>
+      <div data-live-panel="day" hidden>
+        <div class="kpis"><article class="kpi"><span class="kpi-label">已开播门店</span><b class="kpi-value">3<small style="font-size:14px">家</small></b><div class="kpi-foot"><span>2026-12-13</span><span>4 场</span></div></article><article class="kpi"><span class="kpi-label">有记录未开播</span><b class="kpi-value">1<small style="font-size:14px">家</small></b><div class="kpi-foot"><span>当日有账号记录</span><span>场次与时长为 0</span></div></article><article class="kpi"><span class="kpi-label">未匹配记录</span><b class="kpi-value">311<small style="font-size:14px">家</small></b><div class="kpi-foot"><span>不等于未开播</span><span>可能未采集</span></div></article><article class="kpi"><span class="kpi-label">直播支付</span><b class="kpi-value">3,422</b><div class="kpi-foot"><span>单位：元</span><span>9.6h · 3 个开播账号</span></div></article></div><article class="panel" style="margin:16px 0"><div class="panel-head"><div><h2>已开播门店</h2><p>2026-12-13 · 按直播支付从高到低</p></div></div><div style="overflow-x:auto"><table class="live-day-table"><thead><tr><th>门店</th><th>片区</th><th>开播</th><th>场次</th><th>时长</th><th>直播支付</th><th>账号总核销</th><th>观看人数</th></tr></thead><tbody><tr><td>维也纳国际酒店(天津站滨江道步行街店)</td><td>津东片区</td><td>已开播</td><td>1</td><td>2.0h</td><td>1,931</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(天津火车站天津之眼店)</td><td>津北片区</td><td>已开播</td><td>2</td><td>3.0h</td><td>1,491</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(天津奥体中心天塔店)</td><td>津西北片区</td><td>已开播</td><td>1</td><td>4.6h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr></tbody></table></div></article><article class="panel" style="margin:16px 0"><div class="panel-head"><div><h2>未开播门店 · 督导跟进</h2><p>2026-12-13 有记录未开播 1 家，未匹配记录 311 家</p></div></div><div style="overflow-x:auto"><table class="live-day-table"><thead><tr><th>门店</th><th>片区</th><th>开播</th><th>场次</th><th>时长</th><th>直播支付</th><th>账号总核销</th><th>观看人数</th></tr></thead><tbody><tr><td>维也纳国际酒店(天津国家会展中心职业技术师范大学店)</td><td>津南片区</td><td>有记录未开播</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天优品(国际商贸城店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天优品(天津鼓楼地铁站大悦城店)</td><td>津西北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天优品Premium(天津大港胜利街店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天优品Premium酒店(天津五大道佟楼地铁站店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天优品酒店(北方五金城店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天优品酒店(卢龙汽车站永旺大街店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天优品酒店(唐山人民医院小山店)</td><td>唐山南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天优品酒店(唐山路北区韩城职业技术学院店)</td><td>唐山南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天优品酒店(天津北辰柴楼地铁站店)</td><td>津北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天优品酒店(天津古文化街天津之眼店)</td><td>津北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天优品酒店(天津开发区第四大街泰达店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天优品酒店(天津成林道万新村武警医院店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天优品酒店(天津火车站北广场地铁站店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天优品酒店(迁西县政府店)</td><td>唐山北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天连锁酒店(天津交通学院曹庄地铁站店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天连锁酒店(天津鞍山西道天津大学店)</td><td>津西北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天连锁酒店(昌黎碣阳大街店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天连锁酒店(秦皇岛东北大学珠江道店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天酒店(三河燕郊东贸大学城店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天酒店(唐山丰润火车北站店)</td><td>唐山北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天酒店(唐山玉田供销大厦店)</td><td><span class='live-missing'>未匹配片区</span></td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天酒店(固安北京大兴机场店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天酒店(固安大兴国际机场新源街店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天酒店(天津东丽开发区轻轨站店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天酒店(天津咸水沽国家会展中心店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天酒店(天津宁河光明路店)</td><td>津西北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天酒店(天津津南北闸口镇店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天酒店(天津滨海新区区政府店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天酒店(天津肿瘤医院地铁站店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天酒店(廊坊霸州胜芳店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天酒店(文安左各庄南二环大柳河高速口店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天酒店(秦皇岛山海关火车站店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天酒店(秦皇岛火车站店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>7天酒店·智选版(秦皇岛东北大学金梦海湾店)</td><td><span class='live-missing'>未匹配片区</span></td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>IU酒店(唐山万达广场店)</td><td>唐山北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>IU酒店(唐山遵化长途汽车站店)</td><td>唐山北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>IU酒店(天津侯台城建大学海泰工业园店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>IU酒店(天津南开大学一中心医院店)</td><td>津西北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>IU酒店(天津滨海新区塘沽地铁站店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>LAVANDE麗枫酒店(天津滨海国际机场空港商务园店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>LAVANDE麗枫酒店(天津理工大学店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>ZMAX满兮酒店(天津武清高铁站佛罗伦萨小镇店)</td><td><span class='live-missing'>未匹配片区</span></td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>iu酒店(天津天塔景区吴家窑地铁站店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>iu酒店(天津机场空港经济区店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>iu酒店(天津梅江会展大寺店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>iu酒店(天津津南国家会展中心大学城店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>iu酒店(抚宁新大集市场店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>丽怡酒店</td><td>唐山南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>丽怡酒店(天津文化中心医大二院地铁站店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>丽怡酒店(天津武清开发区万达店)</td><td>津北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>丽怡酒店(天津空港滨海国际机场店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>丽怡酒店(天津站古文化街店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>丽怡酒店(天津静海团泊大学城店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>丽枫酒店(唐山曹妃甸工业区店)</td><td>唐山南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>丽枫酒店(唐山曹妃甸新区理工大学店)</td><td>唐山南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>丽枫酒店(唐山火车站店)</td><td>唐山南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>丽枫酒店(天津中北大道店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>丽枫酒店(天津滨海西站吾悦广场店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>丽枫酒店(廊坊中国医学科学院肿瘤医院店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>丽枫酒店(秦皇岛抚宁健康大街店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>丽枫酒店(秦皇岛火车站店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>丽枫酒店(秦皇岛迎宾路火车站店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>丽枫酒店(霸州胜芳店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>丽枫酒店燕郊海油大街店</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>丽柏酒店(五大道南京路店)</td><td><span class='live-missing'>未匹配片区</span></td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>丽柏酒店(天津站津湾广场店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>丽柏酒店(天津静海万达广场店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>丽柏酒店Park Inn(天津空港滨海国际机场店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>凯里亚德酒店(3.0版天津极地海洋公园外滩店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>凯里亚德酒店(天津中新生态城店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>凯里亚德酒店(天津于家堡金融中心店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>凯里亚德酒店(天津凯德码头土城地铁站店)</td><td><span class='live-missing'>未匹配片区</span></td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>凯里亚德酒店(天津空港滨海国际机场店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>凯里亚德酒店(天津站五大道店)</td><td><span class='live-missing'>未匹配片区</span></td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>凯里亚德酒店(秦皇岛茂业天地燕山大学店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>原拓酒店(天津站意式风情区店)</td><td>津北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆·啡酒店(人民公园店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆·啡酒店(天津静海团泊大学城店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店</td><td>唐山北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店</td><td>唐山南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(三河燕郊燕灵路沃尔玛店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(三河燕郊高铁站永旺梦乐城店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(乐亭店)</td><td><span class='live-missing'>未匹配片区</span></td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(唐山万达广场国际五金城店)</td><td>唐山北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(唐山会展中心师范学院店)</td><td>唐山北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(唐山北大麦广场店)</td><td>唐山北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(唐山海港龙泽国际店)</td><td>唐山南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(唐山滦南县建设路店)</td><td>唐山南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(唐山火车站路南区政府店)</td><td>唐山南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(固安北京大兴国际机场店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(天津一中心医院地铁站南开大学店)</td><td>津西北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(天津东丽开发区滨海国际机场店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(天津中北永旺购物中心宜家店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(天津五大道友谊路文化中心地铁站店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(天津五大道小白楼地铁站店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(天津古文化街鼓楼地铁站店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(天津城建大学华鼎智地园区店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(天津奥体中心凌宾路地铁站店)</td><td>津西北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(天津奥体中心华苑店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(天津奥体中心肿瘤医院店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(天津宝坻区政府京东第一集店)</td><td>津西北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(天津曹庄地铁站交通学院店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(天津梅江会展中心店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(天津武清高铁站店)</td><td>津北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(天津海光寺眼科医院店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(天津滨海国际机场武警医院店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(天津滨海开发区第三大街MSD店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(天津火车站北广场店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(天津火车站天津之眼中山路地铁站店)</td><td>津北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(天津火车站店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(天津站津湾广场店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(天津西站人民医院地铁站店)</td><td>津西北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(天津西站北广场卓朗科技发展店)</td><td>津西北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(天津西站天津之眼店)</td><td>津北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(天津静海团泊湖大邱庄店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(天津鞍山西道地铁站店)</td><td>津西北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(山海关火车站天下第一关古城店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(廊坊建设路店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(爱琴海太阳城店)</td><td>唐山北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(秦皇岛海港太阳城文化路店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(秦皇岛火车站万达广场店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(遵化影大影城店)</td><td>唐山北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡酒店(霸州兴华路步行街店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡锐品酒店(三河燕郊燕灵路店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>喆啡锐品酒店(天津滨海塘沽火车站极地海洋馆店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>天津梅江会展中心锦江都城酒店</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>希岸Deluxe酒店(三河金都购物广场店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>希岸Deluxe酒店(唐山南湖景区·唐山宴店)</td><td>唐山南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>希岸Deluxe酒店(天津武清友谊百货店)</td><td>津北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>希岸Deluxe酒店(霸州胜芳高铁站店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>希岸·轻雅酒店(天津大悦城鼓楼地铁站店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>希岸·轻雅酒店(天津宁河贸易开发区店)</td><td>津西北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>希岸·轻雅酒店(天津开发区第四大街泰达店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>希岸酒店(唐山北站店)</td><td>唐山北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>希岸酒店(唐山曹妃甸港站店)</td><td>唐山南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>希岸酒店(唐山火车站南湖景区店)</td><td>唐山南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>希岸酒店(大城红木城店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>希岸酒店(天津中北大道店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>希岸酒店(天津北闸口镇店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>希岸酒店(天津华明滨海国际机场店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>希岸酒店(天津奥体中心肿瘤医院地铁站店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>希岸酒店(天津宜兴埠北地铁站店)</td><td>津北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>希岸酒店(天津滨江道和平路地铁站劝业场店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>希岸酒店(天津火车站津湾广场滨江道店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>希岸酒店(山海关老龙头浴场店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>希岸酒店(玉田店)</td><td>唐山北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>廊坊高铁站万达广场锦江都城酒店</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>派酒店(唐山迁西北岸新区店)</td><td>唐山北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>派酒店(天津宾馆地铁站市政府店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>派酒店(廊坊固安店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>派酒店(燕郊大学城店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>潮漫酒店(唐山新华贸购物中心百货大楼店)</td><td>唐山南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>潮漫酒店三河燕郊沃尔玛店</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>白玉兰商务酒店(天津宝坻怡购商场南环西路店)</td><td>津西北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>白玉兰酒店(唐山万达广场店)</td><td>唐山北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>白玉兰酒店(天津大港油田步行街店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>白玉兰酒店(天津汉沽百货大楼店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>白玉兰酒店(玉田店)</td><td>唐山北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>白玉兰酒店(迁安燕山中路店)</td><td>唐山北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳3好酒店(北戴河店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳3好酒店(天津中新生态城店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳3好酒店(天津北辰双街柴楼地铁站店)</td><td>津北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳3好酒店(天津大港万达广场店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳3好酒店(天津淮河道地铁站店)</td><td>津北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳3好酒店(天津滨海新区第五大街泰达永旺店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳国际(唐山海港文化大街店)</td><td>唐山南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳国际酒店(5.0版唐山会展远洋城旗舰店)</td><td>唐山南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳国际酒店(5.0版天津东丽开发区地铁站店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳国际酒店(唐山火车站新华西路店)</td><td>唐山南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳国际酒店(固安新机场店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳国际酒店(天津国展吾悦广场店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳国际酒店(天津国展小站米立方店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳国际酒店(天津机场店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳国际酒店(天津梅江会展中心大寺店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳国际酒店(天津滨海新区塘沽地铁站店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳国际酒店(天津站五大道店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳国际酒店(昌黎店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳国际酒店(河北廊坊大兴国际机场店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳国际酒店(河北燕郊金燕大街店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳国际酒店(秦皇岛抚宁鸿莱大厦店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳国际酒店(经典版天津武清大光明中心店)</td><td><span class='live-missing'>未匹配片区</span></td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳国际酒店(霸州裕华东道亿辰大厦店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳国际酒店生态城(北塘古镇店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳智好酒店(国际会展中心店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳智好酒店(天津之眼店)</td><td>津北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳智好酒店(天津杨柳青石家大院店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳智好酒店(天津火车站海河津湾店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳智好酒店(祁连山南路店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳智好酒店石化园区喜荣街店</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店 (天津蓟州渔阳南路店)</td><td>津西北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(5.0唐山滦南建设路店)</td><td>唐山南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(5.0天津奥体中心水上公园店)</td><td>津西北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(5.0天津滨海国际机场空港自贸区店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(5.0天津金钟街北方五金城店)</td><td><span class='live-missing'>未匹配片区</span></td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(5.0天津陈塘庄地铁站店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(5.0滨海新区海洋高新区旗舰店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(唐山丰润林荫路店)</td><td>唐山北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(唐山乐亭茂源街店)</td><td>唐山南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(唐山北站万达广场店)</td><td>唐山北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(唐山南湖旅游景区店)</td><td>唐山南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(唐山爱琴海太阳城店)</td><td>唐山南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(唐山玉田鸦鸿桥店)</td><td><span class='live-missing'>未匹配片区</span></td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(天津于家堡金融中心店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(天津保税海港店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(天津北辰区华北集团地铁站店)</td><td>津北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(天津北辰西堤头店)</td><td>津北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(天津友谊路五大道店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(天津国家会展中心星光大道店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(天津国家会展中心津南大学城店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(天津宁河现代产业园民航大学店)</td><td>津西北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(天津宝坻民政局东城北路店)</td><td>津西北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(天津机场华明二店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(天津武清大华总部店)</td><td>津北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(天津津南领世郡双港地铁站店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(天津海光寺眼科医院店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(天津滨海新区大港油田步行街店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(天津静海静文路店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(天津黄河道咸阳路地铁站店)</td><td>津西北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(廊坊文安店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(廊坊高铁站店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(未来中心店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(河北廊坊大城红木城店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(河北廊坊霸州益津南路店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(河北迁安天波人民广场店)</td><td>唐山北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(河头老街店)</td><td>唐山南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(滦州市火车站店)</td><td>唐山北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(秦皇岛北戴河仙螺岛宁海道店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(秦皇岛市北戴河店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>维也纳酒店(秦皇岛金梦海湾秦皇之眼店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>遵化燕山花园希岸Deluxe酒店</td><td>唐山北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星(八纬路音乐学院店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星(唐山人民医院小山酒店)</td><td>唐山北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星(唐山玉田无终西街旗舰酒店)</td><td>唐山北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星(天津中山路店)</td><td>津北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星(天津中山门轻轨站店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星(天津中新生态城酒店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星(天津南站酒店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星(天津新开路店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星(天津机场店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星(天津海洋高新区店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星(天津滨海新区塘沽地铁站店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星(天津空港酒店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星(天津红桥西站店)</td><td>津西北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星(天津蓟州区人民西大街酒店)</td><td>津西北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星(天津长江道店)</td><td>津西北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星(廊坊万达广场店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星(廊坊高铁站银河南路酒店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星(开发区植物园店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星(秦皇岛东山浴场西港花园酒店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星(秦皇岛山海关火车站老龙头路浴场酒店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星(秦皇岛山海关火车站酒店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星(秦皇岛开发区高速路口店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星(秦皇岛昌黎店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星(秦皇岛河北大街太阳城店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星(秦皇岛燕山大学酒店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星(霸州高铁站益津南路店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星品尚(天津塘沽地铁站中心北路酒店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星品尚(天津海泰产业园区店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星品尚酒店(天津五大道小白楼地铁站店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星酒店(唐山新军屯店)</td><td><span class='live-missing'>未匹配片区</span></td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星酒店(大城县政府红木城店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星酒店(天津医大二院地铁站店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星酒店(滦南县北河公园店)</td><td>唐山南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星酒店(秦皇岛卢龙店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江之星风尚(唐山遵化汽车站文化北路店)</td><td>唐山北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江都城(天津大学总医院五大道店)</td><td>津西北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>锦江都城酒店(遵化文化南路店)</td><td>唐山北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>非繁城品(天津西站熙悦汇店)</td><td>津西北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>非繁城品酒店(北戴河老虎石店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>非繁城品酒店(天津滨海高铁站极地海洋馆店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>非繁城品酒店(天津空港滨海国际机场店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>非繁城品酒店(秦皇岛火车站万达世纪港湾店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(三河燕郊天洋广场店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(三河燕郊燕顺路中央美院店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(北戴河火车站环境工程学院店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(北戴河老虎石店)</td><td>秦皇岛片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(唐山世博广场万达店)</td><td>唐山北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(唐山中心医院店)</td><td>唐山北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(唐山乐亭京唐港店)</td><td>唐山南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(唐山师范学院会展中心店)</td><td>唐山南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(天津东丽万科民和巷店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(天津东丽开发区地铁站店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(天津北辰道儿童医院刘园地铁站店)</td><td>津北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(天津华明滨海国际机场店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(天津华苑店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(天津南站店)</td><td><span class='live-missing'>未匹配片区</span></td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(天津国家会展中心海河科技园店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(天津大悦城鼓楼地铁站店)</td><td>津东片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(天津奥体中心天塔湖景区店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(天津奥体中心店)</td><td>津西北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(天津小白楼地铁站店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(天津极地海洋公园滨海高铁站店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(天津梅江会展中心山姆会员店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(天津梅江会展复兴门地铁站店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(天津武清京清汽车产业园店)</td><td>津北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(天津武清高铁站大光明中心店)</td><td>津北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(天津海河万达店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(天津滨海于家堡金融中心店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(天津滨海开发区MSD第三大街店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(天津滨海开发区MSD第二大街店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(天津滨海新区福州道店)</td><td>滨海片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(天津火车站意大利风情街店)</td><td>津北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(天津火车站金狮桥地铁站店)</td><td>津北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(天津站五大道景区店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(天津西站人民医院地铁站店)</td><td>津西北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(天津西站湘潭道店)</td><td>津西北片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(廊坊固安新机场店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(廊坊大城鑫达新天地广场店)</td><td>津西片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(廊坊市政府店)</td><td>廊坊片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(武清高铁站佛罗伦萨小镇店)</td><td><span class='live-missing'>未匹配片区</span></td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr><tr><td>麗枫酒店(津南国家会展中心大学城店)</td><td>津南片区</td><td>未匹配记录</td><td>0</td><td>0.0h</td><td>0</td><td>0</td><td><span class="live-missing" title="该字段未采集">未采集</span></td></tr></tbody></table></div></article><p style="font-size:12px;color:var(--muted);line-height:1.7">口径：2026-12-13 当天，职人/店员直播场次或直播时长大于 0 计为已开播，按门店 POI 去重。直播支付取「直播成交金额」。账号总核销取账号当日「总核销金额」，包含直播、视频、搜索等归因来源，不等于直播核销，也不等于门店全渠道核销。未匹配记录表示当日没有该门店的职人/店员记录，可能因账号未纳入采集或门店名称未匹配，不能直接等同于实际未开播。观看人数该字段未采集，未做摊算或估算。</p>
+      </div>
+      <script>
+      (function () {
+        var section = document.getElementById("employee-live");
+        if (!section) return;
+        var buttons = section.querySelectorAll("[data-live-view]");
+        var panels = {
+          week: section.querySelector('[data-live-panel="week"]'),
+          day: section.querySelector('[data-live-panel="day"]'),
+        };
+        Array.prototype.forEach.call(buttons, function (button) {
+          button.addEventListener("click", function () {
+            var key = button.getAttribute("data-live-view");
+            Array.prototype.forEach.call(buttons, function (item) {
+              var active = item === button;
+              item.classList.toggle("is-active", active);
+              item.setAttribute("aria-selected", active ? "true" : "false");
+            });
+            Object.keys(panels).forEach(function (name) {
+              if (panels[name]) panels[name].hidden = name !== key;
+            });
+          });
+        });
+      })();
+      </script>
+    </section>
 
   </main>
 </div>
 <nav class="mobile-nav">
-  <button class="active" data-target="overview">总览</button><button data-target="provinces">组织</button><button data-target="stores">门店</button><button data-target="attribution">归因</button><button data-target="providers">服务商</button><button data-target="voucher">通兑</button><button data-target="operation-score">经营分</button><button data-target="inventory">库存</button><button data-target="merchant-live">自播</button>
+  <button class="active" data-target="overview">总览</button><button data-target="provinces">组织</button><button data-target="stores">门店</button><button data-target="attribution">归因</button><button data-target="providers">服务商</button><button data-target="voucher">通兑</button><button data-target="operation-score">经营分</button><button data-target="inventory">库存</button><button data-target="merchant-live">自播</button><button data-target="employee-live">职人</button>
 </nav>
 <script>
 const navItems=[...document.querySelectorAll('[data-target]')];
