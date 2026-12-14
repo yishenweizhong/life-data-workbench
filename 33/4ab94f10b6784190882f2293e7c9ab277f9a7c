@@ -1,0 +1,36 @@
+docs/workbench_jinhe.html
+  h_8a7325ff3be7f5 4115,4126,12702-12705,12713-12714,12716,12721,12757,12773,12789,12805,12824,12860,12884,12908,12932,12956,12980,13004,13028,13052,13076,13100,13124,13148,13172,13196,13220,13244,13268,13292,13316,13340,13364,13388,13412,13436,13460,13484,13508,13532,13556,13580,13625-13925,13927-14295,14300
+docs/workbench_jinhe__津河省区__唐山北片区.html
+  h_8a7325ff3be7f5 4115,4126,5699-5764,5766-5825,5830
+docs/workbench_jinhe__津河省区__唐山南片区.html
+  h_8a7325ff3be7f5 4115,4126,5651-5732,5734-5817,5822
+docs/workbench_jinhe__津河省区__廊坊片区.html
+  h_8a7325ff3be7f5 4115,4126,5962-6043,6045-6128,6133
+docs/workbench_jinhe__津河省区__津东片区.html
+  h_8a7325ff3be7f5 4115,4126,5861-5993,5995-6075,6080
+docs/workbench_jinhe__津河省区__津北片区.html
+  h_8a7325ff3be7f5 4115,4126,5577-5658,5660-5743,5748
+docs/workbench_jinhe__津河省区__津南片区.html
+  h_8a7325ff3be7f5 4115,4126,5884-6040,6042-6170,6175
+docs/workbench_jinhe__津河省区__津西北片区.html
+  h_8a7325ff3be7f5 4115,4126,5636-5768,5770-5826,5831
+docs/workbench_jinhe__津河省区__津西片区.html
+  h_8a7325ff3be7f5 4115,4126,6040-6121,6123-6230,6235
+docs/workbench_jinhe__津河省区__滨海片区.html
+  h_8a7325ff3be7f5 4115,4126,5771-5836,5838-5897,5902
+docs/workbench_jinhe__津河省区__秦皇岛片区.html
+  h_8a7325ff3be7f5 4115,4126,5969-6101,6103-6207,6212
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "334ab94f10b6784190882f2293e7c9ab277f9a7c",
+  "prompts": {},
+  "humans": {
+    "h_8a7325ff3be7f5": {
+      "author": "yishenweizhong <yishenweizhong@users.noreply.github.com>"
+    }
+  },
+  "attestation_metadata": {},
+  "remote_transcripts": {}
+}
